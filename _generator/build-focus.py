@@ -41,6 +41,8 @@ def match_group(first, last, intro, title, options, stems):
 
 
 def key_of(ans, explanation=None):
+    if isinstance(ans, (list, tuple)):                    # several accepted spellings: the first one is shown
+        return {'answer': ans[0], 'accept': list(ans), 'explanation': explanation or []}
     return {'answer': ans, 'accept': [ans], 'explanation': explanation or []}
 
 
@@ -904,9 +906,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import focus_print as fp
 
 
-def tier_s(slug, number, title, rel, first, last, sf, ans, E, source, reading=None, fix=(), force=None):
+def tier_s(slug, number, title, rel, first, last, sf, ans, E, source, reading=None, fix=(), force=None,
+           shown_title=None, skip_first=False, lead_groups=(), retitle=None):
     standfirst, body_paras, chunks = fp.passage_parts(rel, title, first, last, sf)
-    groups = fp.groups_of(chunks, force)
+    groups = list(lead_groups) + fp.groups_of(chunks[1:] if skip_first else chunks, force)
+    for g in groups:                                      # the source prints every option list as 'List of Findings'
+        if retitle and g['numbers'][0] in retitle:
+            for blk in g.get('intro', []):
+                for r in blk['runs']:
+                    if r.get('t') == 'List of Findings':
+                        r['t'] = retitle[g['numbers'][0]]
     body = body_paras
     def deep(x):
         if isinstance(x, dict):
@@ -920,7 +929,7 @@ def tier_s(slug, number, title, rel, first, last, sf, ans, E, source, reading=No
                 deep(v)
     deep(body)
     deep(groups)
-    return passage(slug, number, 'Tier S', title, standfirst, body, [], groups, keys_with(ans, E), reading=reading, source=source)
+    return passage(slug, number, 'Tier S', shown_title or title, standfirst, body, [], groups, keys_with(ans, E), reading=reading, source=source)
 
 
 def headphones():
@@ -1289,9 +1298,279 @@ def class_size():
                   fix=[('he level of public', 'the level of public')])
 
 
+def tuatara():
+    ans = {27: 'C', 28: 'B', 29: 'B', 30: 'D', 31: 'D', 32: 'YES', 33: 'YES', 34: 'NOT GIVEN', 35: 'NO',
+           36: 'B', 37: 'G', 38: 'D', 39: 'F', 40: 'H'}
+    E = {
+        27: ex(27, 'C', 'điều được nói về những người châu Âu đến năm 1769 (đoạn 2)', '“The naturalists who came with the explorers disregarded the tuatara, though it is improbable none were seen.”',
+               '“disregarded the tuatara” = không để ý/không quan tâm đến tuatara → “They had no interest in the tuatara”.',
+               'A: họ thấy hai hòn đảo lớn (không phải một). B: bài không nói họ không đến để nghiên cứu tự nhiên (họ đi cùng các nhà tự nhiên học). D: mẫu vật chỉ đến Bảo tàng Anh “several decades later”, không phải do những người này gửi.'),
+        28: ex(28, 'B', 'điều được nói về Albert Gunther (đoạn 2)', '“He and his contemporaries were products of their age, strongly influenced by Charles Darwin’s theory…”',
+               '“products of their age” = tiêu biểu cho thế hệ của ông → “He was typical of his generation of scientists”.',
+               'C ngược lại: Gunther chịu ảnh hưởng mạnh của thuyết Darwin. D ngược lại: ông chỉ nhận xét “en passant” rằng tuatara có thể tuyệt chủng và không tỏ ra lo ngại.'),
+        29: ex(29, 'B', 'Gunther nghĩ gì về chuột ở New Zealand (đoạn 3)', '“…New Zealand has two species of rat… Gunther failed to recognise the distinction, believing all rats to be a relatively recent introduction.”',
+               'Gunther không nhận ra có HAI loài chuột, nên ông cho rằng chỉ có một loài → “There was one species of rat”.',
+               'A: ông ghi nhận chuột là kẻ săn tuatara. C: ông cho rằng chuột mới du nhập gần đây. D không được nói tới.'),
+        30: ex(30, 'D', 'kết luận của Ian Crook (đoạn 4)', '“Tuatara thrive on offshore islands with no rats. Tuatara never survived on islands with ship’s rats… populations of tuatara occur with the kiore… should not be seen… as evidence that tuatara and kiore can coexist.”',
+               'Tổng hợp các phát hiện: tuatara chỉ phát triển ở đảo không có chuột → chuột và tuatara không thể sống chung = “Rats and tuatara cannot live together”.'),
+        31: ex(31, 'D', 'kết quả nghiên cứu của Richard Holdaway (đoạn 5)', '“…kiore probably arrived about 1800 years ago, although the human population of New Zealand is thought to be no older than 800 years… tuatara and many other species were already rare or extinct when permanent human inhabitants—the Maori—arrived.”',
+               'Chuột kiore đến trước khi có người định cư và đã gây tuyệt chủng nhiều loài → “Rats caused extinctions before any humans settled”.',
+               'A: bài nói người Maori đến khoảng 1300, nhưng đó không phải phát hiện của Holdaway. B: người Polynesia đến thăm “but did not settle”.'),
+        32: ex(32, 'YES', 'nghiên cứu hiện có ủng hộ giả thuyết của Holdaway nhưng chưa được chứng minh (đoạn 5)', '“This hypothesis is still being debated, but the evidence continues to accumulate in its favour.”',
+               '“still being debated” = chưa được chứng minh; “evidence continues to accumulate in its favour” = nghiên cứu ủng hộ giả thuyết → YES.'),
+        33: ex(33, 'YES', 'ngày nay có thể tiêu diệt hoàn toàn quần thể chuột trên một đảo nhỏ (đoạn 6)', '“Eradication of rats from any given environment was believed to be virtually impossible until about 1980, but since then has become routine.”',
+               '“has become routine” = việc diệt chuột khỏi một môi trường đã trở thành thường lệ, tức là làm được → YES.'),
+        34: ex(34, 'NOT GIVEN', 'Crook là người đầu tiên nhận ra tiềm năng của đảo ngoài khơi làm nơi trú ẩn', 'Bài chỉ nói các đảo mới sạch chuột nay là nơi trú ẩn (đoạn 6) và Crook công bố nghiên cứu năm 1973 (đoạn 4).',
+               'Không có thông tin nào cho biết ai là người đầu tiên nhận ra tiềm năng này → NOT GIVEN.',
+               'Đừng suy ra “first” chỉ vì Crook là người nghiên cứu sau Gunther.'),
+        35: ex(35, 'NO', 'số lượng tuatara vẫn tiếp tục giảm (đoạn 6)', '“…for the first time in 1800 years the decline has been reversed.”',
+               'Sự suy giảm đã được đảo ngược → số lượng KHÔNG còn tiếp tục giảm → NO.'),
+        36: ex(36, 'B', 'kết quả quan trọng nhất là nó giải phóng … của chúng ta (đoạn 7)', '“…the truly significant outcome of this research is that it liberates the imagination.”',
+               '“liberates the imagination” = “frees our imagination” → B (imagination).'),
+        37: ex(37, 'G', 'có nên đưa … trở lại các dòng sông trên đất liền không (đoạn 7)', '“…mainland aquatic islands where we can once again establish those species of indigenous fish that used to live in our rivers?”',
+               '“indigenous fish” = “native fish” → G.'),
+        38: ex(38, 'D', 'giữa chuột và … có nhiều điểm giống nhau (đoạn 7)', '“Our rivers… are full of surrogate rats, in the form of introduced species of fish called trout.”',
+               '“surrogate rats… trout” → cá hồi trout giống chuột ở chỗ là loài du nhập thay thế hệ động vật bản địa → D (trout).'),
+        39: ex(39, 'F', 'con cái chúng ta sẽ tin vào sự … của các loài (đoạn 8)', '“Conservation is thus not primarily about the past but about imagining and then creating the future…”',
+               'Bảo tồn là tái tạo/khôi phục lại tương lai → “restoration” (F) của các loài.'),
+        40: ex(40, 'H', 'thế hệ chúng ta từ chối chấp nhận … (đoạn 8)', '“Just as we now no longer tolerate extinction…”',
+               '“no longer tolerate extinction” = “refuses to accept extinction” → H.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Tuatara là biểu tượng của New Zealand, có từ thời khủng long; người dân chấp nhận cần bảo tồn tích cực.')),
+        P(R('(2) ', b=True), R('Năm 1769 các nhà tự nhiên học lờ tuatara; Albert Gunther (1876) nhận ra nó kỳ lạ nhưng không lo ngại nó tuyệt chủng — là sản phẩm của thời đại ảnh hưởng bởi Darwin. → Q27, Q28.')),
+        P(R('(3) ', b=True), R('Gunther ghi nhận chuột là kẻ săn tuatara nhưng không biết có hai loài chuột (chuột tàu và kiore). → Q29.')),
+        P(R('(4) ', b=True), R('Ian Crook (1973): tuatara sống tốt trên đảo không chuột, không tồn tại ở đảo có chuột tàu; quần thể nhỏ cùng kiore chỉ là tuyệt chủng đang diễn ra. → Q30.')),
+        P(R('(5) ', b=True), R('Holdaway: kiore đến khoảng 1800 năm trước, do người Polynesia ghé thăm mang theo, gây tuyệt chủng 1000–3000 loài trước khi người Maori định cư (1300). → Q31, Q32.')),
+        P(R('(6) ', b=True), R('Từ ~1980 diệt chuột trở thành thường lệ; các đảo sạch chuột là nơi trú ẩn; 1995 đưa 68 con tuatara lên đảo Ti; lần đầu sau 1800 năm đà suy giảm đã bị đảo ngược. → Q33–Q35.')),
+        P(R('(7) ', b=True), R('Ý nghĩa lớn nhất: giải phóng trí tưởng tượng — loại bỏ cả loài du nhập phi thú (cá hồi trout) khỏi sông, phục hồi cá bản địa. → Q36–Q38.')),
+        P(R('(8) ', b=True), R('Bảo tồn không chỉ về quá khứ mà là tưởng tượng rồi tạo ra tương lai; tuatara từng có khắp New Zealand 80 triệu năm. → Q39, Q40.')),
+    ]
+    return tier_s('the-tuatara-past-and-future', 10, 'The tuatara past and future', 'dol/tuatara', 27, 40, 0, ans, E,
+                  'Real Test 2026 Q3 Test 3 · Reading Passage 3', reading, force={27: 'mcq', 36: 'bank'},
+                  shown_title='The tuatara—past and future')
+
+
+def science_filmmaking():
+    ans = {27: 'NOT GIVEN', 28: 'TRUE', 29: 'NOT GIVEN', 30: 'FALSE', 31: 'FALSE',
+           32: 'reflection', 33: ['computerized tomography', 'computerised tomography'], 34: 'radiation',
+           35: ['three-dimensional map', 'map'], 36: 'algorithms',
+           37: ['opaque and flat', 'opaque', 'fully opaque', 'opaque/flat'], 38: 'astrophysics',
+           39: ['light reflection', 'fine details of light reflection'],
+           40: ['specular and diffuse', 'diffuse and specular', 'specular and diffuse reflection', 'diffuse and specular reflection']}
+    E = {
+        27: ex(27, 'NOT GIVEN', 'Giải Oscar năm 2004 là giải đầu tiên từng trao cho thành tựu CGI (đoạn 1)', '“In 2004 a notable event took place… researchers from Stanford University in the USA were awarded an Oscar.”',
+               'Bài chỉ nói nhóm Stanford nhận Oscar năm 2004; không nói đây có phải lần đầu tiên một giải thưởng được trao cho CGI hay không → NOT GIVEN.',
+               '“Notable event” không có nghĩa là “first ever”.'),
+        28: ex(28, 'TRUE', 'CGI hiệu quả hơn khi thay đổi diện mạo diễn viên ở cảnh rộng so với cận cảnh (đoạn 1)', '“…this effect only works well if the modified actors are not shown in extreme close-up shots.”',
+               'Hiệu ứng chỉ tốt khi KHÔNG quay cận cảnh = hiệu quả hơn ở cảnh rộng → TRUE.'),
+        29: ex(29, 'NOT GIVEN', 'nhóm của Marschner là nhóm đầu tiên nhận ra da người trong mờ (đoạn 1)', '“They identified that one of the key problems… is that CGI often treats skin as opaque and flat, whereas real skin is translucent…”',
+               'Bài nói họ “identified” vấn đề này nhưng không nói họ là người đầu tiên → NOT GIVEN.'),
+        30: ex(30, 'FALSE', 'nguyên lý toán học của subsurface scattering ban đầu được phát triển cho làm phim (đoạn 2)', '“…based on mathematical concepts that date back decades to their use in astrophysics.”',
+               'Các khái niệm toán học vốn xuất phát từ thiên văn vật lý (astrophysics), không phải từ làm phim → FALSE.'),
+        31: ex(31, 'FALSE', 'mọi công ty hiệu ứng hình ảnh lớn đều dùng kỹ thuật mới trước khi nghiên cứu được công bố (đoạn 2)', '“…within two years of their research being published, every major visual effects company had adopted it…”',
+               'Họ áp dụng SAU khi nghiên cứu được công bố (trong vòng hai năm), không phải trước → FALSE.'),
+        32: ex(32, 'reflection', 'họ muốn cải thiện cách … ánh sáng được thể hiện (đoạn 3)', '“…believing that the fine details of light reflection still were not reproduced convincingly.”',
+               '“light reflection” → chỗ trống là danh từ “reflection”.'),
+        33: ex(33, 'computerized tomography', 'họ dùng …, một phương pháp y khoa (đoạn 3)', '“…Marschner’s team used computerized tomography, a medical imaging technique…”',
+               'Cụm hai từ: “computerized tomography” (chấp nhận cả “computerised tomography”).'),
+        34: ex(34, 'radiation', 'kỹ thuật này dùng … để tạo ảnh ghép từ nhiều góc (đoạn 3)', '“Like traditional X-rays, it uses radiation, but instead of producing a single photographic exposure, it combines images taken from multiple angles…”',
+               'Chỗ trống = “radiation”.'),
+        35: ex(35, 'three-dimensional map', 'dữ liệu dùng để tạo một … chi tiết của cấu trúc vật liệu (đoạn 4)', '“This advanced imaging provided a highly detailed, three-dimensional map of the microstructure of various materials.”',
+               'Cụm trong bài là “three-dimensional map”; chỉ “map” cũng được chấp nhận vì “detailed ___ of material structures” cần danh từ.'),
+        36: ex(36, 'algorithms', 'nhóm tạo ra … để mô phỏng sự tương tác của ánh sáng (đoạn 4)', '“…the researchers could develop new algorithms that accurately simulate how light interacts…”',
+               'Chỗ trống = “algorithms”.'),
+        37: ex(37, 'opaque and flat', 'hệ thống CGI đời đầu đã giả định sai điều gì về da người (đoạn 1)', '“…CGI often treats skin as opaque and flat (two-dimensional), whereas real skin is translucent…” và “Earlier CGI systems that assumed skin was fully opaque…”',
+               'Trả lời “opaque and flat” (ba từ) hoặc “opaque”/“fully opaque”.'),
+        38: ex(38, 'astrophysics', 'lĩnh vực khoa học nào cung cấp khái niệm toán học ban đầu (đoạn 2)', '“…mathematical concepts that date back decades to their use in astrophysics.”',
+               'Câu hỏi về “scientific field” → “astrophysics”.'),
+        39: ex(39, 'light reflection', 'vấn đề thị giác cụ thể nhóm giải quyết sau khi thắng Oscar (đoạn 3)', '“…believing that the fine details of light reflection still were not reproduced convincingly.”',
+               'Vấn đề cụ thể là các chi tiết nhỏ của sự phản xạ ánh sáng → “light reflection”.'),
+        40: ex(40, 'specular and diffuse', 'hai loại phản xạ mà công trình sau này tập trung mô phỏng (đoạn 4)', '“…replicating the phenomenon of specular reflection… and diffuse reflection…”',
+               'Hai loại: specular và diffuse (thứ tự nào cũng được).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('2004: nhóm Stanford của Steve Marschner nhận Oscar; CGI có thể làm diễn viên trẻ/già hơn nhưng khó với cận cảnh vì da và vải khó tái tạo; vấn đề chính là CGI coi da đục và phẳng. → Q27–Q29, Q37.')),
+        P(R('(2) ', b=True), R('Hệ thống mô phỏng độ trong mờ của da (subsurface scattering), dựa trên toán học từ thiên văn vật lý; trong 2 năm mọi hãng VFX lớn đều dùng. → Q30, Q31, Q38.')),
+        P(R('(3) ', b=True), R('Sau giải, nhóm tiếp tục cải thiện sự phản xạ ánh sáng, dùng chụp cắt lớp vi tính (tia bức xạ, ghép ảnh nhiều góc). → Q32–Q34, Q39.')),
+        P(R('(4) ', b=True), R('Bản đồ 3D vi cấu trúc → thuật toán mô phỏng ánh sáng; phản xạ gương (specular) và khuếch tán (diffuse). → Q35, Q36, Q40.')),
+    ]
+    return tier_s('science-and-filmmaking', 11, 'Science and Filmmaking', 'dol/film', 27, 40, 1, ans, E,
+                  'Real Test 2026 Q3 Test 2 · Reading Passage 3', reading)
+
+
+def strizic():
+    ans = {27: 'A', 28: 'D', 29: 'B', 30: 'C', 31: 'F', 32: 'E', 33: 'NO', 34: 'YES', 35: 'NOT GIVEN', 36: 'NO',
+           37: 'NO', 38: 'A', 39: 'C', 40: 'D'}
+    E = {
+        27: ex(27, 'A', 'người cùng Strizic làm một cuốn sách về Melbourne (đoạn 2)', '“…his partnership with the critic and historian David Saunders, with whom he produced Melbourne: A Portrait in 1960.”',
+               'Cuốn sách về Melbourne là Melbourne: A Portrait, làm cùng David Saunders → A.'),
+        28: ex(28, 'D', 'người biên tập cuốn Involvement (đoạn 6)', '“…Involvement (1968), a limited-edition art book edited by Andrew Grimwade.”',
+               '“edited by Andrew Grimwade” → D.'),
+        29: ex(29, 'B', 'người thiết kế bìa Melbourne: A Portrait (đoạn 2)', '“The book’s bright and cheerful cover, designed by Leonard French…”',
+               '“cover, designed by Leonard French” → B.'),
+        30: ex(30, 'C', 'cách thể hiện thành phố trong sách đã truyền cảm hứng cho Melbourne: A Portrait (đoạn 3)', '“…the idea for Melbourne: A Portrait had been shaped by his father’s earlier work… Strizic deliberately sought to emulate this contemplative approach.”',
+               'Ý tưởng của cuốn sách chịu ảnh hưởng từ tác phẩm của cha ông → C (Strizic’s father).'),
+        31: ex(31, 'F', 'người cộng tác để kết hợp “photochrome” với ảnh hồng ngoại (đoạn 8)', '“…his collaboration with Stanislav Ostoja-Kotkowski in 1970 on a twelve-metre mural… which merged infrared photography with Strizic’s experimental prints.”',
+               'Bức tranh tường 1970 kết hợp ảnh hồng ngoại với các bản in thử nghiệm của Strizic → F.'),
+        32: ex(32, 'E', 'người viết phần văn bản nhằm đặt sự hợp tác vào khung văn hóa rộng hơn (đoạn 6)', '“The accompanying text, written by Geoffrey Dutton, sought to place the collaboration in a grand cultural framework.”',
+               '“provided the written material” = “accompanying text, written by”; “broader cultural significance” = “grand cultural framework” → E.'),
+        33: ex(33, 'NO', '2000 Weeks và photo-roman đi kèm thành công với công chúng (đoạn 5)', '“…it failed at the box office, and Strizic’s book met a similar fate.”',
+               'Phim thất bại phòng vé và cuốn sách cũng chịu số phận tương tự → NO.'),
+        34: ex(34, 'YES', 'chân dung của Strizic trong Involvement được trưng bày tại Phòng tranh quốc gia Victoria năm 1968 (đoạn 6)', '“These images were exhibited in 1968 at the National Gallery of Victoria under the title Some Australian Personalities…”',
+               '“These images” chỉ các bức chân dung trong Involvement → YES.'),
+        35: ex(35, 'NOT GIVEN', 'Strizic là một trong những người đầu tiên ghi lại tác phẩm Sculptron (đoạn 7)', '“…producing the only surviving photographic record of Bilu’s interactive electronic work Sculptron (1967).”',
+               'Bài nói ông tạo ra bản ghi hình ảnh duy nhất còn tồn tại, nhưng không nói ông có phải một trong những người đầu tiên ghi lại hay không → NOT GIVEN.'),
+        36: ex(36, 'NO', 'bức tranh tường Ciba-Geigy được làm hoàn toàn từ ảnh hồng ngoại (đoạn 8)', '“…a twelve-metre mural… which merged infrared photography with Strizic’s experimental prints.”',
+               'Bức tranh kết hợp ảnh hồng ngoại VỚI các bản in thử nghiệm, không phải “entirely” hồng ngoại → NO.'),
+        37: ex(37, 'NO', 'Strizic chỉ được nhớ đến như một nhiếp ảnh gia hoài cổ về Melbourne (đoạn cuối)', '“Yet such a label oversimplifies his contribution.”',
+               'Tác giả phản đối cách gọi này vì nó đơn giản hóa → NO (từ “solely” là bẫy).'),
+        38: ex(38, 'A', 'Melbourne: A Portrait nhận giải Sách của năm (đoạn 2)', '“In 1961 it was awarded Book of the Year…”', '→ 1961 (A).'),
+        39: ex(39, 'C', 'Strizic cộng tác với Robin Boyd trong Living in Australia (đoạn 9)', '“A notable example was his collaboration with Stanislav Ostoja-Kotkowski in 1970… That same year, Strizic worked with… Robin Boyd on Living in Australia…”',
+               '“That same year” = 1970 (năm của bức tranh tường ở đoạn trước) → C.',
+               '1968 là năm Involvement; 1988 là triển lãm — dễ nhầm nếu không nối “that same year” với 1970.'),
+        40: ex(40, 'D', 'Strizic xem lại tư liệu ảnh Melbourne đầu tiên cho một cuộc triển lãm (đoạn 9)', '“In 1988 he returned to his earliest negatives of Melbourne, staging an exhibition…”', '→ 1988 (D).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Strizic là nhiếp ảnh gia di cư châu Âu cuối cùng của thế hệ sau Thế chiến II; sự nghiệp đa dạng: nhiều phong cách, in ấn mới, thiết kế sách, tranh tường, giảng dạy.')),
+        P(R('(2) ', b=True), R('Từ Zagreb đến Melbourne (1950); cùng David Saunders làm Melbourne: A Portrait (1960), in offset, bìa của Leonard French, Sách của năm 1961. → Q27, Q29, Q38.')),
+        P(R('(3) ', b=True), R('Ý tưởng sách chịu ảnh hưởng từ cuốn Light and Shade của cha ông. → Q30.')),
+        P(R('(4) ', b=True), R('Thập niên 60–70: chụp ngược sáng, bóng đổ; cuối 70 các bản in màu thử nghiệm làm Melbourne như ảo giác.')),
+        P(R('(5) ', b=True), R('Sun Books, 2000 Weeks (photo-roman) thất bại. → Q33.')),
+        P(R('(6) ', b=True), R('Involvement (1968): biên tập Andrew Grimwade, văn bản Geoffrey Dutton; thiết kế kém nhưng chân dung được triển lãm 1968. → Q28, Q32, Q34.')),
+        P(R('(7) ', b=True), R('Cộng tác với Krimper, John Davis, Asher Bilu (Sculptron). → Q35.')),
+        P(R('(8) ', b=True), R('Tranh tường 1970 với Ostoja-Kotkowski. → Q31, Q36.')),
+        P(R('(9) ', b=True), R('Living in Australia với Robin Boyd (cùng năm 1970), giảng dạy, triển lãm 1988. → Q39, Q40.')),
+        P(R('(10) ', b=True), R('Nhãn “nhà biên niên hoài cổ” là đơn giản hóa; ông xứng đáng vị trí quan trọng trong văn hóa thị giác Úc. → Q37.')),
+    ]
+    return tier_s('mark-strizic-a-career-of-an-australian-photographer', 15, 'Mark Strizic: The career of an Australian photographer',
+                  'dol/strizic', 27, 40, 0, ans, E, 'Real Test 2026 Q3 Test 1 · Reading Passage 3', reading,
+                  shown_title='Mark Strizic: A career of an Australian photographer', retitle={27: 'List of People', 38: 'List of Dates'})
+
+
+def social_history():
+    ans = {27: 'C', 28: 'F', 29: 'D', 30: 'H', 31: 'A', 32: 'NO', 33: 'YES', 34: 'NO', 35: 'NOT GIVEN',
+           36: 'D', 37: 'B', 38: 'B', 39: 'C', 40: 'A'}
+    E = {
+        27: ex(27, 'C', 'lịch sử đã quá bận tâm với việc tìm kiếm … của các nhà nghiên cứu muốn thăng tiến (đoạn 1)', '“…the need for the researcher to provide new insights in order to gain professional advancement often counts for more than the intrinsic interest of the topic.”',
+               '“new insights” = “originality” → C.'),
+        28: ex(28, 'F', 'lịch sử xã hội gắn chặt hơn với … của công chúng (đoạn 2)', '“It mobilises popular enthusiasm and engages popular passions.”',
+               '“enthusiasm” và “passions” = “interests and feelings” → F.'),
+        29: ex(29, 'D', 'tránh sự tập trung truyền thống vào … (đoạn 2)', '“…directed against the ‘Great Man’ theories that originally characterised history…”',
+               '“Great Man” = “important people” → D.'),
+        30: ex(30, 'H', 'và sự tập trung về sau vào … (đoạn 2)', '“…the tedious focus on bureaucratic issues that subsequently dominated the 1920s and 30s.”',
+               '“bureaucratic issues” = “organisational matters” → H.'),
+        31: ex(31, 'A', 'cách giảng dạy …, lấy từ các môn học khác nhau (đoạn 2)', '“…the adoption of multi-disciplinary perspectives rather than a narrow historical interpretation.”',
+               '“multi-disciplinary perspectives” trong cách dạy → “methodology” → A.'),
+        32: ex(32, 'NO', 'sự trỗi dậy của lịch sử xã hội dẫn đến cuộc cách mạng văn hóa thập niên 1960 (đoạn 3)', '“Social history emerged… from the cultural revolution of the 1960s…”',
+               'Quan hệ nhân quả ngược lại: cuộc cách mạng văn hóa sinh ra lịch sử xã hội → NO.'),
+        33: ex(33, 'YES', 'sử gia xã hội thường nghiên cứu giai đoạn muộn hơn sử gia truyền thống (đoạn 3)', '“Whereas traditional history had focused on the 12th to 17th centuries, social history was apt to make its historical homeland in the 19th century.”',
+               'Thế kỷ 19 muộn hơn thế kỷ 12–17 → YES.'),
+        34: ex(34, 'NO', 'điện ảnh Anh thập niên 1960 thiếu nhân vật tầng lớp lao động (đoạn 4)', '“…New Wave British cinema, with its working-class protagonists…”',
+               'Điện ảnh Anh có nhân vật chính thuộc tầng lớp lao động → NO.'),
+        35: ex(35, 'NOT GIVEN', 'việc mất tôn trọng quyền uy là nguyên nhân chính gây ra các vấn đề xã hội (đoạn 4)', '“…a much more widespread collapse of social deference, and a questioning of authority figures of all kinds.”',
+               'Bài nêu hiện tượng mất tôn trọng quyền uy nhưng không nói nó gây ra vấn đề xã hội nào → NOT GIVEN.'),
+        36: ex(36, 'D', 'điểm được nêu về “nostalgia industry” (đoạn 5)', '“…emerged as a kind of negative counterpart to the otherwise dominant modernisation of the decade…”',
+               '“negative counterpart to the dominant modernisation” = chống lại xu hướng thống trị thời đó → “It opposed the dominant trend of the time”.',
+               'B quá mạnh (“abandonment of modernisation”).'),
+        37: ex(37, 'B', 'ở đoạn 6, tác giả nêu rằng thập niên 1960 (đoạn 6)', '“Industrial archaeology… elevated disused factories and mills to the status of national monuments.”',
+               'Các nhà máy cũ được nâng lên thành di tích quốc gia → có sự quan tâm mới đến các tòa nhà công nghiệp truyền thống → B.'),
+        38: ex(38, 'B', 'đến thập niên 1970, các sử gia tin rằng (đoạn 7)', '“…by the 1970s the sense of disenchantment had crystallised into an idealised view of the past…” (disenchantment with post-war social change)',
+               'Sự vỡ mộ với thay đổi xã hội thời hậu chiến → quan điểm lý tưởng hóa quá khứ → “modern life is not necessarily an improvement on the past”.'),
+        39: ex(39, 'C', 'vấn đề liên quan đến việc dùng chi tiết của sử gia xã hội (đoạn 8)', '“The facts accumulated may leave no conceptual space for the great absences, for the many areas where the documentary record is silent.”',
+               'Quá nhiều chi tiết nhỏ có thể bỏ sót những vấn đề lớn hơn → C.'),
+        40: ex(40, 'A', 'tác giả khuyên lịch sử xã hội phải (đoạn 10)', '“…far more weight needs to be given to the effects of insecurities and emergencies—the fears that shadow the growing up of children, the oppositions we encounter…”',
+               'Cần chú ý hơn đến nỗi sợ, bất an = cảm xúc tiêu cực trong đời sống hằng ngày → A.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Lịch sử học thuật bị chi phối bởi nhu cầu tạo ra điều mới của nhà nghiên cứu. → Q27.')),
+        P(R('(2) ', b=True), R('Lịch sử xã hội khác: gắn với công chúng, phản đối “Great Man” và các vấn đề hành chính, giảng dạy đa ngành. → Q28–Q31.')),
+        P(R('(3) ', b=True), R('Xuất hiện từ cách mạng văn hóa thập niên 60; chọn thế kỷ 19 thay vì 12–17. → Q32, Q33.')),
+        P(R('(4) ', b=True), R('Tương đồng với điện ảnh New Wave và Pop art; mất kính trọng quyền uy. → Q34, Q35.')),
+        P(R('(5) ', b=True), R('“Nostalgia industry” là đối trọng với hiện đại hóa. → Q36.')),
+        P(R('(6) ', b=True), R('Khảo cổ công nghiệp, nhà thợ được phục hồi, câu lạc bộ dân ca. → Q37.')),
+        P(R('(7) ', b=True), R('Thập niên 70: nhìn quá khứ lý tưởng hóa, tôn vinh người bình thường. → Q38.')),
+        P(R('(8) ', b=True), R('Thiên kiến cũ vẫn còn: tích lũy chi tiết nhưng bỏ sót những khoảng trống. → Q39.')),
+        P(R('(9) ', b=True), R('Sự đồng cảm làm ta tự mãn và thiếu tự phản tỉnh.')),
+        P(R('(10) ', b=True), R('Muốn có tiềm năng lật đổ, lịch sử xã hội phải “gây bất an” hơn: chú ý nỗi sợ, xung đột. → Q40.')),
+        P(R('(11) ', b=True), R('Khái niệm “người bình thường” là hạ cố; Raymond Williams: không có “quần chúng”, chỉ có cách nhìn người khác như quần chúng.')),
+    ]
+    return tier_s('what-is-social-history', 33, 'What is social history', 'dol/socialhist', 27, 40, 0, ans, E,
+                  'Forecast Test 2026 Q4 Test 3 · Reading Passage 3', reading, force={36: 'mcq'},
+                  shown_title='What is social history?')
+
+
+def talbot_park():
+    ans = {27: 'vi', 28: 'viii', 29: 'v', 30: 'iii', 31: 'ix', 32: 'iv', 33: 'ii', 34: 'D', 35: 'B', 36: 'C',
+           37: 'density', 38: 'architects', 39: 'cost', 40: 'garden'}
+    heads = [('i', 'Financial hardship of community'),
+             ('ii', 'A good tendency of strengthening the supervision'),
+             ('iii', 'Details of plans for the community’s makeover and upgrade'),
+             ('iv', 'Architecture suits families of various ethnic origins'),
+             ('v', 'Problems arise when the mentality of alienation developed later'),
+             ('vi', 'Introduction of a social housing community with unexpected high standard'),
+             ('vii', 'A practical design and the need to assist and cooperate in the future'),
+             ('viii', 'Closer relationship among neighbors in the original site'),
+             ('ix', 'Different needs from a makeup of a low financial background should be considered'),
+             ('x', 'How to make the community feel safe'),
+             ('xi', 'A plan with details for house structure')]
+    lead = match_group(27, 33, [P(R('The passage has seven paragraphs, '), R('A–G', b=True), R('.')),
+                                P(R('From the list of headings below choose the most suitable heading for each paragraph.'))],
+                       'List of Headings', heads, [f'Paragraph {c}' for c in 'ABCDEFG'])
+    E = {
+        27: ex(27, 'vi', 'đoạn A', '“It doesn’t look like social housing… There is no reason why public housing should look cheap…” (khu nhà từng bị coi là “ghetto” nay có kiến trúc đẹp như khu giàu).',
+               'Đoạn A giới thiệu khu nhà xã hội Talbot Park với chất lượng cao ngoài mong đợi → vi.'),
+        28: ex(28, 'viii', 'đoạn B', '“Initially, there was a strong sense of a family-friendly community… We had respect for our neighbours…”',
+               'Đoạn B nói về mối quan hệ gần gũi giữa hàng xóm ở khu nhà ban đầu → viii.'),
+        29: ex(29, 'v', 'đoạn C', '“…a ‘them and us’ mentality developed, and residents interacted with their neighbours less… buildings were deteriorating… petty crime…”',
+               'Đoạn C nói tâm lý xa cách xuất hiện về sau, kéo theo nhiều vấn đề → v.'),
+        30: ex(30, 'iii', 'đoạn D', '“…in 2002 Housing New Zealand decided the properties needed upgrading… refurbishing all 108 star flat units, removing the multis and building 111 new homes… mix, match and manage.”',
+               'Đoạn D trình bày chi tiết kế hoạch cải tạo → iii.'),
+        31: ex(31, 'ix', 'đoạn E', '“…the demographics for the surrounding Tamaki area are sobering… a high concentration of households with incomes in the $5000 to $15,000 range…”',
+               'Đoạn E mô tả nền tảng kinh tế thấp của khu vực → ix.'),
+        32: ex(32, 'iv', 'đoạn F', '“The design is for people with different culture background,” says architect James Lunday…',
+               'Đoạn F nói thiết kế phù hợp những gia đình có nền văn hóa khác nhau → iv.'),
+        33: ex(33, 'ii', 'đoạn G', '“…a new standard of social control… ‘intensive tenancy management’… frequent inspections… strict rules…”',
+               'Đoạn G nói về việc tăng cường giám sát/kiểm soát → ii.'),
+        34: ex(34, 'D', 'thiết kế nên đáp ứng nền văn hóa đa chủng tộc (đoạn F)', '“The design is for people with different culture background,” says architect James Lunday of Common Ground…',
+               'Người nói thiết kế phải hợp với nền văn hóa khác nhau là James Lunday → D.'),
+        35: ex(35, 'B', 'quy định và kiểm soát xã hội là cần thiết để môi trường sống tốt hơn (đoạn G)', '“The focus is on frequent inspections, helping tenants to get to know each other and trying to create an environment of respect for neighbours,” says Bodman. “…some strict rules…”',
+               'Bodman nói về kiểm tra thường xuyên và các quy định nghiêm → B.'),
+        36: ex(36, 'C', 'tổ chức nhiều hoạt động cộng đồng để thắt chặt quan hệ (đoạn G)', '“Housing New Zealand has also been active in organising morning teas and street barbecues… ‘…you have to actually help them to live closer together…’ says Bracey.”',
+               'Bracey nhấn mạnh phải giúp mọi người sống gần nhau, thông qua các hoạt động gặp gỡ → C.'),
+        37: ex(37, 'density', 'kế hoạch không tận dụng tối đa … cho phép (đoạn D)', '“The master renewal plan didn’t take advantage of the maximum accommodation density allowable…”',
+               '“density” (một từ).'),
+        38: ex(38, 'architects', 'nhiều … cùng thiết kế (đoạn D)', '“Mix up the housing with various plans from a mix of architects…”',
+               '“architects”.'),
+        39: ex(39, 'cost', 'xây nhà trong … thấp (đoạn D)', '“Inevitably cost comes into the equation. ‘If you’re going to build low-cost homes…’”',
+               'Gap “within low ___” → “cost”.'),
+        40: ex(40, 'garden', 'nhà truyền thống trong … riêng (đoạn F)', '“…a nice house in its own garden with a bit of space and good indoor-outdoor flow.”',
+               '“garden”.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(A) ', b=True), R('Talbot Park (Glen Innes, Auckland) từng là khu nhà xã hội tệ nạn, sau cải tạo 48 triệu đô trông không giống nhà xã hội. → Q27.')),
+        P(R('(B) ', b=True), R('Khu đất xây thập niên 1960, ban đầu cộng đồng thân thiện. → Q28.')),
+        P(R('(C) ', b=True), R('Cuối thập niên 1970 tâm lý “chúng ta và họ”, nhà xuống cấp, tội phạm vặt. → Q29.')),
+        P(R('(D) ', b=True), R('2002: kế hoạch cải tạo “mix, match, manage”, mật độ, kiến trúc sư khác nhau, chi phí thấp. → Q30, Q37–Q39.')),
+        P(R('(E) ', b=True), R('Khu Tamaki nghèo: thu nhập thấp, phần lớn là nhà nhà nước. → Q31.')),
+        P(R('(F) ', b=True), R('Thiết kế phù hợp nhiều nền văn hóa; nhà riêng có vườn. → Q32, Q34, Q40.')),
+        P(R('(G) ', b=True), R('Quản lý thuê nhà chặt chẽ, quy định nghiêm, hoạt động giao lưu. → Q33, Q35, Q36.')),
+    ]
+    return tier_s('urban-revitalization-transforming-talbot-park-in-auckland', 34, 'Urban Revitalization Transforming Talbot Park in Auckland',
+                  'dol/talbot', 27, 40, 0, ans, E, 'DOL Reading Passage (2026)', reading, skip_first=True, lead_groups=[lead],
+                  shown_title='Urban Revitalization: Transforming Talbot Park in Auckland',
+                  fix=[(' . Finally', '. Finally'), (' , which', ', which')], retitle={34: 'List of People'})
+
+
 def main():
     ps = [stevenson(), children(), rebranding(), landscapes(), mobile(), origin(), mahy(), rights_for_apes(), music(),
-          headphones(), megafauna(), musical_expert(), rome(), voynich(), deaf_to_music(), class_size()]
+          headphones(), megafauna(), musical_expert(), rome(), voynich(), deaf_to_music(), class_size(),
+          tuatara(), science_filmmaking(), strizic(), social_history(), talbot_park()]
     for p in ps:
         for g in p['groups']:
             for n in g['numbers']:

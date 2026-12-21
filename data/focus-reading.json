@@ -22623,6 +22623,6377 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "the-tuatara-past-and-future",
+   "order": "10",
+   "number": "10",
+   "group": "Tier S",
+   "head": [
+    {
+     "runs": [
+      {
+       "t": "Real Test 2026 Q3 Test 3 · Reading Passage 3"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "t": "The tuatara—past and future"
+    }
+   ],
+   "standfirst": null,
+   "body": [
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "The New Zealand species of lizard, the tuatara, is firmly embedded in the national psyche: an icon for today which dates from the age of dinosaurs; an ancient reptile commemorated on the back of the five cent coin. New Zealanders feel an affinity with the tuatara, and accept that active conservation management is required to ensure it will be among the legacies left to future generations."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "When European explorers reached New Zealand in 1769 they found two large islands, which together they called the 'mainland', and many tiny offshore islands around the coast. The naturalists who came with the explorers disregarded the tuatara, though it is improbable none were seen. Only several decades later did a tuatara specimen reach the British Museum, where it was eventually classified as just another type of lizard. One of the first scientists who realized that aspects of tuatara anatomy were odd—unchanged for tens of thousands of years—was Albert Gunther in 1876. Gunther believed the tuatara was one of the most valuable objects in zoological anatomical collections, and also noted, in passing, the reptile was likely to become extinct. From today's perspective, it is striking that Gunther expressed no concern about the probable demise of the tuatara. He and his contemporaries were products of their age, strongly influenced by Charles Darwin's theory, which had only recently been published. Their views were something like this: Extinction is a natural process. It is sad that species disappear, but that is part of nature."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "There is a second important aspect of Gunther's work. He recorded, correctly, that some of the mammals introduced by Europeans were predators of the tuatara—particularly rats. But what he did not realise was that New Zealand has two species of rat, both introduced, both with an appetite for tuatara: the ship's rat came with European explorers and settlers, but the kiore rat had already been in the country for hundreds of years, brought by Polynesians from the Pacific Islands. Gunther failed to recognise the distinction, believing all rats to be a relatively recent introduction."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Little further research was conducted until Ian Crook of the NZ Wildlife Service published his findings in 1973, which can be summarised as follows. Tuatara thrive on offshore islands with no rats. Tuatara never survived on islands with ship's rats. On a few islands, small and declining populations of tuatara occur with the kiore. This should not be seen, however, as evidence that tuatara and kiore can coexist. Rather, Crook proposed, kiore probably only arrived recently on such islands, and thus the small populations represent extinctions in progress."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Throughout the 1990s, Richard Holdaway and his colleagues at Victoria University in Wellington documented the surprising discovery that kiore probably arrived about 1800 years ago, although the human population of New Zealand is thought to be no older than 800 years. How is this possible? Presumably, Holdaway argued, the kiore were brought by Polynesian explorers who visited the country but did not settle. Thereafter, the rats were agents of ecological warfare, exterminating perhaps 1000-3000 species. Thus, tuatara and many other species were already rare or extinct when permanent human inhabitants—the Maori—arrived around 1300. This hypothesis is still being debated, but the evidence continues to accumulate in its favour."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Conservation practice has changed dramatically since Crook's findings were published in 1973. Eradication of rats from any given environment was believed to be virtually impossible until about 1980, but since then has become routine. Enormous conservation benefits are accruing as newly rat-free offshore islands are providing sanctuaries for the country's rarest species. In 1995, for example, Nicola Nelson of the Department of Conservation established 68 tuatara on Ti Island. Since then, four more populations of tuatara have been established elsewhere under similar conditions. Today, numbers of tuatara are still a fraction of what they once were, but for the first time in 1800 years the decline has been reversed."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "While the recovery of rare species is itself a good thing, the truly significant outcome of this research is that it liberates the imagination. If we can remove predatory introduced mammals from islands, why not from the mainland too? Perhaps the questions we ask should demonstrate even more visionary ambition. Can non-mammalian pests also be removed from the mainland? Our rivers, for example, are full of surrogate rats, in the form of introduced species of fish called trout. Some day more people will understand that trout have replaced a whole native fauna in our waterways, just as rats replaced tuatara on the mainland. Will such knowledge lead to the creation of mainland aquatic islands where we can once again establish those species of indigenous fish that used to live in our rivers? Similarly, can bellbirds and tuis replace birds like starlings and mynahs?"
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "The answers to such questions are uncertain, and opposing views will doubtless be fiercely debated. But the role of scientific knowledge in illuminating the past will be crucial. Just as we now no longer tolerate extinction, in the future we may no longer accept a mainland devoid of the biological wonders of our past such as tuatara. Conservation is thus not primarily about the past but about imagining and then creating the future we wish for our children and ourselves. For 80 million years until humans arrived, tuatara occurred throughout New Zealand—might they do so again?"
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "groups": [
+    {
+     "type": "mcq",
+     "title": "Questions 27–31",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Choose the correct letter, A, B, C or D."
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": [
+        {
+         "t": "What are we told about the Europeans who arrived in 1769?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "They thought there was only one large island."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "They had not come to study natural history."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "They had no interest in the tuatara."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "They sent a tuatara to the British Museum."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 28,
+       "stem": [
+        {
+         "t": "What does the writer say about Albert Gunther in paragraph 2?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "He believed the tuatara could fetch a high price."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "He was typical of his generation of scientists."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "He disagreed with Charles Darwin's theory."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "He wanted to stop the tuatara becoming extinct."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 29,
+       "stem": [
+        {
+         "t": "What did Albert Gunther think about the rats in New Zealand?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "They did not eat the tuatara."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "There was one species of rat."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "There had always been rats in New Zealand."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "They were killed by Polynesians."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 30,
+       "stem": [
+        {
+         "t": "What did Ian Crook conclude from his research?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "Tuatara are safe on small islands."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "Ship's rats kill more tuatara than kiore."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "Kiore cannot swim to offshore islands."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "Rats and tuatara cannot live together."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 31,
+       "stem": [
+        {
+         "t": "What were the findings of Richard Holdaway's research?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "Maori settled more recently than previously thought."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "The first Polynesian explorers formed permanent settlements."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "Ship's rats are the oldest rat species in the country."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "Rats caused extinctions before any humans settled."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ynng",
+     "title": "Questions 32–35",
+     "numbers": [
+      32,
+      33,
+      34,
+      35
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "YES",
+         "b": true
+        },
+        {
+         "t": "\tif the statement agrees with the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NO",
+         "b": true
+        },
+        {
+         "t": "\tif the statement contradicts the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": "\tif it is impossible to say what the writer thinks about this"
+        }
+       ]
+      }
+     ],
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "questions": [
+      {
+       "n": 32,
+       "stem": [
+        {
+         "t": "The available research supports Holdaway's theory but it has not been proved."
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": [
+        {
+         "t": "Nowadays, it is possible to totally destroy a population of rats on a small island."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": [
+        {
+         "t": "Crook was the first person to recognize the potential of offshore islands as sanctuaries."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "stem": [
+        {
+         "t": "Tuatara numbers are continuing to fall."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "bank",
+     "title": "Questions 36–40",
+     "numbers": [
+      36,
+      37,
+      38,
+      39,
+      40
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Complete the summary using the list of words, A-H, below."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "What conclusions can we draw?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "The most important result of the tuatara research is that it frees our "
+        },
+        {
+         "gap": 36
+        },
+        {
+         "t": " . Should we now go further and consider reintroducing "
+        },
+        {
+         "gap": 37
+        },
+        {
+         "t": " to our mainland rivers? For example, there are many similarities between rats and "
+        },
+        {
+         "gap": 38
+        },
+        {
+         "t": " . Perhaps our children will come to believe in the "
+        },
+        {
+         "gap": 39
+        },
+        {
+         "t": " of species, in the same way that our generation refuses to accept "
+        },
+        {
+         "gap": 40
+        },
+        {
+         "t": " ."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "natural evolution"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "imagination"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "indigenous plants"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "trout"
+         }
+        ]
+       },
+       {
+        "key": "E",
+        "runs": [
+         {
+          "t": "pollution"
+         }
+        ]
+       },
+       {
+        "key": "F",
+        "runs": [
+         {
+          "t": "restoration"
+         }
+        ]
+       },
+       {
+        "key": "G",
+        "runs": [
+         {
+          "t": "native fish"
+         }
+        ]
+       },
+       {
+        "key": "H",
+        "runs": [
+         {
+          "t": "extinction"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "key": {
+    "27": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(điều được nói về những người châu Âu đến năm 1769 (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The naturalists who came with the explorers disregarded the tuatara, though it is improbable none were seen.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “disregarded the tuatara” = không để ý/không quan tâm đến tuatara → “They had no interest in the tuatara”."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " A: họ thấy hai hòn đảo lớn (không phải một). B: bài không nói họ không đến để nghiên cứu tự nhiên (họ đi cùng các nhà tự nhiên học). D: mẫu vật chỉ đến Bảo tàng Anh “several decades later”, không phải do những người này gửi."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(điều được nói về Albert Gunther (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “He and his contemporaries were products of their age, strongly influenced by Charles Darwin’s theory…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “products of their age” = tiêu biểu cho thế hệ của ông → “He was typical of his generation of scientists”."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " C ngược lại: Gunther chịu ảnh hưởng mạnh của thuyết Darwin. D ngược lại: ông chỉ nhận xét “en passant” rằng tuatara có thể tuyệt chủng và không tỏ ra lo ngại."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Gunther nghĩ gì về chuột ở New Zealand (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…New Zealand has two species of rat… Gunther failed to recognise the distinction, believing all rats to be a relatively recent introduction.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Gunther không nhận ra có HAI loài chuột, nên ông cho rằng chỉ có một loài → “There was one species of rat”."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " A: ông ghi nhận chuột là kẻ săn tuatara. C: ông cho rằng chuột mới du nhập gần đây. D không được nói tới."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(kết luận của Ian Crook (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Tuatara thrive on offshore islands with no rats. Tuatara never survived on islands with ship’s rats… populations of tuatara occur with the kiore… should not be seen… as evidence that tuatara and kiore can coexist.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Tổng hợp các phát hiện: tuatara chỉ phát triển ở đảo không có chuột → chuột và tuatara không thể sống chung = “Rats and tuatara cannot live together”."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(kết quả nghiên cứu của Richard Holdaway (đoạn 5))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…kiore probably arrived about 1800 years ago, although the human population of New Zealand is thought to be no older than 800 years… tuatara and many other species were already rare or extinct when permanent human inhabitants—the Maori—arrived.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Chuột kiore đến trước khi có người định cư và đã gây tuyệt chủng nhiều loài → “Rats caused extinctions before any humans settled”."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " A: bài nói người Maori đến khoảng 1300, nhưng đó không phải phát hiện của Holdaway. B: người Polynesia đến thăm “but did not settle”."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "YES",
+     "accept": [
+      "YES"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → YES",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nghiên cứu hiện có ủng hộ giả thuyết của Holdaway nhưng chưa được chứng minh (đoạn 5))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “This hypothesis is still being debated, but the evidence continues to accumulate in its favour.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “still being debated” = chưa được chứng minh; “evidence continues to accumulate in its favour” = nghiên cứu ủng hộ giả thuyết → YES."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "YES",
+     "accept": [
+      "YES"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → YES",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(ngày nay có thể tiêu diệt hoàn toàn quần thể chuột trên một đảo nhỏ (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Eradication of rats from any given environment was believed to be virtually impossible until about 1980, but since then has become routine.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “has become routine” = việc diệt chuột khỏi một môi trường đã trở thành thường lệ, tức là làm được → YES."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Crook là người đầu tiên nhận ra tiềm năng của đảo ngoài khơi làm nơi trú ẩn)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " Bài chỉ nói các đảo mới sạch chuột nay là nơi trú ẩn (đoạn 6) và Crook công bố nghiên cứu năm 1973 (đoạn 4)."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Không có thông tin nào cho biết ai là người đầu tiên nhận ra tiềm năng này → NOT GIVEN."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " Đừng suy ra “first” chỉ vì Crook là người nghiên cứu sau Gunther."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(số lượng tuatara vẫn tiếp tục giảm (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…for the first time in 1800 years the decline has been reversed.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Sự suy giảm đã được đảo ngược → số lượng KHÔNG còn tiếp tục giảm → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "36": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 36 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(kết quả quan trọng nhất là nó giải phóng … của chúng ta (đoạn 7))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the truly significant outcome of this research is that it liberates the imagination.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “liberates the imagination” = “frees our imagination” → B (imagination)."
+        }
+       ]
+      }
+     ]
+    },
+    "37": {
+     "answer": "G",
+     "accept": [
+      "G"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 37 → G",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(có nên đưa … trở lại các dòng sông trên đất liền không (đoạn 7))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…mainland aquatic islands where we can once again establish those species of indigenous fish that used to live in our rivers?”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “indigenous fish” = “native fish” → G."
+        }
+       ]
+      }
+     ]
+    },
+    "38": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 38 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(giữa chuột và … có nhiều điểm giống nhau (đoạn 7))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Our rivers… are full of surrogate rats, in the form of introduced species of fish called trout.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “surrogate rats… trout” → cá hồi trout giống chuột ở chỗ là loài du nhập thay thế hệ động vật bản địa → D (trout)."
+        }
+       ]
+      }
+     ]
+    },
+    "39": {
+     "answer": "F",
+     "accept": [
+      "F"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 39 → F",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(con cái chúng ta sẽ tin vào sự … của các loài (đoạn 8))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Conservation is thus not primarily about the past but about imagining and then creating the future…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bảo tồn là tái tạo/khôi phục lại tương lai → “restoration” (F) của các loài."
+        }
+       ]
+      }
+     ]
+    },
+    "40": {
+     "answer": "H",
+     "accept": [
+      "H"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 40 → H",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(thế hệ chúng ta từ chối chấp nhận … (đoạn 8))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Just as we now no longer tolerate extinction…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “no longer tolerate extinction” = “refuses to accept extinction” → H."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "strategy": [],
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(1) ",
+       "b": true
+      },
+      {
+       "t": "Tuatara là biểu tượng của New Zealand, có từ thời khủng long; người dân chấp nhận cần bảo tồn tích cực."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(2) ",
+       "b": true
+      },
+      {
+       "t": "Năm 1769 các nhà tự nhiên học lờ tuatara; Albert Gunther (1876) nhận ra nó kỳ lạ nhưng không lo ngại nó tuyệt chủng — là sản phẩm của thời đại ảnh hưởng bởi Darwin. → Q27, Q28."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(3) ",
+       "b": true
+      },
+      {
+       "t": "Gunther ghi nhận chuột là kẻ săn tuatara nhưng không biết có hai loài chuột (chuột tàu và kiore). → Q29."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(4) ",
+       "b": true
+      },
+      {
+       "t": "Ian Crook (1973): tuatara sống tốt trên đảo không chuột, không tồn tại ở đảo có chuột tàu; quần thể nhỏ cùng kiore chỉ là tuyệt chủng đang diễn ra. → Q30."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(5) ",
+       "b": true
+      },
+      {
+       "t": "Holdaway: kiore đến khoảng 1800 năm trước, do người Polynesia ghé thăm mang theo, gây tuyệt chủng 1000–3000 loài trước khi người Maori định cư (1300). → Q31, Q32."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(6) ",
+       "b": true
+      },
+      {
+       "t": "Từ ~1980 diệt chuột trở thành thường lệ; các đảo sạch chuột là nơi trú ẩn; 1995 đưa 68 con tuatara lên đảo Ti; lần đầu sau 1800 năm đà suy giảm đã bị đảo ngược. → Q33–Q35."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(7) ",
+       "b": true
+      },
+      {
+       "t": "Ý nghĩa lớn nhất: giải phóng trí tưởng tượng — loại bỏ cả loài du nhập phi thú (cá hồi trout) khỏi sông, phục hồi cá bản địa. → Q36–Q38."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(8) ",
+       "b": true
+      },
+      {
+       "t": "Bảo tồn không chỉ về quá khứ mà là tưởng tượng rồi tạo ra tương lai; tuatara từng có khắp New Zealand 80 triệu năm. → Q39, Q40."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "science-and-filmmaking",
+   "order": "11",
+   "number": "11",
+   "group": "Tier S",
+   "head": [
+    {
+     "runs": [
+      {
+       "t": "Real Test 2026 Q3 Test 2 · Reading Passage 3"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "t": "Science and Filmmaking"
+    }
+   ],
+   "standfirst": {
+    "runs": [
+     {
+      "t": "Academics are now working more with filmmakers who are impressed by the results of their research in computer generated imagery (CGI)",
+      "i": true
+     }
+    ]
+   },
+   "body": [
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Every year the film academy in the USA celebrates the outstanding achievements of the year in a ceremony known as the Oscars. In 2004 a notable event took place: the academic world met the cinematographic world when researchers from Stanford University in the USA were awarded an Oscar. These researchers, led by Steve Marschner, were from the field of Computer Graphics at Stanford. They were part of a growing cohort of computer scientists that has become fundamental to moviemaking. Films have demonstrated that CGI can be used to alter an actor's appearance - making them seem younger, older, more fragile, or more powerful - while still looking surprisingly real. However, this effect only works well if the modified actors are not shown in extreme close-up shots. This is because replicating the detailed textures of skin and fabric is difficult, and the illusion becomes less convincing at close range. Marschner and his team made major progress in accurately and realistically reproducing both skin and cloth. They identified that one of the key problems in making believable computer-generated characters is that CGI often treats skin as opaque and flat (two-dimensional), whereas real skin is translucent and has depth (three-dimensional), meaning it lets some light pass through."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "The group won an Oscar for successfully creating a CGI system that mimics translucency when light enters the skin, scatters underneath, and then exits again. This process, known as subsurface scattering, is based on mathematical concepts that date back decades to their use in astrophysics. Since human skin naturally possesses translucency, it had to be artificially simulated to capture the soft, realistic quality of actual skin. Earlier CGI systems that assumed skin was fully opaque resulted in characters looking artificial and plastic-like. The breakthrough was so important for giving life to digital characters that, within two years of their research being published, every major visual effects company had adopted it in their rendering software."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Even after receiving their award, the researchers remained determined to perfect their work, believing that the fine details of light reflection still were not reproduced convincingly. They examined closely how skin and fabrics reflect light in different ways depending on their physical structure - the precise arrangement of fibers in cloth and the network of fibers in skin. To investigate this, Marschner's team used computerized tomography, a medical imaging technique most familiar for viewing internal organs. Like traditional X-rays, it uses radiation, but instead of producing a single photographic exposure, it combines images taken from multiple angles in a computer, allowing it to capture subtle details invisible in conventional radiographs."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "This advanced imaging provided a highly detailed, three-dimensional map of the microstructure of various materials. By analyzing these maps, the researchers could develop new algorithms that accurately simulate how light interacts with the complex geometry of skin pores and fabric weaves. Their subsequent work focused on replicating the phenomenon of specular reflection, where light glints off individual fibers or skin oils, and diffuse reflection, where light is scattered evenly from a rough surface. This dual approach was crucial for overcoming the final hurdle of achieving photorealism in extreme close-ups, ensuring that a digital character's skin would show pores and fine wrinkles just like real human skin, and that cloth would exhibit the intricate play of light across its woven threads."
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "groups": [
+    {
+     "type": "tfng",
+     "title": "Questions 27–31",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Do the following statements agree with the information given in Reading Passage 3?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "TRUE",
+         "b": true
+        },
+        {
+         "t": "\tif the statement agrees with the information"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "FALSE",
+         "b": true
+        },
+        {
+         "t": "\tif the statement contradicts the information"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": "\tif there is no information on this"
+        }
+       ]
+      }
+     ],
+     "choices": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN"
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": [
+        {
+         "t": "The Oscar awarded in 2004 was the first one ever given for an achievement in CGI."
+        }
+       ]
+      },
+      {
+       "n": 28,
+       "stem": [
+        {
+         "t": "CGI is most effective for altering an actor's appearance in wide shots rather than close-ups."
+        }
+       ]
+      },
+      {
+       "n": 29,
+       "stem": [
+        {
+         "t": "Marschner's team was the first group to identify that human skin is translucent."
+        }
+       ]
+      },
+      {
+       "n": 30,
+       "stem": [
+        {
+         "t": "The mathematical principles behind subsurface scattering were originally developed for filmmaking."
+        }
+       ]
+      },
+      {
+       "n": 31,
+       "stem": [
+        {
+         "t": "All major visual effects companies started using the new subsurface scattering technique before the research was officially published."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Questions 32–36",
+     "numbers": [
+      32,
+      33,
+      34,
+      35,
+      36
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Complete the summary below."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Choose NO MORE THAN TWO WORDS from the passage for each answer."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "After winning the Oscar, the researchers wanted to improve how light"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "gap": 32
+        },
+        {
+         "t": " is shown. They studied how the physical composition of skin and cloth affects this. To do this, they employed "
+        },
+        {
+         "gap": 33
+        },
+        {
+         "t": " , a method from medical science. This technique uses "
+        },
+        {
+         "gap": 34
+        },
+        {
+         "t": " to create composite images from various angles, revealing minute details. The data from this process was used to create a detailed "
+        },
+        {
+         "gap": 35
+        },
+        {
+         "t": " of material structures. The team then created "
+        },
+        {
+         "gap": 36
+        },
+        {
+         "t": " to simulate the interaction of light with these tiny structures."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Questions 37–40",
+     "numbers": [
+      37,
+      38,
+      39,
+      40
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Answer the questions below."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Choose NO MORE THAN THREE WORDS from the passage for each answer."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "What did early CGI systems incorrectly assume about human skin? "
+        },
+        {
+         "gap": 37
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "What scientific field provided the original mathematical concepts for simulating skin translucency? "
+        },
+        {
+         "gap": 38
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "What specific visual problem did the researchers address after winning the Oscar to achieve realism in close-ups? "
+        },
+        {
+         "gap": 39
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Which two types of reflection did the researchers' later work focus on replicating? "
+        },
+        {
+         "gap": 40
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": {
+    "27": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Giải Oscar năm 2004 là giải đầu tiên từng trao cho thành tựu CGI (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “In 2004 a notable event took place… researchers from Stanford University in the USA were awarded an Oscar.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bài chỉ nói nhóm Stanford nhận Oscar năm 2004; không nói đây có phải lần đầu tiên một giải thưởng được trao cho CGI hay không → NOT GIVEN."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " “Notable event” không có nghĩa là “first ever”."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "TRUE",
+     "accept": [
+      "TRUE"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → TRUE",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(CGI hiệu quả hơn khi thay đổi diện mạo diễn viên ở cảnh rộng so với cận cảnh (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…this effect only works well if the modified actors are not shown in extreme close-up shots.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Hiệu ứng chỉ tốt khi KHÔNG quay cận cảnh = hiệu quả hơn ở cảnh rộng → TRUE."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nhóm của Marschner là nhóm đầu tiên nhận ra da người trong mờ (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “They identified that one of the key problems… is that CGI often treats skin as opaque and flat, whereas real skin is translucent…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bài nói họ “identified” vấn đề này nhưng không nói họ là người đầu tiên → NOT GIVEN."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "FALSE",
+     "accept": [
+      "FALSE"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → FALSE",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nguyên lý toán học của subsurface scattering ban đầu được phát triển cho làm phim (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…based on mathematical concepts that date back decades to their use in astrophysics.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Các khái niệm toán học vốn xuất phát từ thiên văn vật lý (astrophysics), không phải từ làm phim → FALSE."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "FALSE",
+     "accept": [
+      "FALSE"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → FALSE",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(mọi công ty hiệu ứng hình ảnh lớn đều dùng kỹ thuật mới trước khi nghiên cứu được công bố (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…within two years of their research being published, every major visual effects company had adopted it…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Họ áp dụng SAU khi nghiên cứu được công bố (trong vòng hai năm), không phải trước → FALSE."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "reflection",
+     "accept": [
+      "reflection"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → reflection",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(họ muốn cải thiện cách … ánh sáng được thể hiện (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…believing that the fine details of light reflection still were not reproduced convincingly.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “light reflection” → chỗ trống là danh từ “reflection”."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "computerized tomography",
+     "accept": [
+      "computerized tomography",
+      "computerised tomography"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → computerized tomography",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(họ dùng …, một phương pháp y khoa (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…Marschner’s team used computerized tomography, a medical imaging technique…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Cụm hai từ: “computerized tomography” (chấp nhận cả “computerised tomography”)."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "radiation",
+     "accept": [
+      "radiation"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → radiation",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(kỹ thuật này dùng … để tạo ảnh ghép từ nhiều góc (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Like traditional X-rays, it uses radiation, but instead of producing a single photographic exposure, it combines images taken from multiple angles…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Chỗ trống = “radiation”."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "three-dimensional map",
+     "accept": [
+      "three-dimensional map",
+      "map"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → three-dimensional map",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(dữ liệu dùng để tạo một … chi tiết của cấu trúc vật liệu (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “This advanced imaging provided a highly detailed, three-dimensional map of the microstructure of various materials.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Cụm trong bài là “three-dimensional map”; chỉ “map” cũng được chấp nhận vì “detailed ___ of material structures” cần danh từ."
+        }
+       ]
+      }
+     ]
+    },
+    "36": {
+     "answer": "algorithms",
+     "accept": [
+      "algorithms"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 36 → algorithms",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nhóm tạo ra … để mô phỏng sự tương tác của ánh sáng (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the researchers could develop new algorithms that accurately simulate how light interacts…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Chỗ trống = “algorithms”."
+        }
+       ]
+      }
+     ]
+    },
+    "37": {
+     "answer": "opaque and flat",
+     "accept": [
+      "opaque and flat",
+      "opaque",
+      "fully opaque",
+      "opaque/flat"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 37 → opaque and flat",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(hệ thống CGI đời đầu đã giả định sai điều gì về da người (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…CGI often treats skin as opaque and flat (two-dimensional), whereas real skin is translucent…” và “Earlier CGI systems that assumed skin was fully opaque…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Trả lời “opaque and flat” (ba từ) hoặc “opaque”/“fully opaque”."
+        }
+       ]
+      }
+     ]
+    },
+    "38": {
+     "answer": "astrophysics",
+     "accept": [
+      "astrophysics"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 38 → astrophysics",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(lĩnh vực khoa học nào cung cấp khái niệm toán học ban đầu (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…mathematical concepts that date back decades to their use in astrophysics.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Câu hỏi về “scientific field” → “astrophysics”."
+        }
+       ]
+      }
+     ]
+    },
+    "39": {
+     "answer": "light reflection",
+     "accept": [
+      "light reflection",
+      "fine details of light reflection"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 39 → light reflection",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(vấn đề thị giác cụ thể nhóm giải quyết sau khi thắng Oscar (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…believing that the fine details of light reflection still were not reproduced convincingly.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Vấn đề cụ thể là các chi tiết nhỏ của sự phản xạ ánh sáng → “light reflection”."
+        }
+       ]
+      }
+     ]
+    },
+    "40": {
+     "answer": "specular and diffuse",
+     "accept": [
+      "specular and diffuse",
+      "diffuse and specular",
+      "specular and diffuse reflection",
+      "diffuse and specular reflection"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 40 → specular and diffuse",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(hai loại phản xạ mà công trình sau này tập trung mô phỏng (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…replicating the phenomenon of specular reflection… and diffuse reflection…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Hai loại: specular và diffuse (thứ tự nào cũng được)."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "strategy": [],
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(1) ",
+       "b": true
+      },
+      {
+       "t": "2004: nhóm Stanford của Steve Marschner nhận Oscar; CGI có thể làm diễn viên trẻ/già hơn nhưng khó với cận cảnh vì da và vải khó tái tạo; vấn đề chính là CGI coi da đục và phẳng. → Q27–Q29, Q37."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(2) ",
+       "b": true
+      },
+      {
+       "t": "Hệ thống mô phỏng độ trong mờ của da (subsurface scattering), dựa trên toán học từ thiên văn vật lý; trong 2 năm mọi hãng VFX lớn đều dùng. → Q30, Q31, Q38."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(3) ",
+       "b": true
+      },
+      {
+       "t": "Sau giải, nhóm tiếp tục cải thiện sự phản xạ ánh sáng, dùng chụp cắt lớp vi tính (tia bức xạ, ghép ảnh nhiều góc). → Q32–Q34, Q39."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(4) ",
+       "b": true
+      },
+      {
+       "t": "Bản đồ 3D vi cấu trúc → thuật toán mô phỏng ánh sáng; phản xạ gương (specular) và khuếch tán (diffuse). → Q35, Q36, Q40."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mark-strizic-a-career-of-an-australian-photographer",
+   "order": "15",
+   "number": "15",
+   "group": "Tier S",
+   "head": [
+    {
+     "runs": [
+      {
+       "t": "Real Test 2026 Q3 Test 1 · Reading Passage 3"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "t": "Mark Strizic: A career of an Australian photographer"
+    }
+   ],
+   "standfirst": null,
+   "body": [
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Mark Strizic, who passed away in December last year, was the last representative of a remarkable generation of European émigré photographers who settled in Australia after the Second World War. Alongside Wolfgang Sievers and Henry Talbot, Strizic contributed significantly to the visual culture of his adopted country. Yet, unlike many of his contemporaries, whose reputations were largely based on industrial or commercial photography, Strizic developed a career that was unusually complex. Over a span of five decades, he explored multiple photographic styles, experimented with new printing processes, engaged in book design, produced large-scale murals, and participated actively in teaching the next generation of photographers."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "After his arrival in Melbourne from Zagreb in 1950, Strizic initially studied science, but soon turned to photography. From the mid-1950s he began to establish himself, not only through individual works but also through collaborations. One of his most enduring achievements was his partnership with the critic and historian David Saunders, with whom he produced Melbourne: A Portrait in 1960. The book was distinctive for its use of offset printing, a relatively new process at the time, which allowed photographs and text to be integrated seamlessly on the page. Strizic, as both photographer and designer, arranged his images so that one composition flowed into the next, often leaving areas of blank space or floating lines of text to balance the spreads. The result was a visually coherent book, which also carried an ambitious cultural agenda: Saunders' text was printed in Italian and German as well as English, suggesting an international readership. The book's bright and cheerful cover, designed by Leonard French, contributed to its appeal. In 1961 it was awarded Book of the Year, recognition not only of the photographs themselves but of the integrated design of the whole publication."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Strizic later admitted that the idea for Melbourne: A Portrait had been shaped by his father's earlier work. His father, an architect in Zagreb, had published Light and Shade in 1955, a reflective \"city book\" in the European style, which contrasted sharply with the more commercial boosterism of contemporary Australian publications. Strizic deliberately sought to emulate this contemplative approach, presenting Melbourne as a modern yet cultured metropolis."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "During the 1960s and 70s, Strizic continued to photograph the rapid transformation of Melbourne. His distinctive technique often involved pointing the camera directly into the sunlight, creating stark contrasts in which buildings and figures were reduced to silhouettes. Many of his images juxtapose old Victorian facades with newly constructed skyscrapers, capturing a city in the midst of radical expansion. Cars, highways and office towers dominate the frame, while human figures are frequently marginalised, squeezed into the bottom corners or overshadowed by the built environment. By the late 1970s, Strizic's vision of Melbourne had grown darker. Using experimental methods, such as printing black-and-white negatives on colour paper or duplicating them onto high-contrast lithographic film, he produced cityscapes that glowed with intense, sometimes psychedelic colours, giving Melbourne an almost hallucinatory quality."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Collaboration remained central to Strizic's career. In 1967 he worked with Sun Books, a small but ambitious publishing house, on several innovative projects. For Tim Burstall's film 2000 Weeks he created a photo-roman, a paperback-sized publication in which his stills from the film were combined with dialogue. Although the film was produced in a European art-house style and tackled existential themes, it failed at the box office, and Strizic's book met a similar fate. Nevertheless, the project demonstrated his willingness to experiment with new formats."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "A more prestigious venture was Involvement (1968), a limited-edition art book edited by Andrew Grimwade. The concept was to pair Strizic's photographic portraits with paintings by the artist Clifton Pugh. The accompanying text, written by Geoffrey Dutton, sought to place the collaboration in a grand cultural framework. Yet the book was widely regarded as unsatisfactory, largely because of its design. Unlike Melbourne: A Portrait, Strizic did not design the volume himself, and the layout by Les Gray failed to balance the colour plates of Pugh's paintings with the black-and-white photographs. Despite this, Strizic's portraits attracted attention for their originality. He employed experimental methods such as pushing his 35mm film to increase contrast and grain, and often shot his sitters against dominant backgrounds or with objects intruding into the foreground. The effect was to highlight their individuality and resistance to their surroundings. His portrait of Sir Charles Moses, head of the ABC, shows him through a haze of cigar smoke, while Barry Humphries appears surrounded by eccentric antiques in his London flat. These images were exhibited in 1968 at the National Gallery of Victoria under the title Some Australian Personalities, marking the institution's first solo exhibition devoted to photography."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Strizic's collaborative spirit extended into many other areas. He documented the sculptor John Davis and the furniture designer Schulim Krimper for monographs commissioned in the 1980s, but his connection with Krimper went back to 1959. He also worked with avant-garde artists such as Asher Bilu, producing the only surviving photographic record of Bilu's interactive electronic work Sculptron (1967). This task required considerable technical skill, since Strizic had to balance the exposure for glowing cathode-ray tubes with the surrounding sculptural elements."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "In the field of murals, he developed large-scale photographic works for government buildings and corporate headquarters, sometimes combining his \"photochromes\" with paintings. A notable example was his collaboration with Stanislav Ostoja-Kotkowski in 1970 on a twelve-metre mural for the Ciba-Geigy building in Preston, which merged infrared photography with Strizic's experimental prints."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "That same year, Strizic worked with the influential architect Robin Boyd on Living in Australia, a book which sought to articulate Boyd's design philosophy. Strizic's photography reinforced Boyd's arguments, presenting domestic architecture through dramatic diagonal compositions and sharp contrasts. The book was recently republished, confirming its continuing relevance. In later years, Strizic combined his artistic practice with teaching in Melbourne's new photography departments during the boom of the 1970s. In 1988 he returned to his earliest negatives of Melbourne, staging an exhibition that highlighted his long-standing interest in the city's changing urban landscape."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Since then, he has often been remembered as a nostalgic chronicler of \"old Melbourne\" or \"disappearing Melbourne.\" Yet such a label oversimplifies his contribution. His career was marked by continuous experimentation, by fruitful collaborations with artists, writers and designers, and by a willingness to engage with both traditional and avant-garde practices. In this sense, he occupies a significant though sometimes under-recognised position in the development of Australian visual culture."
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "groups": [
+    {
+     "type": "match",
+     "title": "Questions 27–32",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Look at the following statements (Questions 27–32) and the list of people below."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Match each statement with the correct person, A, B, C, D, E, or F."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NB You may use any letter more than once."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "List of People"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": [
+        {
+         "t": "Strizic worked with him to produce a book about Melbourne."
+        }
+       ]
+      },
+      {
+       "n": 28,
+       "stem": [
+        {
+         "t": "He edited the art book Involvement."
+        }
+       ]
+      },
+      {
+       "n": 29,
+       "stem": [
+        {
+         "t": "He designed the cover of Melbourne: A Portrait."
+        }
+       ]
+      },
+      {
+       "n": 30,
+       "stem": [
+        {
+         "t": "His approach to portraying a city in a book inspired Strizic’s Melbourne: A Portrait."
+        }
+       ]
+      },
+      {
+       "n": 31,
+       "stem": [
+        {
+         "t": "He collaborated with Strizic to combine photochromes with infrared photography."
+        }
+       ]
+      },
+      {
+       "n": 32,
+       "stem": [
+        {
+         "t": "He provided the written material that aimed to give the artistic partnership a broader cultural significance."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "David Saunders"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "Leonard French"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "Strizic’s father"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "Andrew Grimwade"
+         }
+        ]
+       },
+       {
+        "key": "E",
+        "runs": [
+         {
+          "t": "Geoffrey Dutton"
+         }
+        ]
+       },
+       {
+        "key": "F",
+        "runs": [
+         {
+          "t": "Stanislav Ostoja-Kotkowski"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "ynng",
+     "title": "Questions 33–37",
+     "numbers": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "YES",
+         "b": true
+        },
+        {
+         "t": "\tif the statement agrees with the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NO",
+         "b": true
+        },
+        {
+         "t": "\tif the statement contradicts the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": "\tif it is impossible to say what the writer thinks about this"
+        }
+       ]
+      }
+     ],
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "questions": [
+      {
+       "n": 33,
+       "stem": [
+        {
+         "t": "2000 Weeks and its accompanying photo-roman were successful with the public."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": [
+        {
+         "t": "Strizic’s portraits in Involvement were exhibited at the National Gallery of Victoria in 1968."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "stem": [
+        {
+         "t": "Strizic was one of the first to document the interactive artwork Sculptron."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "stem": [
+        {
+         "t": "Strizic’s mural for the Ciba-Geigy building was created entirely from infrared photographs."
+        }
+       ]
+      },
+      {
+       "n": 37,
+       "stem": [
+        {
+         "t": "Strizic is best remembered solely as a nostalgic photographer of Melbourne."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "title": "Questions 38–40",
+     "numbers": [
+      38,
+      39,
+      40
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Look at the following statements (Questions 38–40) and the list of dates below."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Match each statement with the correct date, A, B, C or D."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NB You may use any letter more than once."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "List of Dates"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 38,
+       "stem": [
+        {
+         "t": "Melbourne: A Portrait received the Book of the Year award."
+        }
+       ]
+      },
+      {
+       "n": 39,
+       "stem": [
+        {
+         "t": "Strizic collaborated with Robin Boyd on Living in Australia."
+        }
+       ]
+      },
+      {
+       "n": 40,
+       "stem": [
+        {
+         "t": "Strizic revisited his early photographic material of Melbourne for a public exhibition."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "1961"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "1968"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "1970"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "1988"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "key": {
+    "27": {
+     "answer": "A",
+     "accept": [
+      "A"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → A",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(người cùng Strizic làm một cuốn sách về Melbourne (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…his partnership with the critic and historian David Saunders, with whom he produced Melbourne: A Portrait in 1960.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Cuốn sách về Melbourne là Melbourne: A Portrait, làm cùng David Saunders → A."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(người biên tập cuốn Involvement (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…Involvement (1968), a limited-edition art book edited by Andrew Grimwade.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “edited by Andrew Grimwade” → D."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(người thiết kế bìa Melbourne: A Portrait (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The book’s bright and cheerful cover, designed by Leonard French…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “cover, designed by Leonard French” → B."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(cách thể hiện thành phố trong sách đã truyền cảm hứng cho Melbourne: A Portrait (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the idea for Melbourne: A Portrait had been shaped by his father’s earlier work… Strizic deliberately sought to emulate this contemplative approach.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Ý tưởng của cuốn sách chịu ảnh hưởng từ tác phẩm của cha ông → C (Strizic’s father)."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "F",
+     "accept": [
+      "F"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → F",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(người cộng tác để kết hợp “photochrome” với ảnh hồng ngoại (đoạn 8))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…his collaboration with Stanislav Ostoja-Kotkowski in 1970 on a twelve-metre mural… which merged infrared photography with Strizic’s experimental prints.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bức tranh tường 1970 kết hợp ảnh hồng ngoại với các bản in thử nghiệm của Strizic → F."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "E",
+     "accept": [
+      "E"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → E",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(người viết phần văn bản nhằm đặt sự hợp tác vào khung văn hóa rộng hơn (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The accompanying text, written by Geoffrey Dutton, sought to place the collaboration in a grand cultural framework.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “provided the written material” = “accompanying text, written by”; “broader cultural significance” = “grand cultural framework” → E."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(2000 Weeks và photo-roman đi kèm thành công với công chúng (đoạn 5))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…it failed at the box office, and Strizic’s book met a similar fate.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Phim thất bại phòng vé và cuốn sách cũng chịu số phận tương tự → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "YES",
+     "accept": [
+      "YES"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → YES",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(chân dung của Strizic trong Involvement được trưng bày tại Phòng tranh quốc gia Victoria năm 1968 (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “These images were exhibited in 1968 at the National Gallery of Victoria under the title Some Australian Personalities…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “These images” chỉ các bức chân dung trong Involvement → YES."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Strizic là một trong những người đầu tiên ghi lại tác phẩm Sculptron (đoạn 7))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…producing the only surviving photographic record of Bilu’s interactive electronic work Sculptron (1967).”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bài nói ông tạo ra bản ghi hình ảnh duy nhất còn tồn tại, nhưng không nói ông có phải một trong những người đầu tiên ghi lại hay không → NOT GIVEN."
+        }
+       ]
+      }
+     ]
+    },
+    "36": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 36 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(bức tranh tường Ciba-Geigy được làm hoàn toàn từ ảnh hồng ngoại (đoạn 8))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…a twelve-metre mural… which merged infrared photography with Strizic’s experimental prints.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bức tranh kết hợp ảnh hồng ngoại VỚI các bản in thử nghiệm, không phải “entirely” hồng ngoại → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "37": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 37 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Strizic chỉ được nhớ đến như một nhiếp ảnh gia hoài cổ về Melbourne (đoạn cuối))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Yet such a label oversimplifies his contribution.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Tác giả phản đối cách gọi này vì nó đơn giản hóa → NO (từ “solely” là bẫy)."
+        }
+       ]
+      }
+     ]
+    },
+    "38": {
+     "answer": "A",
+     "accept": [
+      "A"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 38 → A",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Melbourne: A Portrait nhận giải Sách của năm (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “In 1961 it was awarded Book of the Year…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " → 1961 (A)."
+        }
+       ]
+      }
+     ]
+    },
+    "39": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 39 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Strizic cộng tác với Robin Boyd trong Living in Australia (đoạn 9))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “A notable example was his collaboration with Stanislav Ostoja-Kotkowski in 1970… That same year, Strizic worked with… Robin Boyd on Living in Australia…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “That same year” = 1970 (năm của bức tranh tường ở đoạn trước) → C."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " 1968 là năm Involvement; 1988 là triển lãm — dễ nhầm nếu không nối “that same year” với 1970."
+        }
+       ]
+      }
+     ]
+    },
+    "40": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 40 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Strizic xem lại tư liệu ảnh Melbourne đầu tiên cho một cuộc triển lãm (đoạn 9))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “In 1988 he returned to his earliest negatives of Melbourne, staging an exhibition…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " → 1988 (D)."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "strategy": [],
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(1) ",
+       "b": true
+      },
+      {
+       "t": "Strizic là nhiếp ảnh gia di cư châu Âu cuối cùng của thế hệ sau Thế chiến II; sự nghiệp đa dạng: nhiều phong cách, in ấn mới, thiết kế sách, tranh tường, giảng dạy."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(2) ",
+       "b": true
+      },
+      {
+       "t": "Từ Zagreb đến Melbourne (1950); cùng David Saunders làm Melbourne: A Portrait (1960), in offset, bìa của Leonard French, Sách của năm 1961. → Q27, Q29, Q38."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(3) ",
+       "b": true
+      },
+      {
+       "t": "Ý tưởng sách chịu ảnh hưởng từ cuốn Light and Shade của cha ông. → Q30."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(4) ",
+       "b": true
+      },
+      {
+       "t": "Thập niên 60–70: chụp ngược sáng, bóng đổ; cuối 70 các bản in màu thử nghiệm làm Melbourne như ảo giác."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(5) ",
+       "b": true
+      },
+      {
+       "t": "Sun Books, 2000 Weeks (photo-roman) thất bại. → Q33."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(6) ",
+       "b": true
+      },
+      {
+       "t": "Involvement (1968): biên tập Andrew Grimwade, văn bản Geoffrey Dutton; thiết kế kém nhưng chân dung được triển lãm 1968. → Q28, Q32, Q34."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(7) ",
+       "b": true
+      },
+      {
+       "t": "Cộng tác với Krimper, John Davis, Asher Bilu (Sculptron). → Q35."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(8) ",
+       "b": true
+      },
+      {
+       "t": "Tranh tường 1970 với Ostoja-Kotkowski. → Q31, Q36."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(9) ",
+       "b": true
+      },
+      {
+       "t": "Living in Australia với Robin Boyd (cùng năm 1970), giảng dạy, triển lãm 1988. → Q39, Q40."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(10) ",
+       "b": true
+      },
+      {
+       "t": "Nhãn “nhà biên niên hoài cổ” là đơn giản hóa; ông xứng đáng vị trí quan trọng trong văn hóa thị giác Úc. → Q37."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "what-is-social-history",
+   "order": "33",
+   "number": "33",
+   "group": "Tier S",
+   "head": [
+    {
+     "runs": [
+      {
+       "t": "Forecast Test 2026 Q4 Test 3 · Reading Passage 3"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "t": "What is social history?"
+    }
+   ],
+   "standfirst": null,
+   "body": [
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Ever since its elevation to the status of an academic discipline, history has been very largely concerned with problems of its own making. These may be gaps which the young researcher is advised by supervisors to fill; or established views which he or she is encouraged to challenge. In either case, the need for the researcher to provide new insights in order to gain professional advancement often counts for more than the intrinsic interest of the topic."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Social history is quite different. It touches on, and arguably helps to focus, major issues of public debate. It mobilises popular enthusiasm and engages popular passions. It prides itself on being concerned with everyday things rather than sensational events and is directed against the ‘Great Man’ theories that originally characterised history, and the tedious focus on bureaucratic issues that subsequently dominated the 1920s and 30s. This is also reflected in the way it is taught, through the adoption of multi-disciplinary perspectives rather than a narrow historical interpretation."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Social history emerged, both as a popular enthusiasm and as a scholarly practice, from the cultural revolution of the 1960s in North America and Europe, and reproduces its leading inspirations. The spirit of social history was pre-eminently a modernising one, as reflected in its choice of subject matter. Whereas traditional history had focused on the 12th to 17th centuries, social history was apt to make its historical homeland in the 19th century. Latterly, it has even begun to extend its inquiry up to contemporary events and movements."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "The subject matter favoured by the new social history, with its move away from the aristocracy and the establishment, corresponds to other cultural manifestations of the 1960s, such as New Wave British cinema, with its working-class protagonists, or ‘Pop art’, with its use of everyday artefacts. Similarly, the anti-institutional bias of the new social history—the renewed determination to write the history of ‘ordinary’ people as against that of statecraft—could be said to echo a much more widespread collapse of social deference, and a questioning of authority figures of all kinds."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Another major 1960s influence on the new social history—very different in its origins and effects—was the ‘nostalgia industry’, which focused on the sale of memorabilia and artefacts from recent history. This emerged as a kind of negative counterpart to the otherwise dominant modernisation of the decade and reflected a disenchantment, no less apparent on the Left of the political spectrum than on the Right, with post-war social change."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Industrial archaeology, an invention of the 1960s, elevated disused factories and mills to the status of national monuments. Following in the same track, property restorers turned houses built for 19th-century factory workers—once emblems of poverty, overcrowding, and ill-health—into picturesque residences. In another sphere, one could point to the proliferation of folk clubs and the discovery of industrial folk songs, prefiguring one of the major themes of the new social history—the dignity of labour."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "So far as historical work was concerned, by the 1970s the sense of disenchantment had crystallised into an idealised view of the past, fostering a nostalgic regard for disappearing communities. The restoration of vanished components of ‘the world we have lost’ became a major impetus in historical writing and research. The dignity of ordinary people could be said to be the unifying theme of this line of historical inquiry and retrieval—a celebration of everyday life, even, perhaps especially, when it involved hardship and suffering."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Despite the novelty of its subject matter, social history reproduces many of the characteristic biases of its predecessors. Social historians are good at amassing details on household artefacts, budgets, daily purchases, but at times the evidence is assumed to speak for itself, and the simple reproduction of fact masquerades as explanation. The facts accumulated may leave no conceptual space for the great absences, for the many areas where the documentary record is silent."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "The indulgence which social historians extend towards their subjects, and the desire to establish ‘empathy’—seeing the past in terms of its own values rather than those of today—can also serve to flatter our self-esteem, making history a field in which, at no great cost to ourselves, we can demonstrate our enlarged sympathies and benevolence. Recognising our kinship to people in the past, and tracing, or discovering, their likeness to ourselves, we are flattered in the belief that underneath we are all lovable: eccentric perhaps and even absurd, but large-hearted, generous and frank. This sense of integration with the past can thus serve as a comfortable alternative to critical awareness and self-questioning, allowing us to dignify the present by illegitimate association with the past."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Social history, if it is to fulfil its subversive potential, needs to be a great deal more disturbing. If it is to celebrate a common humanity, and to bring past and present closer together, far more weight needs to be given to the effects of insecurities and emergencies—the fears that shadow the growing up of children, the oppositions we encounter during our lives—experiences which may be hard for an individual to categorise but which nevertheless have a significance which goes beyond that individual."
+      }
+     ]
+    },
+    {
+     "letter": null,
+     "runs": [
+      {
+       "t": "Perhaps too we might recognise that there is a profound condescension in the notion of ‘ordinary people’—that unified totality in which social historians are apt to deal. Implicitly it is a category from which we tend to exclude ourselves, although in fact we are exceptional only by our privilege of hindsight. ‘There are ... no masses,’ Raymond Williams wrote, ‘only ways of seeing people as masses.’ It is perhaps time for historians to scrutinise the term ‘ordinary people’ in the same way."
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "groups": [
+    {
+     "type": "bank",
+     "title": "Questions 27–31",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Complete the summary using the list of words, A-H, below."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "How is social history different from historical study?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Since it became an academic discipline, historical study has been too concerned with a search for "
+        },
+        {
+         "gap": 27
+        },
+        {
+         "t": " by researchers who want to develop their careers. Social history, however, is more closely related to the "
+        },
+        {
+         "gap": 28
+        },
+        {
+         "t": " of the public. It avoids history’s traditional focus on "
+        },
+        {
+         "gap": 29
+        },
+        {
+         "t": " , and its later concentration on "
+        },
+        {
+         "gap": 30
+        },
+        {
+         "t": " , and it is also different from traditional history in its teaching "
+        },
+        {
+         "gap": 31
+        },
+        {
+         "t": " , which is derived from different academic subjects."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "methodology"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "needs"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "originality"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "important people"
+         }
+        ]
+       },
+       {
+        "key": "E",
+        "runs": [
+         {
+          "t": "accuracy"
+         }
+        ]
+       },
+       {
+        "key": "F",
+        "runs": [
+         {
+          "t": "interests and feelings"
+         }
+        ]
+       },
+       {
+        "key": "G",
+        "runs": [
+         {
+          "t": "explanation"
+         }
+        ]
+       },
+       {
+        "key": "H",
+        "runs": [
+         {
+          "t": "organisational matters"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "ynng",
+     "title": "Questions 32–35",
+     "numbers": [
+      32,
+      33,
+      34,
+      35
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "YES",
+         "b": true
+        },
+        {
+         "t": "\tif the statement agrees with the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NO",
+         "b": true
+        },
+        {
+         "t": "\tif the statement contradicts the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": "\tif it is impossible to say what the writer thinks about this"
+        }
+       ]
+      }
+     ],
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "questions": [
+      {
+       "n": 32,
+       "stem": [
+        {
+         "t": "The rise of social history led to the cultural revolution of the 1960s."
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": [
+        {
+         "t": "Social historians tend to study a later period of history than traditional historians did."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": [
+        {
+         "t": "British cinema in the 1960s lacked any working-class characters."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "stem": [
+        {
+         "t": "The loss of respect for authority in the 1960s was a leading cause of social problems."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Questions 36–40",
+     "numbers": [
+      36,
+      37,
+      38,
+      39,
+      40
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Choose the correct letter, A, B, C or D."
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 36,
+       "stem": [
+        {
+         "t": "What point is made about the ‘nostalgia industry’?"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "Its products were not always genuine historical items."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "It led to the abandonment of modernisation."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "Its origins were political rather than industrial."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "It opposed the dominant trend of the time."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 37,
+       "stem": [
+        {
+         "t": "In the sixth paragraph, the writer makes the point that in the 1960s"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "construction workers gained greater status."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "there was a new interest in traditional industrial buildings."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "architects applied industrial techniques to home design."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "many older homes were unsuitable as places of residence."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 38,
+       "stem": [
+        {
+         "t": "By the 1970s, historians had come to believe that"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "researchers should focus on the immediate past."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "modern life is not necessarily an improvement on the past."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "they should not overemphasise the difficulties of life in the past."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "there was a need for more ‘ordinary’ people to do research into the past."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 39,
+       "stem": [
+        {
+         "t": "One problem related to the use of detail by social historians is that"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "the wrong types of facts are collected."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "some information may be hard to categorise."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "more important issues may be ignored."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "some of the data may be incorrect."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": 40,
+       "stem": [
+        {
+         "t": "The writer recommends that to be effective, social history must"
+        }
+       ],
+       "options": [
+        {
+         "key": "A",
+         "runs": [
+          {
+           "t": "explore the negative emotions that are part of daily life."
+          }
+         ]
+        },
+        {
+         "key": "B",
+         "runs": [
+          {
+           "t": "build on what has already been established by historians."
+          }
+         ]
+        },
+        {
+         "key": "C",
+         "runs": [
+          {
+           "t": "try to provide an objective view of the recent past."
+          }
+         ]
+        },
+        {
+         "key": "D",
+         "runs": [
+          {
+           "t": "offer solutions to the pressing problems of our day."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": {
+    "27": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(lịch sử đã quá bận tâm với việc tìm kiếm … của các nhà nghiên cứu muốn thăng tiến (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the need for the researcher to provide new insights in order to gain professional advancement often counts for more than the intrinsic interest of the topic.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “new insights” = “originality” → C."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "F",
+     "accept": [
+      "F"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → F",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(lịch sử xã hội gắn chặt hơn với … của công chúng (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “It mobilises popular enthusiasm and engages popular passions.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “enthusiasm” và “passions” = “interests and feelings” → F."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(tránh sự tập trung truyền thống vào … (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…directed against the ‘Great Man’ theories that originally characterised history…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “Great Man” = “important people” → D."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "H",
+     "accept": [
+      "H"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → H",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(và sự tập trung về sau vào … (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the tedious focus on bureaucratic issues that subsequently dominated the 1920s and 30s.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “bureaucratic issues” = “organisational matters” → H."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "A",
+     "accept": [
+      "A"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → A",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(cách giảng dạy …, lấy từ các môn học khác nhau (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the adoption of multi-disciplinary perspectives rather than a narrow historical interpretation.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “multi-disciplinary perspectives” trong cách dạy → “methodology” → A."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(sự trỗi dậy của lịch sử xã hội dẫn đến cuộc cách mạng văn hóa thập niên 1960 (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Social history emerged… from the cultural revolution of the 1960s…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Quan hệ nhân quả ngược lại: cuộc cách mạng văn hóa sinh ra lịch sử xã hội → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "YES",
+     "accept": [
+      "YES"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → YES",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(sử gia xã hội thường nghiên cứu giai đoạn muộn hơn sử gia truyền thống (đoạn 3))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Whereas traditional history had focused on the 12th to 17th centuries, social history was apt to make its historical homeland in the 19th century.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Thế kỷ 19 muộn hơn thế kỷ 12–17 → YES."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(điện ảnh Anh thập niên 1960 thiếu nhân vật tầng lớp lao động (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…New Wave British cinema, with its working-class protagonists…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Điện ảnh Anh có nhân vật chính thuộc tầng lớp lao động → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(việc mất tôn trọng quyền uy là nguyên nhân chính gây ra các vấn đề xã hội (đoạn 4))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…a much more widespread collapse of social deference, and a questioning of authority figures of all kinds.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bài nêu hiện tượng mất tôn trọng quyền uy nhưng không nói nó gây ra vấn đề xã hội nào → NOT GIVEN."
+        }
+       ]
+      }
+     ]
+    },
+    "36": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 36 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(điểm được nêu về “nostalgia industry” (đoạn 5))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…emerged as a kind of negative counterpart to the otherwise dominant modernisation of the decade…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “negative counterpart to the dominant modernisation” = chống lại xu hướng thống trị thời đó → “It opposed the dominant trend of the time”."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " B quá mạnh (“abandonment of modernisation”)."
+        }
+       ]
+      }
+     ]
+    },
+    "37": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 37 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(ở đoạn 6, tác giả nêu rằng thập niên 1960 (đoạn 6))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Industrial archaeology… elevated disused factories and mills to the status of national monuments.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Các nhà máy cũ được nâng lên thành di tích quốc gia → có sự quan tâm mới đến các tòa nhà công nghiệp truyền thống → B."
+        }
+       ]
+      }
+     ]
+    },
+    "38": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 38 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đến thập niên 1970, các sử gia tin rằng (đoạn 7))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…by the 1970s the sense of disenchantment had crystallised into an idealised view of the past…” (disenchantment with post-war social change)"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Sự vỡ mộ với thay đổi xã hội thời hậu chiến → quan điểm lý tưởng hóa quá khứ → “modern life is not necessarily an improvement on the past”."
+        }
+       ]
+      }
+     ]
+    },
+    "39": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 39 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(vấn đề liên quan đến việc dùng chi tiết của sử gia xã hội (đoạn 8))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The facts accumulated may leave no conceptual space for the great absences, for the many areas where the documentary record is silent.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Quá nhiều chi tiết nhỏ có thể bỏ sót những vấn đề lớn hơn → C."
+        }
+       ]
+      }
+     ]
+    },
+    "40": {
+     "answer": "A",
+     "accept": [
+      "A"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 40 → A",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(tác giả khuyên lịch sử xã hội phải (đoạn 10))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…far more weight needs to be given to the effects of insecurities and emergencies—the fears that shadow the growing up of children, the oppositions we encounter…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Cần chú ý hơn đến nỗi sợ, bất an = cảm xúc tiêu cực trong đời sống hằng ngày → A."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "strategy": [],
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(1) ",
+       "b": true
+      },
+      {
+       "t": "Lịch sử học thuật bị chi phối bởi nhu cầu tạo ra điều mới của nhà nghiên cứu. → Q27."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(2) ",
+       "b": true
+      },
+      {
+       "t": "Lịch sử xã hội khác: gắn với công chúng, phản đối “Great Man” và các vấn đề hành chính, giảng dạy đa ngành. → Q28–Q31."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(3) ",
+       "b": true
+      },
+      {
+       "t": "Xuất hiện từ cách mạng văn hóa thập niên 60; chọn thế kỷ 19 thay vì 12–17. → Q32, Q33."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(4) ",
+       "b": true
+      },
+      {
+       "t": "Tương đồng với điện ảnh New Wave và Pop art; mất kính trọng quyền uy. → Q34, Q35."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(5) ",
+       "b": true
+      },
+      {
+       "t": "“Nostalgia industry” là đối trọng với hiện đại hóa. → Q36."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(6) ",
+       "b": true
+      },
+      {
+       "t": "Khảo cổ công nghiệp, nhà thợ được phục hồi, câu lạc bộ dân ca. → Q37."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(7) ",
+       "b": true
+      },
+      {
+       "t": "Thập niên 70: nhìn quá khứ lý tưởng hóa, tôn vinh người bình thường. → Q38."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(8) ",
+       "b": true
+      },
+      {
+       "t": "Thiên kiến cũ vẫn còn: tích lũy chi tiết nhưng bỏ sót những khoảng trống. → Q39."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(9) ",
+       "b": true
+      },
+      {
+       "t": "Sự đồng cảm làm ta tự mãn và thiếu tự phản tỉnh."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(10) ",
+       "b": true
+      },
+      {
+       "t": "Muốn có tiềm năng lật đổ, lịch sử xã hội phải “gây bất an” hơn: chú ý nỗi sợ, xung đột. → Q40."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(11) ",
+       "b": true
+      },
+      {
+       "t": "Khái niệm “người bình thường” là hạ cố; Raymond Williams: không có “quần chúng”, chỉ có cách nhìn người khác như quần chúng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "urban-revitalization-transforming-talbot-park-in-auckland",
+   "order": "34",
+   "number": "34",
+   "group": "Tier S",
+   "head": [
+    {
+     "runs": [
+      {
+       "t": "DOL Reading Passage (2026)"
+      }
+     ]
+    }
+   ],
+   "title": [
+    {
+     "t": "Urban Revitalization: Transforming Talbot Park in Auckland"
+    }
+   ],
+   "standfirst": null,
+   "body": [
+    {
+     "letter": "A",
+     "runs": [
+      {
+       "t": "An architecture of disguise is almost complete at Talbot Park in the heart of Auckland’s Glen Innes. The place was once described as a state housing ghetto, rife with crime, vandalism and other social problems. But today after a $48 million urban renewal makeover, the site is home to 700 residents — 200 more than before — and has people regularly inquiring whether they can buy or rent there. “It doesn’t look like social housing,” Housing New Zealand housing services manager Dene Busby says of the tidy brick-and-weatherboard apartments and townhouses, which would look just as much at home in more affluent suburbs. “There is no reason why public housing should look cheap, in my view,” says Design Group architect Neil, referring to the eight three-bedroom terrace houses his firm designed."
+      }
+     ]
+    },
+    {
+     "letter": "B",
+     "runs": [
+      {
+       "t": "Talbot Park is a triangle of government-owned land bounded by Apirana Ave, Pilkington Rd and Point England Rd. In the early 1960s, it was developed for state housing built around a linear park that ran through the middle. Initially, there was a strong sense of a family-friendly community. Former residents recall how the Talbot Park reserve played a big part in their childhoods – a place where the kids in the block came together to play softball, cricket, tiggy, leapfrog and bullrush. Sometimes they’d play “Maoris against Pakehas” but without any animosity. “It was all just good fun”, says Georgie Thompson in Ben Schrader’s We Call it Home: A History of State Housing in New Zealand. “We had respect for our neighbours and addressed them by title Mr. and Mrs. so-and-so,” she recalls."
+      }
+     ]
+    },
+    {
+     "letter": "C",
+     "runs": [
+      {
+       "t": "Quite what went wrong with Talbot Park is not clear. We call it Home records that the community began to change in the late 1970s as more Pacific Islanders and Europeans moved in. The new arrivals didn’t readily integrate with the community, a “them and us” mentality developed, and residents interacted with their neighbours less. What was clear was the buildings were deteriorating and becoming dilapidated, petty crime was on the rise and the reserve – the focus of fond childhood memories – had become a wasteland and was considered unsafe."
+      }
+     ]
+    },
+    {
+     "letter": "D",
+     "runs": [
+      {
+       "t": "But it wasn’t until 2002 that Housing New Zealand decided the properties needed upgrading. The master renewal plan didn’t take advantage of the maximum accommodation density allowable (one unit per 100 sq metres) but did increase density to one unit per 180 sq m by refurbishing all 108 star flat units, removing the multis and building 111 new homes. The Talbot strategy can be summed up as mix, match and manage. Mix up the housing with various plans from a mix of architects, match house styles to what’s built by the private sector, match tenants to the mix, and manage their occupancy. Inevitably cost comes into the equation. “If you’re going to build low-cost homes, you’ve got to keep them simple and you can’t afford a fancy bit on them,” says Michael Thompson of Architectus which designed the innovative three-level Atrium apartments lining two sides of a covered courtyard. At $300,000 per two-bedroom unit, the building is more expensive but provides for independent disabled accommodation as well as offering solar hot water heating and rainwater collection for toilet cisterns and outside taps."
+      }
+     ]
+    },
+    {
+     "letter": "E",
+     "runs": [
+      {
+       "t": "The renewal project budget at $1.5 million will provide park pathways, planting, playgrounds, drinking fountains, seating, skateboard rails, a half-size basketball hard court, and a pavilion. But if there was any doubt this is a low socio-economic area, the demographics for the surrounding Tamaki area are sobering. Of the 5000 households there, 55 per cent are statehouses, 28 per cent privately owned (compared to about 65 per cent nationally) and 17 per cent are private rental. The area has a high concentration of households with incomes in the $5000 to $15,000 range and very few with an income of over $70,000. That’s in sharp contrast to the more affluent suburbs like Kohimarama and St John’s that surround the area."
+      }
+     ]
+    },
+    {
+     "letter": "F",
+     "runs": [
+      {
+       "t": "“The design is for people with different culture background,” says architect James Lunday of Common Ground which designed the 21 large family homes. “Architecturally we decided to be relatively conservative – a nice house in its own garden with a bit of space and good indoor-outdoor flow.” There’s a slight reflection of the whare and a Pacific fale, but not overplayed. “The private sector is way behind in urban design and sustainable futures,” says Bracey. “Redesigning streets and parks is a big deal and very difficult to do. The private sector won’t do it, because it’s so hard.\""
+      }
+     ]
+    },
+    {
+     "letter": "G",
+     "runs": [
+      {
+       "t": "There’s no doubt good urban design and good architecture play a significant part in the scheme. But probably more important is a new standard of social control. Housing New Zealand calls it “intensive tenancy management”. Others view it as social engineering. “It’s a model that we are looking at going forward,” according to Housing New Zealand’s central Auckland regional manager Graham Bodman. “The focus is on frequent inspections, helping tenants to get to know each other and trying to create an environment of respect for neighbours,” says Bodman. That includes some strict rules – no loud parties after 10 pm, no dogs, no cats in the apartments, no washing hung over balcony rails and a requirement to mow lawns and keep the property tidy. Housing New Zealand has also been active in organising morning teas and street barbecues for residents to meet their neighbours. “It’s all based on the intensification,” says Community Renewal project manager Stuart Bracey. “We acknowledge if you are going to put more people living closer together, you have to actually help them to live closer together because it creates tension – especially for people that aren’t used to it.”"
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "groups": [
+    {
+     "type": "match",
+     "title": "Questions 27–33",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "The passage has seven paragraphs, "
+        },
+        {
+         "t": "A–G",
+         "b": true
+        },
+        {
+         "t": "."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "From the list of headings below choose the most suitable heading for each paragraph."
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": [
+        {
+         "t": "Paragraph A"
+        }
+       ]
+      },
+      {
+       "n": 28,
+       "stem": [
+        {
+         "t": "Paragraph B"
+        }
+       ]
+      },
+      {
+       "n": 29,
+       "stem": [
+        {
+         "t": "Paragraph C"
+        }
+       ]
+      },
+      {
+       "n": 30,
+       "stem": [
+        {
+         "t": "Paragraph D"
+        }
+       ]
+      },
+      {
+       "n": 31,
+       "stem": [
+        {
+         "t": "Paragraph E"
+        }
+       ]
+      },
+      {
+       "n": 32,
+       "stem": [
+        {
+         "t": "Paragraph F"
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": [
+        {
+         "t": "Paragraph G"
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": [
+       [
+        {
+         "t": "List of Headings",
+         "b": true
+        }
+       ]
+      ],
+      "list": [
+       {
+        "key": "i",
+        "runs": [
+         {
+          "t": "Financial hardship of community"
+         }
+        ]
+       },
+       {
+        "key": "ii",
+        "runs": [
+         {
+          "t": "A good tendency of strengthening the supervision"
+         }
+        ]
+       },
+       {
+        "key": "iii",
+        "runs": [
+         {
+          "t": "Details of plans for the community’s makeover and upgrade"
+         }
+        ]
+       },
+       {
+        "key": "iv",
+        "runs": [
+         {
+          "t": "Architecture suits families of various ethnic origins"
+         }
+        ]
+       },
+       {
+        "key": "v",
+        "runs": [
+         {
+          "t": "Problems arise when the mentality of alienation developed later"
+         }
+        ]
+       },
+       {
+        "key": "vi",
+        "runs": [
+         {
+          "t": "Introduction of a social housing community with unexpected high standard"
+         }
+        ]
+       },
+       {
+        "key": "vii",
+        "runs": [
+         {
+          "t": "A practical design and the need to assist and cooperate in the future"
+         }
+        ]
+       },
+       {
+        "key": "viii",
+        "runs": [
+         {
+          "t": "Closer relationship among neighbors in the original site"
+         }
+        ]
+       },
+       {
+        "key": "ix",
+        "runs": [
+         {
+          "t": "Different needs from a makeup of a low financial background should be considered"
+         }
+        ]
+       },
+       {
+        "key": "x",
+        "runs": [
+         {
+          "t": "How to make the community feel safe"
+         }
+        ]
+       },
+       {
+        "key": "xi",
+        "runs": [
+         {
+          "t": "A plan with details for house structure"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "match",
+     "title": "Questions 34–36",
+     "numbers": [
+      34,
+      35,
+      36
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Use the information in the passage to match the people (listed A-D) with opinions or deeds below."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Write the appropriate letters, A-D."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "List of People"
+        }
+       ]
+      }
+     ],
+     "questions": [
+      {
+       "n": 34,
+       "stem": [
+        {
+         "t": "Design should meet the need of mix-raced cultural background."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "stem": [
+        {
+         "t": "For a better living environment, regulations and social control should be imperative."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "stem": [
+        {
+         "t": "Organising more community’s activities helps to strengthen the relationship in the community."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "Michael Thompson"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "Graham Bodman"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "Stuart Bracey"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "James Lunday"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "gap",
+     "title": "Questions 37–40",
+     "numbers": [
+      37,
+      38,
+      39,
+      40
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Complete the following summary of the paragraphs."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Choose NO MORE THAN TWO WORDS from the passage for each answer."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "In the year 2002, the Talbot decided to raise housing standards. Although the upgrade plan did not utilise the maximum accommodation "
+        },
+        {
+         "gap": 37
+        },
+        {
+         "t": " allowed, it did increase the number of housing units. And as the various plans were complemented under the designs of many "
+        },
+        {
+         "gap": 38
+        },
+        {
+         "t": " together, many house styles were designed to match tenants from different cultures. As for the finance, the reconstruction program’s major concern is to build a house within low "
+        },
+        {
+         "gap": 39
+        },
+        {
+         "t": ". Finally, just as experts predicted, residents will agree on building a relatively conventional house in its own "
+        },
+        {
+         "gap": 40
+        },
+        {
+         "t": ", which provides considerable space to move around."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "key": {
+    "27": {
+     "answer": "vi",
+     "accept": [
+      "vi"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → vi",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn A)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “It doesn’t look like social housing… There is no reason why public housing should look cheap…” (khu nhà từng bị coi là “ghetto” nay có kiến trúc đẹp như khu giàu)."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn A giới thiệu khu nhà xã hội Talbot Park với chất lượng cao ngoài mong đợi → vi."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "viii",
+     "accept": [
+      "viii"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → viii",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn B)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Initially, there was a strong sense of a family-friendly community… We had respect for our neighbours…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn B nói về mối quan hệ gần gũi giữa hàng xóm ở khu nhà ban đầu → viii."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "v",
+     "accept": [
+      "v"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → v",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn C)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…a ‘them and us’ mentality developed, and residents interacted with their neighbours less… buildings were deteriorating… petty crime…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn C nói tâm lý xa cách xuất hiện về sau, kéo theo nhiều vấn đề → v."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "iii",
+     "accept": [
+      "iii"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → iii",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn D)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…in 2002 Housing New Zealand decided the properties needed upgrading… refurbishing all 108 star flat units, removing the multis and building 111 new homes… mix, match and manage.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn D trình bày chi tiết kế hoạch cải tạo → iii."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "ix",
+     "accept": [
+      "ix"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → ix",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn E)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the demographics for the surrounding Tamaki area are sobering… a high concentration of households with incomes in the $5000 to $15,000 range…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn E mô tả nền tảng kinh tế thấp của khu vực → ix."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "iv",
+     "accept": [
+      "iv"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → iv",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn F)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The design is for people with different culture background,” says architect James Lunday…"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn F nói thiết kế phù hợp những gia đình có nền văn hóa khác nhau → iv."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "ii",
+     "accept": [
+      "ii"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → ii",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(đoạn G)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…a new standard of social control… ‘intensive tenancy management’… frequent inspections… strict rules…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Đoạn G nói về việc tăng cường giám sát/kiểm soát → ii."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "D",
+     "accept": [
+      "D"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → D",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(thiết kế nên đáp ứng nền văn hóa đa chủng tộc (đoạn F))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The design is for people with different culture background,” says architect James Lunday of Common Ground…"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Người nói thiết kế phải hợp với nền văn hóa khác nhau là James Lunday → D."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(quy định và kiểm soát xã hội là cần thiết để môi trường sống tốt hơn (đoạn G))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The focus is on frequent inspections, helping tenants to get to know each other and trying to create an environment of respect for neighbours,” says Bodman. “…some strict rules…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bodman nói về kiểm tra thường xuyên và các quy định nghiêm → B."
+        }
+       ]
+      }
+     ]
+    },
+    "36": {
+     "answer": "C",
+     "accept": [
+      "C"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 36 → C",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(tổ chức nhiều hoạt động cộng đồng để thắt chặt quan hệ (đoạn G))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Housing New Zealand has also been active in organising morning teas and street barbecues… ‘…you have to actually help them to live closer together…’ says Bracey.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bracey nhấn mạnh phải giúp mọi người sống gần nhau, thông qua các hoạt động gặp gỡ → C."
+        }
+       ]
+      }
+     ]
+    },
+    "37": {
+     "answer": "density",
+     "accept": [
+      "density"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 37 → density",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(kế hoạch không tận dụng tối đa … cho phép (đoạn D))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “The master renewal plan didn’t take advantage of the maximum accommodation density allowable…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “density” (một từ)."
+        }
+       ]
+      }
+     ]
+    },
+    "38": {
+     "answer": "architects",
+     "accept": [
+      "architects"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 38 → architects",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nhiều … cùng thiết kế (đoạn D))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Mix up the housing with various plans from a mix of architects…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “architects”."
+        }
+       ]
+      }
+     ]
+    },
+    "39": {
+     "answer": "cost",
+     "accept": [
+      "cost"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 39 → cost",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(xây nhà trong … thấp (đoạn D))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Inevitably cost comes into the equation. ‘If you’re going to build low-cost homes…’”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Gap “within low ___” → “cost”."
+        }
+       ]
+      }
+     ]
+    },
+    "40": {
+     "answer": "garden",
+     "accept": [
+      "garden"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 40 → garden",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nhà truyền thống trong … riêng (đoạn F))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…a nice house in its own garden with a bit of space and good indoor-outdoor flow.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “garden”."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "strategy": [],
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(A) ",
+       "b": true
+      },
+      {
+       "t": "Talbot Park (Glen Innes, Auckland) từng là khu nhà xã hội tệ nạn, sau cải tạo 48 triệu đô trông không giống nhà xã hội. → Q27."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(B) ",
+       "b": true
+      },
+      {
+       "t": "Khu đất xây thập niên 1960, ban đầu cộng đồng thân thiện. → Q28."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(C) ",
+       "b": true
+      },
+      {
+       "t": "Cuối thập niên 1970 tâm lý “chúng ta và họ”, nhà xuống cấp, tội phạm vặt. → Q29."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(D) ",
+       "b": true
+      },
+      {
+       "t": "2002: kế hoạch cải tạo “mix, match, manage”, mật độ, kiến trúc sư khác nhau, chi phí thấp. → Q30, Q37–Q39."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(E) ",
+       "b": true
+      },
+      {
+       "t": "Khu Tamaki nghèo: thu nhập thấp, phần lớn là nhà nhà nước. → Q31."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(F) ",
+       "b": true
+      },
+      {
+       "t": "Thiết kế phù hợp nhiều nền văn hóa; nhà riêng có vườn. → Q32, Q34, Q40."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(G) ",
+       "b": true
+      },
+      {
+       "t": "Quản lý thuê nhà chặt chẽ, quy định nghiêm, hoạt động giao lưu. → Q33, Q35, Q36."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
