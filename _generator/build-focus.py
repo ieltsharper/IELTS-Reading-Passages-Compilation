@@ -848,8 +848,399 @@ def music():
                    keys_with(ans, E), reading=reading, source='Actual Reading · Passage 3')
 
 
+# --------------------------------------------------------------------------- Tier S (passages parsed from the VOL TESTS text cache)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import focus_print as fp
+
+
+def tier_s(slug, number, title, rel, first, last, sf, ans, E, source, reading=None, fix=(), force=None):
+    standfirst, body_paras, chunks = fp.passage_parts(rel, title, first, last, sf)
+    groups = fp.groups_of(chunks, force)
+    body = body_paras
+    def deep(x):
+        if isinstance(x, dict):
+            if isinstance(x.get('t'), str):
+                for a, b in fix:
+                    x['t'] = x['t'].replace(a, b)
+            for v in x.values():
+                deep(v)
+        elif isinstance(x, list):
+            for v in x:
+                deep(v)
+    deep(body)
+    deep(groups)
+    return passage(slug, number, 'Tier S', title, standfirst, body, [], groups, keys_with(ans, E), reading=reading, source=source)
+
+
+def headphones():
+    ans = {27: 'NOT GIVEN', 28: 'YES', 29: 'NOT GIVEN', 30: 'NO', 31: 'YES', 32: 'A', 33: 'C', 34: 'D', 35: 'B', 36: 'A',
+           37: 'B', 38: 'E', 39: 'G', 40: 'A'}
+    E = {
+        27: ex(27, 'NOT GIVEN', 'người trẻ dễ bị các khảo sát thuyết phục rằng nghe nhạc có lợi (đoạn 1)', '“Up to half of younger workers listen to music on their headphones, and nearly all of them think it makes them better at their jobs. In survey after survey, people report with confidence that music makes them happier…”',
+               'Bài chỉ nói người trẻ TIN rằng nhạc giúp họ làm việc tốt hơn và các khảo sát ghi nhận niềm tin đó. Không có thông tin nào nói người trẻ bị khảo sát “thuyết phục” (easily persuaded).',
+               'Đừng nhầm “khảo sát ghi lại niềm tin của họ” với “họ bị khảo sát thuyết phục”: hai chiều quan hệ này khác nhau.'),
+        28: ex(28, 'YES', 'các nghiên cứu khác nhau cùng kết luận nên làm việc trong im lặng (đoạn 2)', '“…any pop song, loud or soft, reduces overall performance… A Taiwanese study linked music that has lyrics to lower marks on concentration tests… other research has shown music with lyrics scrambles our brains’ verbal-processing skills. ‘As silence has the best overall performance, it would still be advisable that people work in silence.’”',
+               'Nhiều nghiên cứu độc lập (Đài Loan, các nghiên cứu khác, một báo cáo khác) đều cho thấy nhạc làm giảm hiệu suất và cùng khuyên nên làm việc trong im lặng = “share the same conclusions about the desirability of working in silence”.'),
+        29: ex(29, 'NOT GIVEN', 'một số bác sĩ khuyên đeo tai nghe để hạ huyết áp (đoạn 3)', '“…evidence that music relaxes our muscles, improves our mood, and may even moderately reduce blood pressure, heart rate and anxiety.”',
+               'Bài nói nhạc có thể hạ huyết áp, nhưng không nói bác sĩ nào khuyên dùng tai nghe cho mục đích đó.',
+               'Chữ “blood pressure” xuất hiện nên dễ chọn YES; nhưng “some doctors recommend” hoàn toàn không có trong bài.'),
+        30: ex(30, 'NO', 'Baldwin là nhà nghiên cứu chính phủ được kính trọng (đoạn 4)', '“…an eccentric inventor and repairman named Nathaniel Baldwin, from the USA state of Utah… he had built, in his kitchen, a new kind of headset.”',
+               'Baldwin là nhà phát minh lập dị, sửa chữa đồ và tự chế tai nghe trong bếp nhà mình — không phải nhà nghiên cứu của chính phủ (“eccentric” cũng trái với “respected”). → NO.'),
+        31: ex(31, 'YES', 'tác động của phát minh tai nghe tương đương tác động của chữ viết (đoạn 5)', '“…headphones have done what writing and literacy did for language - they made music private.”',
+               'Tác giả so sánh trực tiếp: tai nghe làm cho âm nhạc trở nên riêng tư giống như chữ viết và biết chữ đã làm với ngôn ngữ → “comparable”.'),
+        32: ex(32, 'A', 'nền kinh tế dịch vụ (đoạn 3)', '“…a service economy, with an emphasis on jobs in offices that require higher levels of concentration, reflection and creativity.”',
+               'Công việc đòi hỏi mức tập trung, suy ngẫm và sáng tạo cao = “mentally demanding”.',
+               'B: bài nói người trẻ nghe nhạc nhưng không nói nền kinh tế dịch vụ tạo việc làm cho họ. C: nền kinh tế dịch vụ được nói là sự chuyển dịch lớn, không phải “a small part”. D: chuyển vào trung tâm đô thị là chi tiết đoạn 7, không gắn với kinh tế dịch vụ.'),
+        33: ex(33, 'C', 'khi tác giả nhắc tới bằng chứng lịch sử về âm nhạc thời đầu (đoạn 5)', '“…evidence of musical notation dates back to Sumeria… a bone flute in southern Europe estimated to be 44,000 years old. If music evolved as a social glue for the species…”',
+               'Các bằng chứng cổ xưa được dùng để củng cố ý: âm nhạc luôn có vai trò quan trọng/xã hội trong lịch sử loài người = “lending support to the view that music has been important in human history”.',
+               'A, B, D đều không phải mục đích của tác giả (không nói về sự đa dạng, sự thất vọng hay vẽ bản đồ địa lý).'),
+        34: ex(34, 'D', 'tác động xã hội của việc nghe nhạc bằng tai nghe (đoạn 5)', '“The purpose of headphones is to concentrate a quiet and private sound in the ear of the listener, which is a radical departure from music’s social purpose in history.”',
+               'Tai nghe làm âm nhạc từ công cụ gắn kết xã hội thành trải nghiệm riêng tư → “changed the traditional role of music in society”.'),
+        35: ex(35, 'B', 'sự độc lập cá nhân (đoạn 6)', '“…wealth can buy - and modern technology can deliver - personal independence.”',
+               'Của cải có thể “mua” được sự độc lập cá nhân = “something that can be purchased”.',
+               'A: tác giả nói “Americans are not alone”. C: “long-standing national appetite” và “people have always sought” → không phải hiện tượng mới. D không được nói tới.'),
+        36: ex(36, 'A', 'vì sao tác giả trích Jonah Lehrer ở đoạn cuối (đoạn 8)', '“‘When our minds are at ease, we’re more likely to direct the spotlight of attention inward,’ Jonah Lehrer wrote… a headphone is a small invisible fence around our minds… helping us listen to ourselves.”',
+               'Lời Lehrer (nhạc giúp hướng sự chú ý vào bên trong) khớp và củng cố chính kết luận của tác giả về việc tai nghe giúp ta “listen to ourselves” → “to support the writer’s own view”.'),
+        37: ex(37, 'B', 'mối … của người đeo tai nghe với không gian công cộng (đoạn 7)', '“…personal music devices change how we relate to public spaces.”',
+               '“how we relate to” → danh từ “relationship” (B). Chỗ trống cần danh từ đứng sau “the” và trước “the wearers … have with public spaces”.'),
+        38: ex(38, 'E', 'ít người muốn sống ở … hơn (đoạn 7)', '“…more people are moving from the edges of cities to live in urban centers.”',
+               '“edges of cities” = suburbs (E): người ta rời vùng ven (ngoại ô) để vào trung tâm.'),
+        39: ex(39, 'G', 'tai nghe tạo thành … ngăn cách người đeo với người khác (đoạn 7)', '“Headphones create shields for wearers, separating them from other people and their surroundings.”',
+               '“shields… separating them” = “barriers that isolate people” (G). “Obstacles” (H) nghe giống nhưng “barriers” mới kết hợp tự nhiên với “form barriers that isolate”.'),
+        40: ex(40, 'A', 'người đeo tai nghe được đối xử với … mà người khác không nhận được (đoạn 7)', '“Headphones have their own rules of good manners… we should respect their privacy.”',
+               '“good manners… respect” = courtesy (A): người đeo tai nghe được đối xử lịch sự đặc biệt (không bị ngắt lời).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Hầu hết nhân viên văn phòng trẻ nghe nhạc bằng tai nghe và tin rằng nhạc giúp họ làm việc tốt hơn. → Q27.')),
+        P(R('(2) ', b=True), R('Các nhà khoa học không đồng ý: nhạc (nhất là có lời) làm giảm hiệu suất; im lặng là tốt nhất. → Q28.')),
+        P(R('(3) ', b=True), R('Vì sao vẫn dùng tai nghe? Công việc văn phòng đòi hỏi tập trung cao; văn phòng mở cần “bong bóng âm thanh”; nhạc thư giãn cơ, cải thiện tâm trạng, có thể giảm huyết áp. → Q29, Q32.')),
+        P(R('(4) ', b=True), R('Lịch sử tai nghe: Nathaniel Baldwin, 1910, Hải quân Mỹ dùng trong Thế chiến I. → Q30.')),
+        P(R('(5) ', b=True), R('Tai nghe làm âm nhạc từ “keo gắn kết xã hội” thành thứ riêng tư, giống chữ viết với ngôn ngữ. → Q31, Q33, Q34.')),
+        P(R('(6) ', b=True), R('Người Mỹ muốn tách biệt; của cải và công nghệ mua được sự độc lập cá nhân. → Q35.')),
+        P(R('(7) ', b=True), R('Dr Michael Bull: tai nghe thay đổi quan hệ với không gian công cộng ở đô thị đông đúc; tạo “lá chắn” và quy tắc lịch sự riêng. → Q37–Q40.')),
+        P(R('(8) ', b=True), R('Dù không tốt cho năng suất từng phút, nhạc giúp thư giãn, hướng sự chú ý vào bên trong; tai nghe là “hàng rào vô hình” quanh tâm trí. → Q36.')),
+    ]
+    return tier_s('some-views-on-the-use-of-headphones', 12, 'Some views on the use of headphones',
+                  'ACTUAL TEST VOL 4\\Print\\VOL 4 TEST 6.docx', 27, 40, 1, ans, E, 'Vol 4 Test 6 · Reading Passage 3', reading,
+                  fix=[('Wallin and 1 Björn', 'Wallin and Björn'), (' 2 Sumeria', ' Sumeria')])
+
+
+def megafauna():
+    ans = {27: 'TRUE', 28: 'NOT GIVEN', 29: 'FALSE', 30: 'TRUE', 31: 'B', 32: 'F', 33: 'D', 34: 'C', 35: 'G',
+           36: 'A', 37: 'B', 38: 'D', 39: 'B', 40: 'D'}
+    E = {
+        27: ex(27, 'TRUE', 'Field và Wroe cho rằng phát hiện ở Cuddie Springs chứng tỏ người và megafauna sống cùng thời (đoạn 2)', '“Drs Judith Field and Stephen Wroe… claim that it provides unequivocal evidence of a long overlap of humans and megafauna.”',
+               '“unequivocal evidence of a long overlap of humans and megafauna” = họ lập luận rằng người và megafauna đã sống cùng thời. Câu hỏi nói đúng quan điểm của Field và Wroe → TRUE.'),
+        28: ex(28, 'NOT GIVEN', 'Field và Wroe tin rằng các loài megafauna nhỏ hơn có thể sống sót qua Kỷ Băng hà cuối (đoạn 2)', '“…conclude that aridity leading up to the last Ice Age brought about their eventual demise.”',
+               'Bài chỉ nói khí hậu khô hạn trước Kỷ Băng hà đã khiến megafauna tuyệt chủng; không nói gì về việc loài nhỏ hơn có sống sót hay không → NOT GIVEN.'),
+        29: ex(29, 'FALSE', 'các tác giả cho rằng việc định tuổi lớp đất sâu tới 1,7 m là không đáng tin (đoạn 3)', '“There is no disputing the close association of bones and stones… both are found 1 to 1.7 metres below the modern surface. The dating of these layers is accurate.”',
+               'Tác giả khẳng định việc định tuổi các lớp này là chính xác (“accurate”), trái với “unreliable” → FALSE.'),
+        30: ex(30, 'TRUE', 'một số hiện vật vẫn đủ nguyên vẹn để cho biết công dụng (đoạn 3)', '“…some of the stones show surface features indicating their use for processing plants, and a few even have well-preserved blood and hair residues suggesting they were used in butchering animals.”',
+               'Dấu vết trên bề mặt và cặn máu, lông còn lưu giữ tốt cho biết đá dùng để chế biến thực vật hay xẻ thịt = “preserved well enough to reveal their function” → TRUE.'),
+        31: ex(31, 'B', 'số lượng lớn than củi, … và hiện vật (đoạn 4)', '“…more than 3 tonnes of charcoal and more than 300 tonnes of stone buried there.”',
+               'Hai thứ được ước tính số lượng khổng lồ là charcoal và stone → B (stone).'),
+        32: ex(32, 'F', 'số hiện vật lớn như vậy là không thể nếu khu vực từng bị phủ … trong một thời gian (đoạn 4)', '“This plethora of tools is hard to reconcile with a site that was only available for occupation when the lake was dry.”',
+               'Nếu chỉ có thể ở được khi hồ khô thì khu vực bị phủ nước (lake) phần lớn thời gian → water (F).'),
+        33: ex(33, 'D', 'công trình nhân tạo dùng để … (đoạn 4)', '“…no cultural features such as oven pits have been discovered.”',
+               'Hố lò (oven pits) là công trình dùng để nấu nướng → cooking (D).'),
+        34: ex(34, 'C', 'trong khi than củi ở lớp trên khoảng 36.000 năm tuổi thì … ở cùng lớp trẻ hơn nhiều (đoạn 5)', '“Second, sand in the two upper levels is considerably younger than charcoal from the same levels.”',
+               '“considerably younger” = “much more recent” → sand (C).'),
+        35: ex(35, 'G', 'không có công cụ và … ở gần đó (đoạn 5)', '“a deep drill core made a mere 60 metres from the site recovered no stone artefact or fossil bones whatsoever.”',
+               'Lõi khoan sâu cách đó 60 m không có công cụ đá hay xương hóa thạch → fossil bones (G). E (deep drill core) là bẫy vì nó là phương pháp, không phải thứ bị “thiếu”.'),
+        36: ex(36, 'A', 'kết luận của các tác giả về những điểm không nhất quán (đoạn 5)', '“These points strongly suggest that the sediments have been moved about and some of the old charcoal has been re-deposited in younger layers.”',
+               'Trầm tích đã bị xáo trộn, than củi cũ bị chôn lại trong lớp trẻ hơn = “different layers of sediment have been mixed over time”.',
+               'C: bài chỉ nói việc định tuổi xương megafauna có thể làm được trong tương lai, không kết luận rằng khu vực cần được khảo sát lại. B, D: sand và charcoal đều được định tuổi, không bị loại bỏ.'),
+        37: ex(37, 'B', 'hiện tượng tự nhiên có thể đã tác động ra sao tới địa điểm (đoạn 6)', '“Flood events more likely explain the accumulation of megafauna remains, and could have mixed old bones with fresh deposits.”',
+               'Lũ có thể trộn xương cũ với trầm tích mới = làm xáo trộn bằng chứng khảo cổ (“disturbed the archaeological evidence”).',
+               'A: lũ giải thích sự tích tụ xương chứ không giết megafauna; C, D: cháy rừng chỉ được nhắc là nguồn than củi bị cuốn trôi.'),
+        38: ex(38, 'D', 'các tác giả suy đoán gì về người sống ở đây năm 1876 (đoạn 6)', '“…the graziers made sure it was protected… by lining the surface with small stones collected from further afield, including prehistoric quarries.”',
+               'Người chăn nuôi châu Âu lót mặt đất bằng đá nhỏ lấy từ nơi xa hơn = “brought stones there from another area”.',
+               'C: ngược lại, họ bảo vệ giếng khỏi móng guốc gia súc; A, B không được nói tới.'),
+        39: ex(39, 'B', 'gợi ý ở đoạn cuối về megafauna Úc', '“…a group of 10 people killing only one juvenile Diprotodon each year would be sufficient to bring about the extinction of that species within 1,000 years.”',
+               'Chỉ cần giết ít con mỗi năm là đủ gây tuyệt chủng sau 1.000 năm = “died out as a result of small numbers being killed year after year”.',
+               'A: tác giả nghi ngờ lý thuyết khí hậu. C: ngược lại — nhóm 10 người là đủ. D: bài nói “as in other parts of the world”, tức là có thể so sánh.'),
+        40: ex(40, 'D', 'lời phê bình của các tác giả đối với Field và Wroe (đoạn 5, 7)', '“…our analysis revealed a number of inconsistencies… The lack of conclusive evidence… casts doubt on Field and Wroe’s assertion.”',
+               'Các tác giả chỉ ra dữ liệu mâu thuẫn nên kết luận của Field và Wroe bị nghi ngờ = “conclusions were based on inconsistent data”.',
+               'A: không chê phương pháp; B: không nói về độ sâu khai quật; C: không nói công nghệ kém — còn nói công nghệ mới sẽ cho phép định tuổi xương.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Hơn 50.000 năm qua nhiều loài thú lớn ở Úc tuyệt chủng. Hai giả thuyết: khí hậu (nếu người và megafauna sống chung lâu) hoặc con người (nếu chúng chết ngay sau khi người đến).')),
+        P(R('(2) ', b=True), R('Địa điểm Cuddie Springs: có công cụ đá cùng xương megafauna. Field và Wroe cho rằng hai bên sống chung lâu và khí hậu khô hạn gây tuyệt chủng. → Q27, Q28.')),
+        P(R('(3) ', b=True), R('Xương và đá nằm ở độ sâu 1–1,7 m, việc định tuổi chính xác; một số đá dùng chế biến thực vật hoặc xẻ thịt. → Q29, Q30.')),
+        P(R('(4) ', b=True), R('Tác giả phân tích lại: lượng than, đá và hiện vật quá lớn so với một địa điểm thường ngập nước, và không có công trình như hố lò. → Q31–Q33.')),
+        P(R('(5) ', b=True), R('Ba điểm mâu thuẫn: than củi cùng ~36.000 năm tuổi, cát lớp trên trẻ hơn, công cụ giống đồ chỉ vài nghìn năm tuổi; lõi khoan cách 60 m không có gì → trầm tích bị xáo trộn. → Q34–Q36.')),
+        P(R('(6) ', b=True), R('Lũ và cháy rừng, cùng việc người chăn nuôi châu Âu xây giếng năm 1876 và lót đá, có thể giải thích bằng chứng. → Q37, Q38.')),
+        P(R('(7) ', b=True), R('Không đủ bằng chứng cho giả thuyết khí hậu; mô hình toán học cho thấy chỉ cần săn rất ít con mỗi năm cũng đủ làm megafauna tuyệt chủng. → Q39, Q40.')),
+    ]
+    return tier_s('australias-megafauna-controversy', 27, 'Australia’s Megafauna Controversy',
+                  'ACTUAL TEST VOL 1\\Print\\VOL 1 Test 4_Print version.docx', 27, 40, 1, ans, E, 'Vol 1 Test 4 · Reading Passage 3', reading,
+                  fix=[('suggestion do the writers hide', 'suggestion do the writers make'),
+                       ('rapid change in climate may', 'A rapid change in climate may')])
+
+
+def musical_expert():
+    ans = {27: 'C', 28: 'C', 29: 'A', 30: 'A', 31: 'NOT GIVEN', 32: 'YES', 33: 'NOT GIVEN', 34: 'NO', 35: 'NO', 36: 'YES',
+           37: 'E', 38: 'D', 39: 'A', 40: 'G'}
+    E = {
+        27: ex(27, 'C', 'nhạc sĩ “có tài” là người… (đoạn 1)', '“Talent can be defined as something that originates in genetic structures and that is identifiable by trained people who can recognize its existence before a person has achieved exceptional levels of performance. The emphasis on early identification…”',
+               'Tài năng là thứ có thể nhận ra sớm, trước khi đạt trình độ xuất sắc; vì vậy người ta nghiên cứu sự phát triển kỹ năng ở trẻ em = người có thể biểu diễn rất giỏi từ nhỏ.',
+               'B: đây chỉ là một câu hỏi tác giả đặt ra, chưa phải định nghĩa. A, D không được nhắc.'),
+        28: ex(28, 'C', 'điều gì chưa rõ trong phát hiện của Schlaug (đoạn 3)', '“…it’s not clear if it starts out larger in people who eventually acquire AP, or if the acquisition of AP makes the planum increase in size.”',
+               'Chưa rõ vùng planum lớn hơn là nguyên nhân hay hệ quả của kỹ năng tai thính tuyệt đối (AP) = “whether a feature of the brain is a cause or an effect of a musical skill”.',
+               'A: đã rõ — vùng planum temporale liên quan đến AP.'),
+        29: ex(29, 'A', 'nghiên cứu người chơi violin cho thấy gì (đoạn 4)', '“Studies of violin players have shown that the region of the brain responsible for controlling the movement of the left hand… increases in size as a result of practice.”',
+               'Vùng não điều khiển tay trái to ra do luyện tập = “changes may occur in the brain following violin practice”.',
+               'D: bài nói “we do not know yet if the propensity for increase pre-exists”, nên không khẳng định người chơi violin sinh ra đã có cấu trúc não đặc biệt.'),
+        30: ex(30, 'A', 'phát hiện về lượng luyện tập của nhạc sĩ giỏi gợi ý điều gì (đoạn 5)', '“…the students who achieved the highest performance ratings had practiced the most, irrespective of which ‘talent’ group they had been assigned to, suggesting that practice does not merely correlate with achievement, but causes it.”',
+               'Nhóm đạt điểm cao nhất là nhóm luyện tập nhiều nhất, bất kể được xếp vào nhóm “tài năng” nào → tài năng có thể ít liên quan đến chuyên môn.'),
+        31: ex(31, 'NOT GIVEN', 'công trình của Ericsson ảnh hưởng đến các nhà nghiên cứu khác (đoạn 6)', 'Đoạn 6 chỉ mô tả cách tiếp cận của Ericsson và kết quả “ten thousand hours”.',
+               'Không có thông tin nào nói công trình đó đã ảnh hưởng đến nhà nghiên cứu khác → NOT GIVEN.'),
+        32: ex(32, 'YES', 'các lĩnh vực chuyên môn khác nhau có một điểm chung (đoạn 6)', '“…ten thousand hours of practice is required to achieve the level of mastery associated with being a world-class expert - in anything.”',
+               'Mọi lĩnh vực (nhạc, cờ, thể thao, toán…) đều cần khoảng 10.000 giờ luyện tập = một điểm chung → YES.'),
+        33: ex(33, 'NOT GIVEN', 'luyện tập phải đều đặn mỗi ngày mới có ích (đoạn 6)', '“Someone would do this amount of practice if they practiced, for example, roughly 20 hours a week for ten years.”',
+               'Bài chỉ lấy ví dụ 20 giờ mỗi tuần; không nói việc luyện tập phải diễn ra đều đặn hằng ngày → NOT GIVEN.'),
+        34: ex(34, 'NO', 'ai luyện tập đủ lâu cũng đạt trình độ đẳng cấp thế giới (đoạn 6)', '“Of course, this does not address why some people do not seem to get anywhere when they practice, and why some people get more out of their practice sessions than others.”',
+               'Tác giả thừa nhận có người luyện tập mà không tiến bộ → không phải ai luyện đủ lâu cũng thành chuyên gia → NO.'),
+        35: ex(35, 'NO', 'đôi khi có người thành chuyên gia đẳng cấp thế giới với ít hơn 10.000 giờ (đoạn 6)', '“But no-one has yet found a case in which true world-class expertise was accomplished in less time.”',
+               'Chưa ai tìm được trường hợp nào đạt trình độ đó với thời gian ngắn hơn → mâu thuẫn với câu hỏi → NO.'),
+        36: ex(36, 'YES', 'kiến thức hiện có về học tập và nhận thức ủng hộ tầm quan trọng của luyện tập (đoạn 7)', '“The ten-thousand-hour theory is consistent with what we know about how the brain learns… increased practice leads to a greater number of neural traces.”',
+               'Lý thuyết 10.000 giờ phù hợp với những gì ta biết về cách não học: luyện tập nhiều tạo ra nhiều dấu vết thần kinh hơn → YES.'),
+        37: ex(37, 'E', 'Mozart nhận được nhiều … từ cha (đoạn 8)', '“Mozart had an expert teacher in his father, who was renowned as a teacher of musicians all over Europe.”',
+               'Người cha là thầy dạy giỏi → tuition (E).'),
+        38: ex(38, 'D', 'bản giao hưởng viết năm … tuổi (đoạn 8)', '“Mozart did not write it until he was eight.”',
+               'Câu chuyện “bốn tuổi” là sai thực tế; Mozart viết khi lên tám → eight (D).'),
+        39: ex(39, 'A', 'bản giao hưởng không … (đoạn 8)', '“…this early work received little acclaim and was not performed very often.”',
+               'Ít được hoan nghênh, ít được biểu diễn → not popular (A).'),
+        40: ex(40, 'G', 'chuyên môn không chỉ là kết quả của đặc điểm … (đoạn 8)', '“…inborn traits may not be the only cause.”',
+               'inborn traits = inherited characteristics (G).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Câu hỏi: chuyên gia âm nhạc dựa vào “tài năng” bẩm sinh hay luyện tập? Tài năng được định nghĩa là thứ di truyền, nhận ra được sớm. → Q27.')),
+        P(R('(2) ', b=True), R('Trẻ em tiếp thu kỹ năng với tốc độ khác nhau; gen và môi trường gắn chặt, khó tách riêng.')),
+        P(R('(3) ', b=True), R('Nghiên cứu não: Schlaug thấy vùng planum temporale lớn hơn ở người có tai thính tuyệt đối nhưng chưa rõ nguyên nhân hay hệ quả. → Q28.')),
+        P(R('(4) ', b=True), R('Nghiên cứu người chơi violin: vùng điều khiển tay trái to ra nhờ luyện tập. → Q29.')),
+        P(R('(5) ', b=True), R('Bằng chứng chống “tài năng”: các học sinh giỏi nhất luyện tập nhiều nhất, bất kể được xếp nhóm tài năng nào. → Q30.')),
+        P(R('(6) ', b=True), R('Ericsson: cần khoảng 10.000 giờ luyện tập để thành chuyên gia đẳng cấp thế giới ở bất kỳ lĩnh vực nào. → Q31–Q35.')),
+        P(R('(7) ', b=True), R('Lý thuyết 10.000 giờ phù hợp với cách não học (dấu vết thần kinh mạnh hơn). → Q36.')),
+        P(R('(8) ', b=True), R('Phản biện bằng ví dụ Mozart: bản giao hưởng đầu tiên viết lúc 8 tuổi, ít được biết đến, cha ông là thầy giỏi nên luyện tập rất nhiều. → Q37–Q40.')),
+    ]
+    return tier_s('what-makes-a-musical-expert', 18, 'What Makes a Musical Expert?',
+                  'ACTUAL TEST VOL 1\\Print\\VOL 1 Test 1_Print version.docx', 27, 40, 1, ans, E, 'Vol 1 Test 1 · Reading Passage 3', reading)
+
+
+def rome():
+    ans = {27: 'D', 28: 'B', 29: 'C', 30: 'B', 31: 'NOT GIVEN', 32: 'YES', 33: 'NOT GIVEN', 34: 'NO', 35: 'YES', 36: 'NO',
+           37: 'I', 38: 'H', 39: 'E', 40: 'C'}
+    E = {
+        27: ex(27, 'D', 'giai đoạn được nhắc ở đoạn 2', '“This generation saw the Roman Empire at its most powerful and prosperous… In the material domain, this generation attained the pinnacle of ancient civilization.”',
+               'Pinnacle of ancient civilization trong lĩnh vực vật chất = mức sống của người La Mã đạt đỉnh cao nhất.',
+               'A: đoạn không nói về nhập cư. B: khoáng sản của Dacia mang lại của cải, nhưng “export” không được nhắc. C: chinh phục Ả Rập “mang của cải Ấn Độ và Đông Á đổ về”, không phải đưa quân kiểm soát thương mại.'),
+        28: ex(28, 'B', 'Ostia được nhắc đến như là…', '“Later excavations have also restored to us the ruins of the city of Ostia, which date in the main from the time when the Emperor Hadrian created this great commercial city.”',
+               'Ostia được khai quật và là nguồn bằng chứng khảo cổ (cùng Herculaneum, Pompeii) = “an important area for archaeological research”.',
+               'C: Hadrian chỉ “tạo ra” thành phố, không phải sinh ra ở đó. D: không so sánh bố cục với Rome. A: Ostia không được nói là xuất hiện trong văn học.'),
+        29: ex(29, 'C', '“Fortune has favoured the historian of this time” ám chỉ…', '“…this generation is the one whose records combine to offer us the most complete picture of Roman life that we possess. We have a profusion of vivid and picturesque descriptions… In addition… an immense fund of archaeological evidence.”',
+               'May mắn ở đây là có rất nhiều nguồn tư liệu (văn chương lẫn khảo cổ) = “a wide range of sources is available”.'),
+        30: ex(30, 'B', 'so sánh đời sống thành thị và nông thôn (đoạn 4)', '“…a much greater gulf separated the peasant from the townsman of antiquity. So large was the inequality between them…”',
+               'Khoảng cách lớn giữa nông dân và dân thành thị = hai lối sống có rất ít điểm chung.'),
+        31: ex(31, 'NOT GIVEN', 'chinh phục Ả Rập dẫn đến nhập cư quy mô lớn từ phía đông (đoạn 2)', '“…the conquest of Arabia, which helped to bring the riches of India and East Asia flooding into Rome.”',
+               'Bài chỉ nói của cải đổ về Rome, không nói gì về làn sóng nhập cư → NOT GIVEN.',
+               '“flooding” (của cải) dễ bị nhầm với dòng người nhập cư.'),
+        32: ex(32, 'YES', 'văn chương thời kỳ này cho biết về đời sống La Mã nhiều hơn văn chương Latin sau này (đoạn 3)', '“By a fortunate coincidence - all the more fortunate in that Latin literature was soon to run nearly dry - this generation is the one whose records combine to offer us the most complete picture of Roman life that we possess.”',
+               'Văn học Latin sau đó “sắp cạn” (run nearly dry), còn thế hệ này để lại bức tranh hoàn chỉnh nhất → YES.'),
+        33: ex(33, 'NOT GIVEN', 'các phát hiện ở Herculaneum và Pompeii cho thấy một số niềm tin về La Mã là sai (đoạn 3)', '“…the ruins of Herculaneum and Pompeii… supply an immense fund of archaeological evidence.”',
+               'Bài nói đó là nguồn bằng chứng lớn, nhưng không nói chúng bác bỏ niềm tin nào trước đây → NOT GIVEN.'),
+        34: ex(34, 'NO', 'nông dân La Mã hỗ trợ Đế quốc khi bị tấn công (đoạn 4)', '“When the barbarian forces began to invade Roman territory, the peasants decided to fight alongside them.”',
+               'Nông dân đứng về phía quân xâm lược (barbarian) chứ không giúp Đế quốc → NO.'),
+        35: ex(35, 'YES', 'cư dân nông thôn có cuộc sống vất vả (đoạn 5)', '“The peasant knew nothing but unending labour without profit.”',
+               'Lao động không ngừng mà không có lợi nhuận = cuộc sống khó khăn → YES.'),
+        36: ex(36, 'NO', 'các cơ sở giải trí chỉ có ở thành Rome (đoạn 5)', '“…unable to enjoy the activities available in even the poorest of cities: the liveliness of the sports field, the warmth of the public baths and the magnificence of public spectacles.”',
+               'Ngay cả những thành phố nghèo nhất cũng có sân thể thao, nhà tắm công cộng và các cuộc trình diễn → giải trí không chỉ có ở Rome → NO.'),
+        37: ex(37, 'I', 'tác giả cần giới hạn nhiều khía cạnh của … (đoạn 5–6)', 'Cả bài là lời tựa nói về việc tác giả giới hạn thời gian, không gian và chủ thể nghiên cứu: “this history will confine itself…”, “we must choose between them”.',
+               '“investigation” (cuộc khảo cứu) là danh từ phù hợp nhất đứng sau “his” và có nghĩa “phạm vi nghiên cứu” (I).'),
+        38: ex(38, 'H', 'tập trung vào một … giới hạn trong lịch sử La Mã (đoạn 2)', '“Since a choice of time must necessarily be made, this history will confine itself to studying the generation which was born about the middle of the first century AD…”',
+               'A choice of time = một “period” giới hạn (H).'),
+        39: ex(39, 'E', 'bộ phận dân cư mà tác giả tập trung vào (đoạn 5)', '“The time which we have chosen to describe day by day is that of those Roman subjects who spent their time exclusively in the town.”',
+               'Những người sống hoàn toàn trong thành phố = city-dwellers (E).'),
+        40: ex(40, 'C', 'điều góp phần vào cả điểm mạnh lẫn điểm yếu của Rome (đoạn 6)', '“We must also investigate the moral background of thought and sentiment which can help explain both its strength and its weaknesses.”',
+               'moral background of thought and sentiment = values (C).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Muốn hiểu đời sống La Mã phải nghiên cứu trong một khoảng thời gian xác định vì phong tục thay đổi rất nhanh.')),
+        P(R('(2) ', b=True), R('Tác giả chọn thế hệ sinh khoảng giữa thế kỷ 1 SCN, khi Đế quốc hùng mạnh và giàu có nhất (chinh phục Dacia và Ả Rập). → Q27, Q31, Q38.')),
+        P(R('(3) ', b=True), R('Thế hệ này có nhiều tư liệu nhất: Martial, Juvenal, Pliny; di tích Herculaneum, Pompeii, Ostia. → Q28, Q29, Q32, Q33.')),
+        P(R('(4) ', b=True), R('Phải giới hạn cả về không gian: khoảng cách giữa nông dân và dân thành thị rất lớn; nông dân đứng về phía quân xâm lược. → Q30, Q34.')),
+        P(R('(5) ', b=True), R('Dân thành thị hưởng mọi tiện nghi; nông dân chỉ lao động vất vả. Tác giả chọn mô tả người sống trong thành phố Rome. → Q35, Q36, Q39.')),
+        P(R('(6) ', b=True), R('Cần dựng lại bối cảnh vật chất, các tầng lớp xã hội và nền tảng tư tưởng, giá trị của Rome. → Q37, Q40.')),
+    ]
+    return tier_s('looking-at-daily-life-in-ancient-rome', 31, 'Looking at daily life in ancient Rome',
+                  'ACTUAL TEST VOL 6\\READING\\TEST 5_Text.docx', 27, 40, 1, ans, E, 'Vol 6 Test 5 · Reading Passage 3', reading,
+                  fix=[(' He decided to focus', '. He decided to focus'), (' writer was interested', '. The writer was interested')])
+
+
+def voynich():
+    ans = {27: 'TRUE', 28: 'NOT GIVEN', 29: 'TRUE', 30: 'FALSE', 31: 'D', 32: 'A', 33: 'E', 34: 'C',
+           35: 'microscope', 36: 'concepts', 37: 'computer', 38: 'spectral analysis', 39: 'table', 40: 'C'}
+    E = {
+        27: ex(27, 'TRUE', 'không rõ bản thảo Voynich được viết khi nào (đoạn 1)', '“…containing 240-odd pages of drawings and text of unknown age and authorship.”',
+               'unknown age = “it is uncertain when it was written” → TRUE.'),
+        28: ex(28, 'NOT GIVEN', 'Voynich tặng bản thảo cho thư viện Beinecke (đoạn 1)', '“…the American book dealer Wilfrid Voynich, who bought the manuscript from a Jesuit college in Italy in 1912.”',
+               'Bài chỉ nói ông MUA bản thảo năm 1912; không nói ông tặng cho thư viện Beinecke → NOT GIVEN.'),
+        29: ex(29, 'TRUE', 'sự quan tâm vượt ra ngoài giới học giả và chuyên gia giải mã (đoạn 2)', '“…the manuscript has attracted the attention of everyone from amateur dabblers to top codebreakers.”',
+               'Từ người chơi nghiệp dư đến chuyên gia hàng đầu → mối quan tâm rộng hơn giới học thuật và chuyên gia → TRUE.'),
+        30: ex(30, 'FALSE', 'văn bản chứa chỉ dưới 70 ký hiệu (đoạn 4)', '“…it’s possible to make out more than 70 distinct symbols among the 170,000-character text.”',
+               '“more than 70” trái với “just under 70” → FALSE.'),
+        31: ex(31, 'D', 'một số từ xuất hiện nhiều lần khiến khó có thể là một ngôn ngữ thật (đoạn 4)', '“Friedman discovered that some words and phrases appeared more often than expected in a standard language, casting doubt on claims that the manuscript concealed a real language.”',
+               'Người phát hiện tần suất bất thường là William Friedman → D.'),
+        32: ex(32, 'A', 'không như các bí ẩn khác, mọi người có thể tự xem trực tiếp (đoạn 2)', '“‘Most other mysteries involve secondhand reports,’ says Dr Gordon Rugg… ‘But this is one that you can see for yourself.’”',
+               'Gordon Rugg nói đây là bí ẩn bạn có thể tự xem = “people can gain direct access” → A.'),
+        33: ex(33, 'E', 'tác giả có thể không hoàn toàn tỉnh táo (đoạn 7)', '“Others, such as Churchill, have suggested that the sheer weirdness of the illustrations and text hint at an author who had lost touch with reality.”',
+               'lost touch with reality = “may not have been entirely sane” → Rob Churchill (E).'),
+        34: ex(34, 'C', 'tác giả có khả năng là người mà Voynich đề xuất (đoạn 3)', '“Voynich himself believed that the manuscript was the work of the 13th century English monk Roger Bacon… In 1921 Voynich’s view that Bacon was the writer appeared to win support from the work of William Newbold.”',
+               'Newbold là người ủng hộ quan điểm của Voynich rằng Bacon là tác giả → C.',
+               'B (Roger Bacon) là người được đề xuất làm tác giả, không phải người “nghĩ” rằng tác giả là Bacon.'),
+        35: ex(35, 'microscope', 'tác giả có thể quan sát tế bào qua … (đoạn 3)', '“…the manuscript proved that Bacon had access to a microscope centuries before they were supposedly first invented.”',
+               'Newbold cho rằng Bacon quan sát tế bào sống bằng kính hiển vi → microscope.'),
+        36: ex(36, 'concepts', 'ngôn ngữ nhân tạo dựa trên … (đoạn 5)', '“…‘Voynichese’ is some sort of specially created artificial language, whose words are devised from concepts, rather than linguistics.”',
+               'Từ ngữ được tạo ra từ khái niệm chứ không từ ngôn ngữ học → concepts.'),
+        37: ex(37, 'computer', 'Friedman tin rằng … sẽ tiếp tục mang lại tiến bộ trong giải mã (đoạn 5)', '“…he suspected that major insights would come from using the device that had already transformed codebreaking: the computer.”',
+               'the device that had transformed codebreaking = the computer.'),
+        38: ex(38, 'spectral analysis', 'Landini dùng một hệ thống gọi là … (đoạn 6)', '“…published the results of his study of the manuscript using a pattern-detecting method called spectral analysis.”',
+               'pattern-detecting method = “a system” → spectral analysis.'),
+        39: ex(39, 'table', 'lưới giúp chọn nhanh các ký hiệu xuất hiện trong một … (đoạn 7)', '“…a specially constructed grille is used to pick out symbols from a table.”',
+               'Lưới chọn ký hiệu từ một bảng → table.'),
+        40: ex(40, 'C', 'mục đích chính của người viết', 'Cả bài kể lại các nỗ lực giải mã: Voynich, Newbold, Friedman, Landini, Zandbergen, Rugg…',
+               'Mục đích chính là mô tả nhiều nỗ lực giải mã bản thảo = “describe the numerous attempts to decode the manuscript”.',
+               'A: bài nói bản thảo chưa được giải mã. B: danh tính tác giả vẫn chưa rõ. D: bài không bàn tới mức độ truyền thông.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Thư viện Beinecke (Yale) giữ bản thảo MS408, không rõ tuổi và tác giả; Wilfrid Voynich mua năm 1912. → Q27, Q28.')),
+        P(R('(2) ', b=True), R('Từ người nghiệp dư đến chuyên gia giải mã đều quan tâm; ai cũng có thể xem bản thảo. → Q29, Q32.')),
+        P(R('(3) ', b=True), R('Voynich cho rằng tác giả là Roger Bacon; Newbold (1921) ủng hộ, nhưng sau đó bị bác bỏ. 1944: nhóm của Friedman bắt đầu phân tích tần suất ký tự. → Q34, Q35.')),
+        P(R('(4) ', b=True), R('Khó xác định bảng chữ cái (hơn 70 ký hiệu); có từ lặp nhiều bất thường. → Q30, Q31.')),
+        P(R('(5) ', b=True), R('Friedman: có thể là ngôn ngữ nhân tạo dựa trên khái niệm; ông dự đoán máy tính sẽ giúp ích. → Q36, Q37.')),
+        P(R('(6) ', b=True), R('Landini (spectral analysis) thấy có từ thật; Zandbergen thấy entropy phù hợp với ngôn ngữ nhân tạo. → Q38.')),
+        P(R('(7) ', b=True), R('Rugg tạo ra văn bản giống bản thảo bằng một tấm lưới và bảng ký hiệu, cho thấy có thể làm giả; những người khác (Zandbergen, Churchill) vẫn tranh luận. → Q33, Q39, Q40.')),
+    ]
+    return tier_s('the-voynich-manuscript', 14, 'The Voynich Manuscript',
+                  'ACTUAL TEST VOL 5\\Print\\print TEST 1 VOL 5.docx', 27, 40, 0, ans, E, 'Vol 5 Test 1 · Reading Passage 3', reading,
+                  fix=[('about the pleasure from manuscript’s language', 'about the manuscript’s language'),
+                       ('Friedman’s hypothesis commands respect', '‘Friedman’s hypothesis commands respect'),
+                       ('crypt analytical', 'cryptanalytical'), ('to bear,’ says Rob Churchill, co-author of The Voynich Manuscript, that still', 'to bear,’ says Rob Churchill, co-author of The Voynich Manuscript, ‘but that still'),
+                       ('Gabriel Landin ', 'Gabriel Landini '), ('Ren Zandbergen', 'René Zandbergen'), ('Cardano in 1150', 'Cardano in 1550'),
+                       (' Other researchers later', '. Other researchers later'), (' He couldn’t find', '. He couldn’t find'),
+                       (' Rugg’s conclusion was', '. Rugg’s conclusion was')])
+
+
+def deaf_to_music():
+    ans = {27: 'D', 28: 'B', 29: 'A', 30: 'C', 31: 'B', 32: 'NO', 33: 'NOT GIVEN', 34: 'YES', 35: 'NOT GIVEN',
+           36: 'E', 37: 'C', 38: 'D', 39: 'G', 40: 'B'}
+    E = {
+        27: ex(27, 'D', 'người bị amusia (đoạn A)', '“…people with tone deafness (or ‘amusia’) are unable to sing in tune, they are also unable to discriminate between tones or recognize familiar melodies.”',
+               'Họ không hát đúng tông, không phân biệt được cao độ và không nhận ra giai điệu quen thuộc = “several inabilities in regard to music” (D).',
+               'A: bài nói rõ amusia bẩm sinh không liên quan đến vấn đề thính giác. C: ngược lại, họ không nhận ra giai điệu quen thuộc.'),
+        28: ex(28, 'B', 'tác giả làm gì ở đoạn B', '“According to the research of Dr. Isabelle Peretz… amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics.”',
+               'Đoạn B tóm tắt các phát hiện trong nghiên cứu của Peretz về người amusia = “summarising some findings” (B).',
+               'A: đoạn B không giải thích nguyên nhân. C, D: không có ý so sánh hay nói họ bị thiệt thòi.'),
+        29: ex(29, 'A', 'quan hệ giữa ngôn ngữ và âm nhạc (đoạn C)', '“People with brain damage in areas critical to language are often still able to sing, despite being unable to communicate through speech.”',
+               'Người không nói được vẫn hát được = “People who are unable to speak can sometimes sing” (A).',
+               'B: bài nói hai khả năng độc lập nhau. C: bài nói người nói tiếng có thanh điệu không gặp khó khăn phân biệt từ, không nói họ “hiếm khi” bị amusia. D: bài nói họ vẫn nhận ra người nói qua giọng.'),
+        30: ex(30, 'C', 'điều hầu hết người amusia làm được (đoạn C)', '“Amusics are also successful most of the time at detecting the mood of a melody…”',
+               'Phát hiện được tâm trạng của giai điệu = phân biệt giai điệu buồn và vui (C).',
+               'B, D: người amusia không nhận ra giai điệu quen thuộc và không nhận ra nốt lạc tông.'),
+        31: ex(31, 'B', 'tác giả làm gì ở đoạn D', '“Recent work has been focused on locating the part of the brain that is responsible for amusia… New studies, however, have suggested that the deficits in amusics are located outside the auditory cortex.”',
+               'Đoạn D điểm lại tiến triển trong việc xác định vùng não liên quan = “outlining progress in understanding the brains of amusics” (B).',
+               'A: bài nói tổn thương nằm NGOÀI vỏ thính giác. C: không “chứng minh”. D: không bàn về độ khó của nghiên cứu thính giác.'),
+        32: ex(32, 'NO', 'nghiên cứu của Peretz cho rằng amusia là rối loạn có sức thuyết phục (đoạn E)', '“Looking only at the research of Peretz… it would appear that amusia is some sort of disorder. As a student of neurobiology, however, I am skeptical.”',
+               'Tác giả công nhận các nghiên cứu là hợp lệ nhưng nghi ngờ kết luận “rối loạn”, nên không thấy nó thuyết phục → NO.',
+               'Dễ chọn YES vì tác giả nói “studies … are legitimate”; nhưng ý chính là “however, I am skeptical”.'),
+        33: ex(33, 'NOT GIVEN', 'người có năng khiếu âm nhạc hạnh phúc hơn người không có', 'Cả bài không so sánh mức độ hạnh phúc của hai nhóm.',
+               'Không có thông tin nào nói về sự hạnh phúc của người có hoặc không có khả năng âm nhạc.'),
+        34: ex(34, 'YES', 'không phù hợp khi coi amusia là một rối loạn thực sự (đoạn G)', '“Comparing this ‘disorder’ to learning disorders like a specific language impairment seems to be going too far.”',
+               'Tác giả cho rằng gọi amusia là “disorder” như các rối loạn học tập là đi quá xa = “inappropriate to consider it a real disorder” → YES.'),
+        35: ex(35, 'NOT GIVEN', 'người amusia thường viết tay xấu (đoạn G)', '“…it is no more a disability than having poor fashion sense or bad handwriting.”',
+               'Chữ viết tay xấu chỉ được nhắc như một ví dụ so sánh; bài không nói người amusia thường viết tay xấu.',
+               'Từ “bad handwriting” có trong bài nên dễ chọn YES, nhưng quan hệ “người amusia → viết tay xấu” không được đưa ra.'),
+        36: ex(36, 'E', 'nguyên nhân khiến một số người sinh ra đã bị amusia (đoạn A)', '“…research has been undertaken in an attempt to discover the cause of congenital amusia (when people are born with the condition)…”',
+               'Người ta vẫn đang nghiên cứu để tìm nguyên nhân = “not yet well understood” (E).'),
+        37: ex(37, 'C', 'một khó khăn của người amusia (đoạn B)', '“…amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics.”',
+               'Gõ nhịp theo giai điệu kém = “an inability to follow the beat of music” (C).'),
+        38: ex(38, 'D', 'phân biệt ý nghĩa trong lời nói (đoạn C)', '“The linguistic cues inherent in speech make discrimination of meaning much easier for amusics.”',
+               'Dễ dàng hơn nhiều → với họ không phải vấn đề = “not a problem” (D).',
+               'A: bài nói họ không gặp khó khăn phân biệt ngữ điệu trong lời nói.'),
+        39: ex(39, 'G', 'phản ứng nhất định trong não người amusia (đoạn D)', '“…when changes in tones are large, their brains overreact, showing twice as much activity on the right side of the brain as a normal brain…”',
+               'Hoạt động gấp đôi não bình thường = “more marked than with other people” (G).'),
+        40: ex(40, 'B', 'khả năng âm nhạc ở hầu hết các nền văn hoá (đoạn F)', '“Musical ability is culturally valued, and may have been a factor in survival at one point in human history…”',
+               '“culturally valued” = “considered to be desirable” (B).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(A) ', b=True), R('Nhạc là bản năng của con người nhưng năng lực rất khác nhau; có người “điếc nhạc” (amusia) – không hát đúng, không phân biệt cao độ, không nhận ra giai điệu quen; amusia bẩm sinh không do tổn thương não hay vấn đề thính giác. → Q27, Q36.')),
+        P(R('(B) ', b=True), R('Theo Peretz, amusia phức tạp hơn việc không phân biệt cao độ: không nghe ra nốt lạc tông, hát và gõ nhịp kém. → Q28, Q37.')),
+        P(R('(C) ', b=True), R('Amusia đặc thù cho âm nhạc: ngôn ngữ và âm nhạc độc lập nhau; người amusia vẫn nhận ra cảm xúc giai điệu, giọng người nói và âm thanh môi trường. → Q29, Q30, Q38.')),
+        P(R('(D) ', b=True), R('Nghiên cứu mới cho thấy khiếm khuyết nằm ngoài vỏ thính giác, ở khâu xử lý giai điệu cấp cao hơn. → Q31, Q39.')),
+        P(R('(E) ', b=True), R('Tác giả (sinh viên sinh học thần kinh) nghi ngờ amusia là “rối loạn”; mọi đặc điểm đều nằm trên một dải liên tục. → Q32.')),
+        P(R('(F) ', b=True), R('Khả năng âm nhạc được đề cao về văn hoá nhưng ngày nay có lẽ không còn được chọn lọc tiến hoá. → Q40.')),
+        P(R('(G) ', b=True), R('Chưa nên coi amusia là khuyết tật nếu chưa chứng minh nó gây bất lợi. → Q34, Q35.')),
+    ]
+    return tier_s('when-people-are-deaf-to-music', 17, 'When people are ‘deaf’ to music',
+                  'ACTUAL TEST VOL 3\\TEST 7 VOL 3_checked.docx', 27, 40, 0, ans, E, 'Vol 3 Test 7 · Reading Passage 3', reading,
+                  fix=[('Isabelie', 'Isabelle'), ('Montreat', 'Montreal')], force={27: 'mcq'})
+
+
+def class_size():
+    ans = {27: 'D', 28: 'F', 29: 'A', 30: 'C', 31: 'D', 32: 'A', 33: 'A', 34: 'B', 35: 'C', 36: 'A', 37: 'C', 38: 'A', 39: 'B', 40: 'A'}
+    E = {
+        27: ex(27, 'D', 'chỉ trích chi tiết về phương pháp của một dự án', '“Eric Hanushek of Stanford, however, criticises some of STAR’s key conclusions… STAR failed to ensure good randomisation of teacher and student assignments.”',
+               'Đoạn D nêu hàng loạt chỉ trích phương pháp của dự án STAR: không chứng minh được lợi ích kéo dài, quá nhiều học sinh chuyển lớp, phân ngẫu nhiên chưa tốt.'),
+        28: ex(28, 'F', 'so sánh dữ liệu từ các dự án giảm sĩ số lớp', '“Analysts have studied the results of first-grade students in these schools and similar first-grade students elsewhere and found the results accord with those from STAR.”',
+               'Đoạn F so sánh kết quả của SAGE với STAR và đối chiếu với cách làm của California.'),
+        29: ex(29, 'A', 'mức độ quan tâm của công chúng đến việc giảm sĩ số lớp', '“Class-size reduction… has lately gone from being a subject of primary academic interest to a policy juggernaut with over twenty states aiming at decreasing class sizes.”',
+               'Đoạn A cho thấy vấn đề đã trở thành chính sách được hơn 20 bang theo đuổi = mức quan tâm rất lớn.'),
+        30: ex(30, 'C', 'biện pháp bảo vệ tính hợp lệ của dự án', '“Students entering kindergarten were randomly assigned… To ensure that teaching quality did not differ, teachers were randomly assigned to small and regular-size classrooms.”',
+               'Đoạn C mô tả việc phân ngẫu nhiên học sinh và giáo viên để đảm bảo kết quả đáng tin.'),
+        31: ex(31, 'D', 'lý do thành phần lớp thay đổi trong dự án', '“…during the study too many children moved from regular to small classes, probably because school personnel caved in to parent demands.”',
+               'Đoạn D giải thích: nhà trường nhượng bộ yêu cầu của phụ huynh nên nhiều trẻ chuyển sang lớp nhỏ.'),
+        32: ex(32, 'A', 'thành phần mỗi lớp để cho ngẫu nhiên', '“Students entering kindergarten were randomly assigned to one of three kinds of classes…”',
+               'STAR phân học sinh vào lớp bằng ngẫu nhiên = “left to chance” (A).'),
+        33: ex(33, 'A', 'tuyên bố cải thiện lâu dài', '“…this advantage persisted even after students returned to larger classes.”',
+               'Các nhà nghiên cứu STAR khẳng định lợi thế vẫn còn sau khi học sinh trở lại lớp lớn (A).'),
+        34: ex(34, 'B', 'kết quả tương tự ở mọi nhóm xã hội', '“…the effect did not vary for students of different backgrounds.”',
+               'Ở California, hiệu quả không khác nhau giữa các nhóm xuất thân (B).'),
+        35: ex(35, 'C', 'dự án là bước chuẩn bị cho nghiên cứu toàn diện hơn', '“Wisconsin’s… SAGE was a five-year pilot study to do some of the groundwork for a major project.”',
+               'SAGE là nghiên cứu thí điểm, đặt nền móng cho dự án lớn (C).'),
+        36: ex(36, 'A', 'nhiều loại lớp học khác nhau', '“…a small class of 13 to 17 students, a regular-size class of 22 to 26 or a regular-size class with both a teacher and a full-time teacher’s aide.”',
+               'STAR dùng ba loại lớp (A).'),
+        37: ex(37, 'C', 'nhóm trường đặc biệt được chọn', '“…targeting schools at which 30% of the students were below poverty level, compared with California’s across-the-board approach.”',
+               'SAGE chỉ nhắm vào các trường có nhiều học sinh nghèo, khác với cách áp dụng đại trà của California (C).'),
+        38: ex(38, 'A', 'dùng trợ giảng trong dự án', '“…a regular-size class with both a teacher and a full-time teacher’s aide.”',
+               'Một loại lớp của STAR có thêm trợ giảng toàn thời gian (A).'),
+        39: ex(39, 'B', 'dự án làm trầm trọng thêm vấn đề sẵn có', '“This is exacerbating the disparity in resources available to rich and poor schools in California…”',
+               'Chương trình California làm tăng chênh lệch nguồn lực giữa trường giàu và nghèo (B).'),
+        40: ex(40, 'A', 'một số nhóm học sinh được xác định là hưởng lợi', '“They also found that the effect was stronger for black and Hispanic minority groups…”',
+               'STAR xác định học sinh da đen và gốc Tây Ban Nha hưởng lợi nhiều hơn (A).'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(A) ', b=True), R('Giảm sĩ số lớp đơn giản, hấp dẫn, không gây tranh cãi như kiểm tra giáo viên; từ đề tài học thuật đã thành chính sách của hơn 20 bang. → Q29.')),
+        P(R('(B) ', b=True), R('Dữ liệu sẵn có cho thấy sĩ số giảm nhưng điểm thi không cải thiện, song khó kết luận vì nhiều yếu tố nhiễu (tỷ lệ bỏ học, hoàn cảnh gia đình…).')),
+        P(R('(C) ', b=True), R('Dự án STAR ở Tennessee: học sinh và giáo viên được phân ngẫu nhiên vào ba loại lớp. → Q30, Q32, Q36, Q38.')),
+        P(R('(D) ', b=True), R('Kết quả STAR: lợi ích kéo dài, mạnh hơn với nhóm thiểu số; Hanushek phê bình phương pháp. → Q27, Q31, Q33, Q40.')),
+        P(R('(E) ', b=True), R('California: chương trình lớn nhất nhưng thiếu giáo viên, làm tăng chênh lệch giàu nghèo; vẫn có lợi thế, không khác biệt theo nền tảng. → Q34, Q39.')),
+        P(R('(F) ', b=True), R('SAGE (Wisconsin): thí điểm, nhắm vào trường nghèo; kết quả phù hợp với STAR; kết luận cần có thông tin vững trước khi quyết định chính sách. → Q28, Q35, Q37.')),
+    ]
+    return tier_s('does-class-size-matter', 22, 'Does Class Size Matter?',
+                  'ACTUAL TEST VOL 7\\READING\\Reading Test 2.docx', 27, 40, 0, ans, E, 'Vol 7 Test 2 · Reading Passage 3', reading,
+                  fix=[('he level of public', 'the level of public')])
+
+
 def main():
-    ps = [stevenson(), children(), rebranding(), landscapes(), mobile(), origin(), mahy(), rights_for_apes(), music()]
+    ps = [stevenson(), children(), rebranding(), landscapes(), mobile(), origin(), mahy(), rights_for_apes(), music(),
+          headphones(), megafauna(), musical_expert(), rome(), voynich(), deaf_to_music(), class_size()]
     for p in ps:
         for g in p['groups']:
             for n in g['numbers']:
