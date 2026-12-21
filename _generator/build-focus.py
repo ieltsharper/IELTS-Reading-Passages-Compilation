@@ -131,7 +131,7 @@ def rights_for_apes():
         src = k.get(n, '')
         assert src.split('.')[0] == ans[n], (n, src, ans[n])
     key = {str(n): key_of(a) for n, a in ans.items()}
-    return passage('rights-for-apes', 4, 'Tier S+', 'Rights for Apes', standfirst, body, [], [g1, g2, g3], key,
+    return passage('rights-for-apes', 8, 'Tier S+', 'Rights for Apes', standfirst, body, [], [g1, g2, g3], key,
                    source='Vol 10 · Reading Passage 3')
 
 
@@ -165,7 +165,7 @@ def landscapes():
                       'Endings', endings, stems)
     ans = ['NO', 'NOT GIVEN', 'YES', 'YES', 'NO', 'C', 'B', 'A', 'C', 'A', 'F', 'E', 'A', 'C']
     key = {str(27 + i): key_of(a) for i, a in enumerate(ans)}
-    return passage('200-years-of-australian-landscapes-at-the-royal-academy-in-london', 2, 'Tier S+', title, standfirst, body, [],
+    return passage('200-years-of-australian-landscapes-at-the-royal-academy-in-london', 4, 'Tier S+', title, standfirst, body, [],
                    [ynng, mcq, end], key, source='Vol 9 Test 8 · Reading Passage 3')
 
 
@@ -249,7 +249,7 @@ def origin():
             continue
         m = re.match(r'^(\(\d+\)) (.*)$', x)
         reading.append(P(R(m.group(1) + ' ', b=True), R(m.group(2))) if m else P(R(x)))
-    return passage('the-origin-of-language', 3, 'Tier S+', 'The origin of language', None, body, foot,
+    return passage('the-origin-of-language', 6, 'Tier S+', 'The origin of language', None, body, foot,
                    [mcq, end, multi], key, strategy, reading, source='Vol 8 Test 8 · Reading Passage 3')
 
 
@@ -282,12 +282,351 @@ def rebranding():
     # answers from the realieltsexams page of this passage ([VOL 9] Reading Test 10, Passage 3; same text as Vol 7 Test 9)
     ans = ['C', 'B', 'C', 'B', 'NO', 'NO', 'NOT GIVEN', 'NOT GIVEN', 'YES', 'F', 'E', 'C', 'A', 'D']
     key = {str(27 + i): key_of(a) for i, a in enumerate(ans)}
-    return passage('rebranding-art-museums', 1, 'Tier S+', title, standfirst, body, [], [mcq, ynng, end], key,
+    return passage('rebranding-art-museums', 3, 'Tier S+', title, standfirst, body, [], [mcq, ynng, end], key,
                    source='Vol 7 Test 9 · Reading Passage 3')
 
 
+# --------------------------------------------------------------------------- explanations helper (Vietnamese)
+def ex(n, ans, q, ev, why, trap=None):
+    out = [P(R(f'✅ Câu {n} → {ans}', b=True), R(' '), R(f'({q})', i=True)),
+           P(R('Dẫn chứng:', b=True), R(' ' + ev)),
+           P(R('Giải thích:', b=True), R(' ' + why))]
+    if trap:
+        out.append(P(R('Bẫy:', b=True), R(' ' + trap)))
+    return out
+
+
+def keys_with(ans, expl):
+    return {str(n): key_of(a, expl.get(n)) for n, a in ans.items()}
+
+
+MCQ_INTRO = [P(R('Choose the correct letter, '), R('A, B, C', b=True), R(' or '), R('D', b=True), R('.'))]
+YNNG_INTRO = [P(R('Do the following statements agree with the claims of the writer?')),
+              P(R('YES', b=True), R('\tif the statement agrees with the claims of the writer')),
+              P(R('NO', b=True), R('\tif the statement contradicts the claims of the writer')),
+              P(R('NOT GIVEN', b=True), R('\tif it is impossible to say what the writer thinks about this'))]
+
+
+def mcq_items(first, rows):
+    return [{'n': first + i, 'stem': [R(s)], 'options': [{'key': 'ABCD'[k], 'runs': [R(o)]} for k, o in enumerate(opts)]}
+            for i, (s, opts) in enumerate(rows)]
+
+
+# --------------------------------------------------------------------------- Robert Louis Stevenson (Vol 7 Test 11 P3, realieltsexams)
+def stevenson():
+    paras = [
+        ('A', '''It is more than 100 years since the death of the Scottish writer Robert Louis Stevenson on the South Pacific Island of Samoa, and it seems that time has not been kind to Stevenson’s memory. Immediately after his death, his family and friends set to work to fashion the legend of Robert Louis Stevenson or RLS, as he became known—one of the few writers familiar from his initials alone. Subsequent works of biography then turned him into a writer of almost religious importance. One example was literary critic Balfour, who in 1901 portrayed Stevenson’s family as ministering angels to the dying genius during his final illness. Similarly, the biographer Crouch absurdly overstated Stevenson’s significance by placing him in the same company as those most revered names in English literature: Shakespeare and Keats. The reaction to this nonsense was a number of highly critical assessments of Stevenson’s legacy in the 1920s.'''),
+        ('B', '''Normally, the critical pendulum can be relied on to swing back again, but there are several aspects of Stevenson’s work that have, until recently, acted against a more balanced appraisal. First is the allegation that Stevenson was a mere master of linguistic fireworks, who lacked moral depth. Some critics accused him of being a literary charlatan, of juggling words very prettily to strike effects which overawed an ignorant public, and served to distract from the inadequacy of his ideas.'''),
+        ('C', '''Then there has long been a prejudice against the adventure story as the proper medium for deep moral seriousness, a prejudice which is still extremely influential today. It seems that we can accept that an adventure film can successfully express profound moral truths, but we reject the same idea for a book. The absurdity of this becomes apparent when we think of writers like Joseph Conrad and Graham Greene, but it is no use pretending that this bias against adventure stories is not part of our high culture. A further problem is that Stevenson has often not found favour in the land of his birth because his conservatism so often collides with the strong radical tradition in Scotland. His many escapist stories and preference for living abroad have led to accusations that he camouflaged Scotland’s health problems. Lastly the high adventure of Stevenson’s own lifestyle has sometimes obscured his output. His globe-trotting, and above all the final phase of his life in Samoa, tended to make his own life a greater story than any he could devise. This was precisely what his friends feared would happen towards the end of his short life: his art might be overwhelmed by the drama of life in Samoa.'''),
+        ('D', '''One consequence of this has been that Stevenson’s influence on other writers has too often been neglected. The writer and poet Oscar Wilde was deeply influenced by Stevenson, even though he declared that Stevenson would have produced better work if he had lived in London rather than Samoa. Stevenson tends to stick in the throat even of those writers who would like to spit him out, such as Shaw, who claimed to have learned from him that the romantic hero is always mocked by reality. Likewise, the writer Galsworthy, who began as a determined critic, later changed his mind and said that the superiority of Stevenson over the novelist Hardy was that Stevenson was all life and Hardy all death. The influence on the novelist Chesterton would also repay detailed study, for it was through him that Stevenson has managed to cross the ages, emerging as an influence on the modernist movement and our own contemporary Latin American school of ‘magical realism’.'''),
+        ('E', '''When making an assessment of his life and work one question must inevitably be asked: was Robert Louis Stevenson Scotland’s greatest writer of English prose? For most commentators this honour falls to Sir Walter Scott, author of Ivanhoe among many other classic novels and it is true that in terms of craftsmanship, precision and the ability to minutely regulate language to create the desired effect, Scott takes the prize. However, this is not the same thing at all as inherent talent: by way of comparison one may take the example of the two great Russian composers Shostakovich and Prokofiev, of whom the former had learned more precise skills of execution but the latter’s intrinsic genius was greater, and so it seems to be with Scott and Stevenson. Admittedly, Scott’s detailed style does permit his stories to explore levels of tragedy that are beyond Stevenson’s reach, but in this regard they have the musty smell of the museum, somehow artificial and removed from modern day reality. On the other hand, Stevenson’s skill with plotting and narrative give his books a timeless quality, so that they still live today. And Stevenson was also the shrewder judge of behaviour and psychology. For example, his compelling descriptions of a man with a split personality in The Strange Case of Dr. Jekyll and Mr. Hyde have proved so accessible and accurate that the expression ‘Jekyll and Hyde’ has entered common English usage. Even if we do not see a revival of critical interest in this great Scottish writer, it is to be hoped that readers go back to Robert Louis Stevenson’s magnificent stories and reassess this neglected genius.'''),
+    ]
+    body = [{'letter': l, 'runs': [R(clean(t))]} for l, t in paras]
+    mcq = mcq_group(27, 31, MCQ_INTRO, mcq_items(27, [
+        ('In the opinion of the writer, the biographers Balfour and Crouch',
+         ['understated the role played by Stevenson’s family', 'misunderstood Stevenson’s religious beliefs',
+          'overestimated other writers’ influence on Stevenson', 'elevated Stevenson above his true status as a writer']),
+        ('What point does the writer make about Stevenson in the second paragraph?',
+         ['The public judged him more fairly than the critics.', 'Recent criticism of him has been justified.',
+          'Critics argued that his style covered up his faults.', 'The ethical nature of his stories was often criticized.']),
+        ('According to the writer, the adventure story',
+         ['is more appropriate for books than films.', 'can be used by writers to tell moral stories.',
+          'is more fashionable today than in the past.', 'has been used by other writers but not Stevenson.']),
+        ('What point does the writer make about Stevenson and Scotland?',
+         ['His ideas contrasted with those of many Scots.', 'He demonstrated great sympathy for Scotland’s problems.',
+          'He was not considered a true Scot as he was not born there.', 'His unflattering stories about Scotland angered many Scots.']),
+        ('According to the writer, Stevenson’s own lifestyle',
+         ['was envied by his friends.', 'was responsible for his early death.',
+          'attracted more attention than his books.', 'did not prepare him for living in Samoa.'])]))
+    ynng = ynng_group(32, 35, YNNG_INTRO, [
+        'Although Oscar Wilde admired Stevenson’s work, he believed Stevenson could have written something better.',
+        'Stevenson encouraged Oscar Wilde to start writing.',
+        'Galsworthy had greater respect for Hardy than Stevenson.',
+        'More research is needed regarding Stevenson’s influence on Chesterton.'])
+    words = ['natural ability', 'critical acclaim', 'humour', 'romance', 'colourful language', 'technical control',
+             'story telling', 'depth', 'human nature']
+    gaps = ['Opinions differ as to whether Robert Louis Stevenson or Sir Walter Scott should be considered Scotland’s best writer. Scott had greater ', 36,
+            ' but Stevenson had more ', 37, ', and the same distinction can be made between the two composers Shostakovich and Prokofiev. It is true that Scott’s books showed more ', 38,
+            ' when it came to tragedy, though in an old-fashioned way, while Stevenson’s books are still popular because of his ', 39,
+            '. And Stevenson’s understanding of ', 40, ' has resulted in the widespread use of an expression from one of his books.']
+    runs = [{'gap': x} if isinstance(x, int) else R(x) for x in gaps]
+    bank = {'type': 'bank', 'title': 'Questions 36–40', 'numbers': list(range(36, 41)),
+            'intro': [P(R('Complete the summary using the list of words, '), R('A-I', b=True), R(', below.'))],
+            'content': [P(R('Robert Louis Stevenson and Sir Walter Scott', b=True)), {'type': 'p', 'runs': runs}],
+            'options': {'title': None, 'list': [{'key': k, 'runs': [R(v)]} for k, v in zip('ABCDEFGHI', words)]}}
+    ans = {27: 'D', 28: 'C', 29: 'B', 30: 'A', 31: 'C', 32: 'YES', 33: 'NOT GIVEN', 34: 'NO', 35: 'YES',
+           36: 'F', 37: 'A', 38: 'H', 39: 'G', 40: 'I'}
+    E = {
+        27: ex(27, 'D', 'Balfour và Crouch, theo tác giả', '“Subsequent works of biography then turned him into a writer of almost religious importance … Crouch absurdly overstated Stevenson’s significance by placing him in the same company as … Shakespeare and Keats.”',
+               'Hai nhà viết tiểu sử đã nâng Stevenson lên một tầm vóc “gần như tôn giáo” và đặt ông ngang Shakespeare, Keats. Tác giả gọi đó là “absurdly overstated” và “nonsense” → “elevated Stevenson above his true status”.',
+               'A: gia đình chỉ xuất hiện trong ví dụ của Balfour (họ được tả như thiên thần), không phải ý “đánh giá thấp vai trò của gia đình”. B, C không được nhắc.'),
+        28: ex(28, 'C', 'điểm tác giả nêu ở đoạn B', '“…a mere master of linguistic fireworks … juggling words very prettily to strike effects which overawed an ignorant public, and served to distract from the inadequacy of his ideas.”',
+               'Các nhà phê bình cho rằng văn phong hoa mỹ của Stevenson chỉ để che đi sự nghèo nàn về ý tưởng = “his style covered up his faults”.',
+               'D nghe giống “lacked moral depth” nhưng phê bình ở đây là ông thiếu chiều sâu, không phải “bản chất đạo đức của truyện” bị chỉ trích; A (công chúng) và B (phê bình gần đây là chính đáng) sai hoặc ngược ý tác giả.'),
+        29: ex(29, 'B', 'truyện phiêu lưu, theo tác giả', '“…a prejudice against the adventure story as the proper medium for deep moral seriousness … The absurdity of this becomes apparent when we think of writers like Joseph Conrad and Graham Greene.”',
+               'Tác giả cho định kiến đó là vô lý, vì Conrad và Greene đã dùng truyện phiêu lưu để nói về đạo đức → thể loại này có thể được dùng để kể chuyện mang tính đạo đức.',
+               'A đảo ngược ý (phim được chấp nhận, sách thì không – tác giả phản đối chứ không khẳng định sách hợp hơn); D sai vì Stevenson cũng là tác giả truyện phiêu lưu.'),
+        30: ex(30, 'A', 'Stevenson và Scotland', '“…his conservatism so often collides with the strong radical tradition in Scotland.”',
+               '“collides with the strong radical tradition” = quan điểm của ông đối lập với quan điểm của nhiều người Scotland.',
+               'B ngược với ý “camouflaged Scotland’s health problems” (che giấu vấn đề của Scotland); C và D không được nói tới (ông sinh ra ở Scotland; truyện của ông là “escapist”, không phải “unflattering”).'),
+        31: ex(31, 'C', 'lối sống của Stevenson', '“…the high adventure of Stevenson’s own lifestyle has sometimes obscured his output … tended to make his own life a greater story than any he could devise.”',
+               'Cuộc đời phiêu lưu của ông “greater story” hơn mọi truyện ông viết, nên thu hút sự chú ý hơn các tác phẩm.',
+               'B, D không có thông tin; A: chính bạn bè lo ngại, không phải ghen tị.'),
+        32: ex(32, 'YES', 'Wilde ngưỡng mộ nhưng cho rằng Stevenson có thể viết hay hơn', '“Oscar Wilde was deeply influenced by Stevenson, even though he declared that Stevenson would have produced better work if he had lived in London rather than Samoa.”',
+               '“deeply influenced” ≈ admired; “would have produced better work” ≈ could have written something better. Câu hỏi khớp với nhận định của tác giả.'),
+        33: ex(33, 'NOT GIVEN', 'Stevenson khuyến khích Wilde bắt đầu viết', 'Đoạn D chỉ nói Wilde chịu ảnh hưởng sâu sắc từ Stevenson.',
+               'Không có thông tin nào về việc Stevenson khuyến khích hay giúp Wilde bắt đầu viết.',
+               'Đừng suy ra “ảnh hưởng” = “khuyến khích”.'),
+        34: ex(34, 'NO', 'Galsworthy tôn trọng Hardy hơn Stevenson', '“…Galsworthy … said that the superiority of Stevenson over the novelist Hardy was that Stevenson was all life and Hardy all death.”',
+               'Galsworthy cho Stevenson hơn Hardy → câu hỏi nói ngược lại nên là NO.'),
+        35: ex(35, 'YES', 'cần nghiên cứu thêm về ảnh hưởng của Stevenson lên Chesterton', '“The influence on the novelist Chesterton would also repay detailed study.”',
+               '“would repay detailed study” = đáng được nghiên cứu chi tiết hơn ≈ “more research is needed”.'),
+        36: ex(36, 'F', 'Scott có … lớn hơn', '“…in terms of craftsmanship, precision and the ability to minutely regulate language to create the desired effect, Scott takes the prize.”',
+               'craftsmanship, precision, minutely regulate language = technical control.', 'A (natural ability) là thứ Stevenson có hơn, không phải Scott.'),
+        37: ex(37, 'A', 'Stevenson có nhiều … hơn', '“…this is not the same thing at all as inherent talent … the latter’s intrinsic genius was greater, and so it seems to be with Scott and Stevenson.”',
+               'inherent talent / intrinsic genius = natural ability.'),
+        38: ex(38, 'H', 'Scott thể hiện nhiều … hơn khi viết bi kịch', '“Scott’s detailed style does permit his stories to explore levels of tragedy that are beyond Stevenson’s reach.”',
+               'explore levels of tragedy beyond Stevenson’s reach = có chiều sâu hơn (depth) khi viết về bi kịch.', 'B (critical acclaim) không được nói tới.'),
+        39: ex(39, 'G', 'sách của Stevenson vẫn được yêu thích nhờ …', '“Stevenson’s skill with plotting and narrative give his books a timeless quality, so that they still live today.”',
+               'skill with plotting and narrative = story telling.'),
+        40: ex(40, 'I', 'hiểu biết của Stevenson về … dẫn tới một cách nói phổ biến', '“Stevenson was also the shrewder judge of behaviour and psychology … the expression ‘Jekyll and Hyde’ has entered common English usage.”',
+               'behaviour and psychology = human nature.'),
+    }
+    return passage('robert-louis-stevenson', 1, 'Tier S+', 'Robert Louis Stevenson',
+                   'The writer of some of the best-known stories in the English language, including Treasure Island and The Strange Case of Dr. Jekyll and Mr. Hyde',
+                   body, [], [mcq, ynng, bank], keys_with(ans, E), source='Vol 7 Test 11 · Reading Passage 3')
+
+
+# --------------------------------------------------------------------------- Children's literature studies today (ieltssongngu.com)
+def children():
+    txt = open(Path('D:/HarperSites/_scratch/focus2/child.txt'), encoding='utf8').read()
+    a = txt.index('Who studies')
+    b = txt.index('QUESTIONS 27')
+    paras = [clean(p) for p in txt[a:b].split('\n\n') if clean(p)]
+    paras = [p.replace('Firstly, unlike literature for adults. Children’s', 'Firstly, unlike literature for adults, children’s')
+              .replace('of often located', 'is often located').replace('precess', 'process')
+              .replace('is absent Non-players', 'is absent. Non-players').replace('Non-players must acknowledge', 'Non-players must acknowledge')
+              .replace('teach- either','teach—either').replace('teaching. However,','teaching.” However,') for p in paras]
+    assert len(paras) == 10, len(paras)
+    body = [{'letter': None, 'runs': [R(p)]} for p in paras]
+    g1 = mcq_group(27, 29, MCQ_INTRO, mcq_items(27, [
+        ('Which of the following best summarises the writer’s argument in the second paragraph?',
+         ['Children are portrayed as adults see them.', 'Children are unable to write their own stories.',
+          'Adults fail to stimulate children’s imaginations.', 'Adult literature is too difficult for children.']),
+        ('In the third paragraph, what does the writer say is the main interest of some people who study children’s literature?',
+         ['the quality of the writing', 'the imaginative content of stories', 'the instructive nature of children’s books',
+          'the way children are written about in stories']),
+        ('The main point of the writer’s argument in the fifth paragraph is to',
+         ['demonstrate that academics consider computer games to be a logical extension of children’s literature.',
+          'explore the impact of computers on the boundaries of children’s literature.',
+          'illustrate that literature and computer games have different origins.',
+          'prove that children are using computers more than they are reading literature.'])]))
+    g2 = ynng_group(30, 34, [P(R('Do the following statements agree with the views of the writer?')),
+                             P(R('YES', b=True), R('\tif the statement agrees with the views of the writer')),
+                             P(R('NO', b=True), R('\tif the statement contradicts the views of the writer')),
+                             P(R('NOT GIVEN', b=True), R('\tif it is impossible to say what the writer thinks about this'))], [
+        'Children tend to make a clear distinction between print literature and electronic media.',
+        'The study of children’s literature at higher education institutions is restricted to one subject area.',
+        'Exploring children’s perceptions of reading will assist parents to choose suitable books for children.',
+        'Adults may appreciate the appeal of illustrated stories better, if they have more information on how children read.',
+        'Children should be asked what features they would like digital games to include.'])
+    endings = [('A', 'accepting that literature exists in a variety of forms today'), ('B', 'verbalising the words in their heads'),
+               ('C', 'discovering the reading techniques used by others'), ('D', 'the style of written stories changing over time'),
+               ('E', 'the lack of some specific abilities'), ('F', 'a deeper knowledge of the intricacies of reading'),
+               ('G', 'children teaching adults to play computer games'), ('H', 'creating a variety of images in their minds')]
+    g3 = match_group(35, 39, [P(R('Complete each sentence with the correct ending, '), R('A-H', b=True), R(', below.'))], 'List of endings', endings, [
+        'Young people’s accounts of how they read lead to', 'The risk of solipsism is reduced by',
+        'Strong visualisers judge books on the basis that they are', 'Children’s insights are important in',
+        'When adults read a book more easily than they play a digital game it simply suggests'])
+    g4 = mcq_group(40, 40, MCQ_INTRO, mcq_items(40, [
+        ('What was the writer’s main purpose in writing this article?',
+         ['to evaluate how the process of reading fits into children’s literature studies',
+          'to discuss the impact of the increasing commercial influence on children’s literature studies',
+          'to review the challenges in the field of children’s literature studies and suggest how to proceed',
+          'to provide arguments in favor of including computerized forms of media in children’s literature studies'])]))
+    g4['title'] = 'Question 40'
+    ans = {27: 'A', 28: 'C', 29: 'B', 30: 'NO', 31: 'NO', 32: 'NOT GIVEN', 33: 'YES', 34: 'NOT GIVEN',
+           35: 'F', 36: 'C', 37: 'H', 38: 'A', 39: 'E', 40: 'C'}
+    E = {
+        27: ex(27, 'A', 'ý chính của đoạn 2', '“Adults write for children, and thus adult perceptions of what children are and of what they could and should be become woven into the literature.”',
+               'Vì người lớn viết cho trẻ em, cách người lớn nhìn nhận trẻ em được “dệt” vào tác phẩm = trẻ em được miêu tả theo cách người lớn thấy.',
+               'B chỉ là hệ quả chứ không phải ý chính (và bài không nói trẻ “không thể” viết); C, D không được nhắc.'),
+        28: ex(28, 'C', 'mối quan tâm chính của một số người nghiên cứu (đoạn 3)', '“…less interested in literary values than in the kinds of lessons it can teach … much material for children is still didactic.”',
+               'lessons it can teach / didactic = tính giáo dục, hướng dẫn (instructive).', 'A, B bị phủ định bởi “less interested in literary values”.'),
+        29: ex(29, 'B', 'mục đích đoạn 5', '“…new media compete with print media … Does the term literature exclusively imply a verbal text? … Could a literary computer game ever be considered a work of literature?”',
+               'Cả đoạn đặt câu hỏi: máy tính/game có làm ranh giới của “văn học thiếu nhi” thay đổi không → explore the impact of computers on the boundaries.',
+               'A: tác giả chỉ đặt câu hỏi, không khẳng định học giả coi game là phần mở rộng; C, D không được đề cập.'),
+        30: ex(30, 'NO', 'trẻ em phân biệt rõ sách in và phương tiện điện tử', '“…children themselves undoubtedly perceive their print literature as part of a broader continuum.”',
+               'Trẻ coi sách in là một phần của một “continuum” rộng hơn, tức là không tách bạch rõ ràng → câu hỏi trái với quan điểm của tác giả.',
+               'Lưu ý: một số nguồn đáp án ghi NOT GIVEN cho câu này; theo lập luận trên, “undoubtedly … continuum” là quan điểm rõ ràng của tác giả nên đáp án hợp lý hơn là NO.'),
+        31: ex(31, 'NO', 'chỉ giới hạn trong một ngành', '“…at least three disciplinary frameworks (English, education, and librarianship) fragment the focus of scholarly study.”',
+               'Có ít nhất ba ngành khác nhau → không “restricted to one subject area”.'),
+        32: ex(32, 'NOT GIVEN', 'giúp phụ huynh chọn sách phù hợp', 'Tác giả chỉ nói việc tìm hiểu cảm nhận của trẻ giúp cải thiện cách dạy và hiểu vì sao sách tranh hấp dẫn.',
+               'Không có thông tin nào về việc giúp phụ huynh chọn sách.'),
+        33: ex(33, 'YES', 'người lớn hiểu sức hấp dẫn của sách tranh hơn', '“…when children’s responses to literature are accessed and interpreted, they frequently lead to an understanding of how picture books appeal to children.”',
+               'Hiểu cách trẻ đọc/phản hồi → hiểu vì sao sách tranh hấp dẫn trẻ ≈ người lớn đánh giá đúng hơn sức hấp dẫn của sách minh họa.'),
+        34: ex(34, 'NOT GIVEN', 'nên hỏi trẻ muốn game có tính năng gì', 'Tác giả chỉ gợi ý hỏi “why the game appeals to the player”.',
+               'Hỏi vì sao game hấp dẫn khác với hỏi trẻ muốn game có tính năng gì; ý sau không được đề cập.'),
+        35: ex(35, 'F', 'lời kể của người trẻ dẫn tới…', '“Young people’s accounts of what and how they read also enable a more sophisticated description of many of the complex processes involved in reading.”',
+               'a more sophisticated description of complex processes = a deeper knowledge of the intricacies of reading.'),
+        36: ex(36, 'C', 'rủi ro solipsism được giảm bằng…', '“Asking other readers how they read, however, reduces that risk.”',
+               'Hỏi người khác cách họ đọc = khám phá kỹ thuật đọc của người khác.'),
+        37: ex(37, 'H', 'người “visualiser” mạnh đánh giá sách dựa trên…', '“…I may judge books by their capacity to evoke a vivid visual response.”',
+               'evoke a vivid visual response = tạo ra nhiều hình ảnh trong đầu (creating a variety of images in their minds).', 'B nói về người “hearing” chữ trong đầu, là kiểu độc giả khác.'),
+        38: ex(38, 'A', 'cái nhìn của trẻ quan trọng trong việc…', '“Children’s insights are even more important when it comes to understanding the significance of print literature as one aspect of literary culture.”',
+               'Hiểu sách in chỉ là một khía cạnh của văn hóa văn học (cùng với game, v.v.) = chấp nhận văn học tồn tại dưới nhiều hình thức.'),
+        39: ex(39, 'E', 'người lớn đọc sách dễ hơn chơi game chỉ cho thấy…', '“This does not indicate that a book is better, but that a particular set of skills is absent.”',
+               'a particular set of skills is absent = the lack of some specific abilities.'),
+        40: ex(40, 'C', 'mục đích chính của bài viết', 'Bài lần lượt nêu các khó khăn (người viết là người lớn, tính giáo dục, thương mại hóa, phương tiện mới, nhiều ngành) rồi đề xuất “ask the child readers for help”.',
+               'Điều này khớp với “review the challenges … and suggest how to proceed”.', 'A chỉ là một phần nhỏ; B chỉ là một trong các khó khăn; D không phải mục đích.'),
+    }
+    return passage('childrens-literature-studies-today', 2, 'Tier S+', 'Children’s literature studies today', None, body, [],
+                   [g1, g2, g3, g4], keys_with(ans, E), source='Recent actual test · Reading Passage 3')
+
+
+# --------------------------------------------------------------------------- The New Zealand writer Margaret Mahy (ieltsreading.info, Q36-40 only)
+def mahy():
+    paras = [
+        '''In a career spanning some fifty years, Margaret Mahy has come to occupy a unique place in New Zealand writing with innovative fiction and original characterisation. In our solidly realist tradition, the linguistic fireworks of Mahy’s children’s fiction and the explorations of human behaviour at the heart of her supernatural teenage fiction stand gloriously alone. Mahy’s clearest heir, I have always thought, is Elizabeth Knox—and maybe the true inheritance there is sheer singularity. Just as there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory unknown to other local writers. So it was with great pleasure that I visited Mahy recently at her Governor’s Bay home to talk about her new book. As with all journalists, she is generous to a fault with her time and attention; and, as always—despite her careful consideration of questions and thoughtful answers—I’m reminded she isn’t truly comfortable making herself or her life the heart of any conversation.''',
+        '''Certainly, any consideration of the style of Mahy’s novels and picture books throws up some irresistible theories. As a writer committed to supporting herself through her art, she has seldom had the time for formal research. Rather, it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself, the similarity between a cat and a fur hat. But despite these sometimes mundane origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic plot twists and unpredictability of adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home.''',
+        '''Mahy has a lifelong affection for characters who are agents of upheaval and disturbance. Her junior and picture books are peppered with pirates, robbers and lions, though they appear alongside librarians, mothers and children, working against comfortable stereotype. Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero’s powers having been resolved.''',
+        '''Many of these themes can be found in her new novel, The Magician of Hoad. The book was begun more than 15 years ago and envisioned as an ‘entire’ fantasy—one set in a fully imagined world with detailed history and complex tribal inter-relationships, a classical hero quest at its heart. The story ballooned at one point to 800 pages and has been through at least two substantial rewrites. Now half its original size, it is a fascinating read—an adventure, a romance, and a gold mine of Mahy literary preoccupations.''',
+        '''The other splendid Mahy publication this year is a re-issue of Bubble Trouble in a newly illustrated edition. This tongue-twister tale first appeared in 1991, was included in 100 New Zealand Poems (1993) and has been recited by Mahy at countless private and public functions. Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well, the rollicking story of a clown who serves up a joyous torrent of word play and unexpected rhyme. Those connections are four or five deep now. I read The Lion in the Meadow in the School Journal in the late 1960s; my stepdaughter listened to The Boy Who Was Followed Home over and over in the 1970s; my own children sat very still mouthing The Great White Man-Eating Shark in the 80s and 90s; now in the 21st century, my grandchildren have heard Down the Dragon’s Tongue, A Summery Saturday Morning and Dashing Dog many times.''',
+        '''Of course, readers are important to any working writer, but Mahy’s espousal of the act of reading goes beyond that: a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book. So, doubtless out of need to build a market—she’s not ignorant of her popularity—but also out of genuine care for that other dynamic part of the author-reader relationship, Mahy has, until recently, kept up a punishing schedule of public appearances.''',
+        '''Private conversation with Mahy has always been a wild ride—marvellous, in the true sense of the word, the product of a hungry head and an infinite capacity to be astonished. She races away at one stage to consult an encyclopaedia for L.M. Montgomery’s date of death, and speculates about the ‘real’ Montgomery, creator of the ever-popular Anne of Green Gables. Although I’d come to talk about her new book, I couldn’t help but be captivated by her infectious curiosity.''',
+        '''A few years ago, the writer David Hill told a funny story. Though his writing was, he often conceded, very different from Mahy’s, he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: “This door is alarmed.” Mahy would like that, thought Hill. She would enjoy the comedy just below the surface of the formal warning; she would leap immediately to the possibilities for story and language play: “Yes, and this window is concerned, this light fitting is intimidated.” His story was a wonderful comment on Mahy’s vision.''',
+    ]
+    body = [{'letter': None, 'runs': [R(clean(p))]} for p in paras]
+    g = mcq_group(36, 40, MCQ_INTRO, mcq_items(36, [
+        ('What does the writer say about The Magician of Hoad?',
+         ['It is partly based on true history.', 'It was restructured in the writing process.',
+          'It is quite different from conventional fantasy.', 'It does not reflect the usual themes in Mahy’s work.']),
+        ('According to the writer, Bubble Trouble',
+         ['was first illustrated in 1991.', 'is written in plain language.', 'is an old favourite for many families.',
+          'has not been read aloud by Mahy.']),
+        ('The writer’s purpose in the fifth paragraph is to',
+         ['show how Mahy’s style has changed.', 'criticise Mahy’s children’s stories.',
+          'describe how new media have changed reading.', 'illustrate Mahy’s popularity with different generations.']),
+        ('According to the sixth paragraph, which of the following is true?',
+         ['Readers sometimes do not finish Mahy’s books.', 'Mahy actively encourages feedback from readers.',
+          'Readers are necessary in order to complete a book.', 'Mahy does not realise how important readers are.']),
+        ('What is the writer doing in the final paragraph?',
+         ['comparing Mahy’s writing to David Hill’s', 'giving an example of Mahy’s influence',
+          'explaining why Mahy’s language is humorous', 'criticising the way Mahy plays with words'])]))
+    ans = {36: 'B', 37: 'C', 38: 'D', 39: 'C', 40: 'B'}
+    E = {
+        36: ex(36, 'B', 'The Magician of Hoad', '“The story ballooned at one point to 800 pages and has been through at least two substantial rewrites. Now half its original size…”',
+               'Sách phình ra 800 trang, được viết lại ít nhất hai lần rồi rút còn một nửa = được cấu trúc lại trong quá trình viết.',
+               'C: ban đầu nó được hình dung là một “entire fantasy” với “classical hero quest”, tức là khá truyền thống; D: tác giả nói “Many of these themes can be found in her new novel”; A không có thông tin.'),
+        37: ex(37, 'C', 'Bubble Trouble', '“Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well.”',
+               'Trẻ em và cha mẹ đều biết rất rõ → một tác phẩm quen thuộc, được yêu thích lâu năm với nhiều gia đình.',
+               'A: lần đầu xuất hiện năm 1991 nhưng bản minh họa mới là lần tái bản; B: nó là “tongue-twister” đầy trò chơi chữ; D: Mahy đã đọc nó ở vô số sự kiện.'),
+        38: ex(38, 'D', 'mục đích của đoạn 5', '“I read The Lion in the Meadow … in the late 1960s; my stepdaughter … in the 1970s; my own children … in the 80s and 90s; now … my grandchildren have heard…”',
+               'Tác giả liệt kê các thế hệ trong gia đình mình đều đọc sách của Mahy → minh họa sự nổi tiếng của bà qua nhiều thế hệ.',
+               'Lưu ý đoạn 5 trong đề gồm cả phần nói về Bubble Trouble lẫn “Those connections are four or five deep now”.'),
+        39: ex(39, 'C', 'đoạn 6', '“…a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book.”',
+               'Sách chỉ hoàn chỉnh khi có người đọc → độc giả cần thiết để hoàn thành một cuốn sách.',
+               'B: bà duy trì lịch xuất hiện công chúng vì quan tâm đến độc giả, nhưng không nói “khuyến khích phản hồi”; D ngược với ý “espousal of the act of reading”.'),
+        40: ex(40, 'B', 'đoạn cuối', '“…he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language.”',
+               'Câu chuyện của David Hill là ví dụ cho thấy cách nhìn ngôn ngữ của Mahy đã ảnh hưởng tới một nhà văn khác → giving an example of Mahy’s influence.',
+               'A: Hill chỉ thừa nhận phong cách khác Mahy, không phải so sánh; C, D: tác giả không giải thích hay chê cách bà chơi chữ.'),
+    }
+    return passage('the-new-zealand-writer-margaret-mahy', 7, 'Tier S+', 'The New Zealand writer Margaret Mahy', None, body, [],
+                   [g], keys_with(ans, E), source='Recent actual test · Reading Passage 3 (Questions 36–40)')
+
+
+# --------------------------------------------------------------------------- How did music begin? (Pummelish PDF, detailed key written for this site)
+def music():
+    paras = [
+        '''Why is musical behavior universal? What could be its adaptive, or survival, value? And just what is music anyway? Like speech, it is not one identifiable cognitive capacity but is composed of multiple separate components. Pitch recognition varies from ‘tone deaf’ to ‘perfect’ and influences abilities for musical memory, discrimination of melodies, awareness of changing harmony, and even the ability to keep time. Other components of music include perception of melody, meter, and rhythm. Often disregarded are additional important abilities to synchronize and take turns. Individuals vary in their endowment of these different features, and individual cultures vary in the importance they give to a particular musical feature.''',
+        '''Steven Mithen, a cognitive archeologist and professor of early prehistory at Reading University in England, has boldly tackled the difficult subject of the origin and adaptive value of human music. Whether or not one is convinced by his concluding hypothesis, his book The Singing Neanderthals is a treasure trove of information and analysis relevant to understanding the evolution of music. Anyone who subsequently proposes another hypothesis will not be able to neglect the knowledge and questions set forth by Mithen, nor can his conclusions be ignored, based as they are on careful consideration and synthesis of this vast range of specialist material.''',
+        '''Mithen rightly pays tribute to his predecessors in the study of the evolution of music, including John Blacking (1973) and Nils Wallin (1991). Although both contributed important insights and were themselves musically trained, they did not (and at the time could not) command the resources Mithen brings to bear. Anthropologist and performing classical musician Blacking’s ideas lacked evidence from archeology and neurology, while neuroscientist and musicologist Wallin neglected paleontology and ethnomusicology. Mithen considers ideas proposed in more recent comprehensive evolutionary hypotheses of music and incorporates them into the strands that he gradually weaves into two major themes. The first, proposed in a preliminary form by Steven Brown (2000), is the co-evolution of what we today call music and language. The second is a completely original hypothesis of the existence among Neanderthals of a proto-music language that was holistic (not composed of segmented elements), manipulative (influencing emotional states and hence responses of oneself and others), multimodal (using both sound and movement), musical (temporally controlled, rhythmic, and melodic), and mimetic (utilizing sound symbolism and gesture)—what Mithen terms ‘the “Hmmmmm” communication system … a prelinguistic musical mode of thought and action.’''',
+        '''Mithen’s hypotheses account for important aspects that are usually excluded in the majority of discussions of music: he appreciates that it typically includes bodily movement (toe-tapping, head-nodding, hand-clapping, and dance) and that ‘musicmaking is first and foremost a shared activity, not just in the modern Western world, but throughout human cultures and history.’ Although he does not describe the musical behavior of Mbuti or Ba-Benjellé pygmies in Central Africa, or Kaluli villagers in the Southern Highlands of Papua New Guinea, as others have done, such small-scale societies well illustrate the ubiquity (and complexity) of communal singing during most daily activity—‘woven tapestries’ (Meurant 1995) of sound that may even incorporate the natural sounds of the forest (Feld 2001).''',
+        '''Especially welcome to communication and cognitive studies in general is Mithen’s emphasis on the importance of acquiring emotional intelligence—the ability to communicate one’s feelings with face, voice, and body, and to decode the emotional signals of others in increasingly complex social interactions. Mithen proposes that ‘vocal grooming’ (Aiello and Dunbar 1993) would have promoted musical more than verbal. Rather than emphasizing the competitive advantages of comprehending the intentions and desires of others, Mithen points out that the emotional content of musical vocalizations would have been more ‘honest’ than words—contributing to social commitment and expressing, inducing, and sharing emotion, especially happiness, thereby promoting selectively advantageous cooperative behavior.''',
+        '''Mithen appreciates that behavior may have had more than one adaptive function—and admits that, at least in homo ergaster (a common ancestor of both Neanderthals and homo sapiens), ‘singing and dancing may have provided both indicator and esthetic traits for females when choosing mates.’ However, he disagrees completely with the now notorious pronouncement by Steven Pinker (1997) that music, although derived from other adaptive capacities, is itself peripheral and even nonadaptive—like a taste for sugar or fat. Music, says Mithen, is too different from language (or anything else) to be a spin-off. He makes the further point that the emotional power of music indicates a long evolutionary history, not a recent invention aimed at pleasure: ‘We don’t have emotions for fun.’''',
+        '''The book is both thought-provoking and informative, but some of Mithen’s claims are questionable. He thinks that modern humans are relatively limited in their musical abilities compared to Neanderthals. He suggests that the evolution of language has inhibited the musical abilities that modern humans have inherited from the common ancestor that we share with Neanderthals. Yet here I think he slips into the Westernized assumptions about music that he decries elsewhere and reveals his own weak spot—insufficient acquaintance with the ethnomusicological literature. It is not the ability, but the factors in modernized societies that have made music a specialty—individuality, competitiveness, compartmentalization, and institutionalization—reinforced by the high degree of literate training required to read (and compose) musical scores as well as literary texts. In small-scale pre-modern societies, everyone participates in music—regularly, spontaneously, and wholeheartedly—and benefits thereby from the many adaptive advantages Mithen recognizes and so expertly describes.''',
+    ]
+    body = [{'letter': None, 'runs': [R(clean(p))]} for p in paras]
+    g1 = mcq_group(27, 30, MCQ_INTRO, mcq_items(27, [
+        ('In the first paragraph, what does the writer say about the nature of music?',
+         ['Music is not a universal phenomenon.', 'Music has little value for human survival.',
+          'Musical ability is made up of many different elements.', 'Speech and musical ability both require people to take turns.']),
+        ('Who originally suggested that language and music developed at the same time?',
+         ['John Blacking', 'Nils Wallin', 'Steven Mithen', 'Steven Brown']),
+        ('Mithen believes that Neanderthals’ proto-music language was used to',
+         ['alert others to danger.', 'develop a basic vocabulary.', 'affect the behaviour of others.', 'distinguish them from other creatures.']),
+        ('Mithen notes that, for an ancestor common to both Neanderthals and homo sapiens, musical ability may have been relevant when',
+         ['selecting a partner.', 'concealing emotions.', 'carrying out solitary tasks.', 'competing for group leadership.'])]))
+    endings = [('A', 'while useful, is limited because of the narrow scope of the investigation.'),
+               ('B', 'has been limited by the development of speech.'),
+               ('C', 'must be acknowledged by anyone putting forward an alternative explanation.'),
+               ('D', 'is not the same in all traditions.'),
+               ('E', 'is evidence that it has existed for a long time.'),
+               ('F', 'has been rejected by many authorities.')]
+    g2 = match_group(31, 35, [P(R('Complete each sentence with the correct ending, '), R('A-F', b=True), R(', below.'))], 'Endings', endings, [
+        'The importance given to certain musical features', 'Mithen’s contribution to the study of the evolution of music',
+        'The contribution of previous researchers to the study of the evolution of music',
+        'Mithen argues that the strong emotional impact of music', 'The reviewer disagrees with Mithen’s belief that musical ability'])
+    g3 = ynng_group(36, 40, [P(R('Do the following statements agree with the claims of the writer in Reading Passage 3?'))] + YNNG_INTRO[1:], [
+        'Most discussions of music ignore its association with physical movement.',
+        'Evidence to support Mithen’s view that music is a shared activity can be found in small communities in remote locations today.',
+        'Mithen believes that the musical quality of adult speech directed at babies is similar to the musical communication of Neanderthals.',
+        'Mithen’s hypothesis about the adaptive function of music supports that of Steven Pinker.',
+        'Modernised societies rely too heavily on electronically produced music.'])
+    ans = {27: 'C', 28: 'D', 29: 'C', 30: 'A', 31: 'D', 32: 'C', 33: 'A', 34: 'E', 35: 'B',
+           36: 'YES', 37: 'YES', 38: 'NOT GIVEN', 39: 'NO', 40: 'NOT GIVEN'}
+    E = {
+        27: ex(27, 'C', 'bản chất của âm nhạc (đoạn 1)', '“Like speech, it is not one identifiable cognitive capacity but is composed of multiple separate components.”',
+               'Âm nhạc không phải một năng lực đơn lẻ mà gồm nhiều thành phần riêng (cao độ, giai điệu, nhịp, khả năng đồng bộ, luân phiên…) = “made up of many different elements”.',
+               'A ngược với câu hỏi đầu đoạn (“Why is musical behavior universal?” – tác giả coi nó là phổ quát). B: tác giả hỏi về giá trị sinh tồn chứ không nói nó ít giá trị. D: “take turns” chỉ là một khả năng của âm nhạc, đoạn không nói lời nói cũng đòi hỏi điều này.'),
+        28: ex(28, 'D', 'ai đầu tiên đề xuất ngôn ngữ và âm nhạc cùng tiến hóa', '“The first [theme], proposed in a preliminary form by Steven Brown (2000), is the co-evolution of what we today call music and language.”',
+               '“co-evolution of music and language” = phát triển cùng lúc. Người đề xuất ban đầu (“in a preliminary form”) là Steven Brown.',
+               'Mithen chỉ đưa ý này vào cuốn sách của mình; Blacking và Wallin là những người đi trước nhưng không được nêu liên quan đến ý này.'),
+        29: ex(29, 'C', 'mục đích của ngôn ngữ âm nhạc sơ khai của người Neanderthal', '“…manipulative (influencing emotional states and hence responses of oneself and others)…”',
+               'manipulative: tác động đến cảm xúc và do đó đến phản ứng của bản thân và người khác = affect the behaviour of others.',
+               'A, B, D không được nhắc tới; “prelinguistic” nghĩa là chưa phải ngôn ngữ nên B (vốn từ cơ bản) không đúng.'),
+        30: ex(30, 'A', 'tổ tiên chung (homo ergaster), âm nhạc có thể liên quan khi…', '“…at least in homo ergaster (a common ancestor of both Neanderthals and homo sapiens), ‘singing and dancing may have provided both indicator and esthetic traits for females when choosing mates.’”',
+               'Hát và nhảy là dấu hiệu và nét thẩm mỹ để con cái chọn bạn đời = selecting a partner.',
+               'B: ngược với ý âm nhạc thể hiện cảm xúc “honest”; C: tác giả nhấn mạnh âm nhạc là hoạt động chung; D không có thông tin.'),
+        31: ex(31, 'D', 'tầm quan trọng gán cho một số đặc điểm âm nhạc', '“…individual cultures vary in the importance they give to a particular musical feature.”',
+               'Mỗi nền văn hóa coi trọng một đặc điểm khác nhau = “is not the same in all traditions”.',
+               'Đây là câu dễ bị lẫn với ending A, nhưng A nói về giới hạn của một nghiên cứu.'),
+        32: ex(32, 'C', 'đóng góp của Mithen', '“Anyone who subsequently proposes another hypothesis will not be able to neglect the knowledge and questions set forth by Mithen, nor can his conclusions be ignored.”',
+               'Bất kỳ ai đưa ra giả thuyết khác cũng không thể bỏ qua những kiến thức Mithen nêu = “must be acknowledged by anyone putting forward an alternative explanation”.'),
+        33: ex(33, 'A', 'đóng góp của những người đi trước', '“Although both contributed important insights … they did not … command the resources Mithen brings to bear. Blacking’s ideas lacked evidence from archeology and neurology, while … Wallin neglected paleontology and ethnomusicology.”',
+               'Họ có đóng góp (“important insights” = while useful) nhưng thiếu bằng chứng từ nhiều ngành (narrow scope of the investigation).'),
+        34: ex(34, 'E', 'sức mạnh cảm xúc của âm nhạc', '“…the emotional power of music indicates a long evolutionary history, not a recent invention aimed at pleasure.”',
+               'Cảm xúc mạnh cho thấy âm nhạc có lịch sử tiến hóa lâu dài = evidence that it has existed for a long time.'),
+        35: ex(35, 'B', 'người viết bài phản bác niềm tin của Mithen rằng khả năng âm nhạc…', '“He suggests that the evolution of language has inhibited the musical abilities that modern humans have inherited … Yet here I think he slips into the Westernized assumptions about music.”',
+               'inhibited by the evolution of language = “has been limited by the development of speech”. “The reviewer” chính là người viết đoạn cuối, không đồng ý với điểm này.',
+               'F (“rejected by many authorities”) không được nhắc → là ending thừa.'),
+        36: ex(36, 'YES', 'phần lớn các bàn luận về âm nhạc bỏ qua vận động cơ thể', '“Mithen’s hypotheses account for important aspects that are usually excluded in the majority of discussions of music: he appreciates that it typically includes bodily movement…”',
+               'usually excluded in the majority of discussions = phần lớn các cuộc bàn luận bỏ qua; “bodily movement” = physical movement. Khớp với quan điểm của tác giả.'),
+        37: ex(37, 'YES', 'bằng chứng cho quan điểm âm nhạc là hoạt động chung ở các cộng đồng nhỏ, xa xôi hiện nay', '“…such small-scale societies [Mbuti or Ba-Benjellé pygmies in Central Africa, Kaluli villagers in Papua New Guinea] well illustrate the ubiquity (and complexity) of communal singing during most daily activity.”',
+               'Các xã hội nhỏ ở vùng xa (Trung Phi, Papua New Guinea) được dùng làm minh chứng cho việc hát chung trong sinh hoạt hằng ngày → ủng hộ quan điểm của Mithen.'),
+        38: ex(38, 'NOT GIVEN', 'giọng nói của người lớn với em bé giống giao tiếp âm nhạc của người Neanderthal', 'Bài không hề nhắc tới cách người lớn nói chuyện với trẻ sơ sinh.',
+               'Không có thông tin nào để xác nhận hay bác bỏ → NOT GIVEN.'),
+        39: ex(39, 'NO', 'giả thuyết của Mithen ủng hộ Pinker', '“…he disagrees completely with the now notorious pronouncement by Steven Pinker (1997) that music … is itself peripheral and even nonadaptive.”',
+               '“disagrees completely” → mâu thuẫn với câu hỏi.'),
+        40: ex(40, 'NOT GIVEN', 'xã hội hiện đại phụ thuộc quá nhiều vào âm nhạc điện tử', 'Đoạn cuối chỉ nói tới tính chuyên biệt hóa, cạnh tranh, thể chế hóa và việc học đọc bản nhạc ở các xã hội hiện đại.',
+               'Không có thông tin về âm nhạc tạo ra bằng điện tử hay việc “phụ thuộc quá nhiều” → NOT GIVEN.'),
+    }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Âm nhạc phổ biến ở mọi nơi nhưng không phải một năng lực đơn: nó gồm cao độ, giai điệu, nhịp, đồng bộ, luân phiên; mỗi người và mỗi nền văn hóa có thế mạnh khác nhau. → Q27, Q31.')),
+        P(R('(2) ', b=True), R('Giới thiệu Steven Mithen và cuốn The Singing Neanderthals: dù có thuyết phục hay không, ai đưa ra giả thuyết mới cũng phải tính tới dữ liệu của ông. → Q32.')),
+        P(R('(3) ', b=True), R('Những người đi trước (Blacking, Wallin) thiếu bằng chứng liên ngành. Mithen gom lại thành hai chủ đề: (a) âm nhạc và ngôn ngữ cùng tiến hóa (Brown, 2000); (b) ngôn ngữ nguyên thủy “Hmmmmm” của người Neanderthal. → Q28, Q29, Q33.')),
+        P(R('(4) ', b=True), R('Mithen coi trọng vận động cơ thể và tính chất “hoạt động chung” của âm nhạc; các xã hội nhỏ (Mbuti, Kaluli) minh họa việc hát chung. → Q36, Q37.')),
+        P(R('(5) ', b=True), R('Trí tuệ cảm xúc và “vocal grooming”: giọng hát biểu đạt cảm xúc “trung thực” hơn lời nói, thúc đẩy hợp tác. (Không có câu hỏi trực tiếp, nhưng giúp hiểu “emotional” ở đoạn sau.)')),
+        P(R('(6) ', b=True), R('Âm nhạc có thể có nhiều chức năng (chọn bạn tình ở homo ergaster); Mithen phản bác Pinker (âm nhạc chỉ là “phụ phẩm”); sức mạnh cảm xúc cho thấy lịch sử tiến hóa lâu đời. → Q30, Q34, Q39.')),
+        P(R('(7) ', b=True), R('Người viết phê bình: Mithen cho rằng ngôn ngữ đã kìm hãm khả năng âm nhạc của người hiện đại, nhưng thực ra do các yếu tố của xã hội hiện đại (chuyên môn hóa, cạnh tranh, thể chế hóa) – ở xã hội tiền hiện đại ai cũng tham gia âm nhạc. → Q35, Q40.')),
+    ]
+    return passage('how-did-music-begin', 9, 'Tier S+', 'How did music begin?', None, body, [], [g1, g2, g3],
+                   keys_with(ans, E), reading=reading, source='Actual Reading · Passage 3')
+
+
 def main():
-    ps = [rebranding(), landscapes(), origin(), rights_for_apes()]
+    ps = [stevenson(), children(), rebranding(), landscapes(), origin(), mahy(), rights_for_apes(), music()]
     for p in ps:
         for g in p['groups']:
             for n in g['numbers']:
