@@ -9236,7 +9236,7 @@
     {
      "runs": [
       {
-       "t": "Recent actual test · Reading Passage 3 (Questions 36–40)"
+       "t": "Recent actual test · Reading Passage 3"
       }
      ]
     }
@@ -9260,15 +9260,7 @@
      "letter": null,
      "runs": [
       {
-       "t": "Certainly, any consideration of the style of Mahy’s novels and picture books throws up some irresistible theories. As a writer committed to supporting herself through her art, she has seldom had the time for formal research. Rather, it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself, the similarity between a cat and a fur hat. But despite these sometimes mundane origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic plot twists and unpredictability of adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home."
-      }
-     ]
-    },
-    {
-     "letter": null,
-     "runs": [
-      {
-       "t": "Mahy has a lifelong affection for characters who are agents of upheaval and disturbance. Her junior and picture books are peppered with pirates, robbers and lions, though they appear alongside librarians, mothers and children, working against comfortable stereotype. Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero’s powers having been resolved."
+       "t": "Certainly, any consideration of the style of Mahy’s novels and picture books throws up some irresistible theories. As a writer committed to supporting herself through her art, she has seldom had the time for formal research. Rather, it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself; the similarity between a cat and a fur hat. But despite these sometimes mundane origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic plot twists and unpredictability of adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home. Mahy has a lifelong affection for characters who are agents of upheaval and disturbance. Her junior and picture books are peppered with pirates, robbers and lions, though they appear alongside librarians, mothers and children, working against comfortable stereotype. Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero’s powers having been resolved."
       }
      ]
     },
@@ -9315,6 +9307,257 @@
    ],
    "footnotes": [],
    "groups": [
+    {
+     "type": "ynng",
+     "title": "Questions 27–31",
+     "numbers": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Do the following statements agree with the claims of the writer?"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "YES",
+         "b": true
+        },
+        {
+         "t": "\tif the statement agrees with the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NO",
+         "b": true
+        },
+        {
+         "t": "\tif the statement contradicts the claims of the writer"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": "\tif it is impossible to say what the writer thinks about this"
+        }
+       ]
+      }
+     ],
+     "choices": [
+      "YES",
+      "NO",
+      "NOT GIVEN"
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": [
+        {
+         "t": "Mahy and Knox have sometimes criticised each other’s work."
+        }
+       ]
+      },
+      {
+       "n": 28,
+       "stem": [
+        {
+         "t": "Mahy explores the traditional themes of New Zealand literature."
+        }
+       ]
+      },
+      {
+       "n": 29,
+       "stem": [
+        {
+         "t": "Mahy’s children’s books have been more popular than her teenage books."
+        }
+       ]
+      },
+      {
+       "n": 30,
+       "stem": [
+        {
+         "t": "Mahy is welcoming to interviewers."
+        }
+       ]
+      },
+      {
+       "n": 31,
+       "stem": [
+        {
+         "t": "Mahy is at ease speaking about her experiences."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "bank",
+     "title": "Questions 32–35",
+     "numbers": [
+      32,
+      33,
+      34,
+      35
+     ],
+     "intro": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Complete the summary using the list of words, "
+        },
+        {
+         "t": "A-I",
+         "b": true
+        },
+        {
+         "t": ", below."
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Theories about Mahy’s style",
+         "b": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Mahy’s determination to earn a living from writing has encouraged her to find the ideas for her work in "
+        },
+        {
+         "gap": 32
+        },
+        {
+         "t": " places. The stories themselves are set in locations that are "
+        },
+        {
+         "gap": 33
+        },
+        {
+         "t": ". In terms of characterisation, almost all of her books feature unruly people, and very often an adolescent who possesses "
+        },
+        {
+         "gap": 34
+        },
+        {
+         "t": " abilities. Finally, the endings of the stories tend to be "
+        },
+        {
+         "gap": 35
+        },
+        {
+         "t": "."
+        }
+       ]
+      }
+     ],
+     "options": {
+      "title": null,
+      "list": [
+       {
+        "key": "A",
+        "runs": [
+         {
+          "t": "disruptive and unpredictable"
+         }
+        ]
+       },
+       {
+        "key": "B",
+        "runs": [
+         {
+          "t": "everyday"
+         }
+        ]
+       },
+       {
+        "key": "C",
+        "runs": [
+         {
+          "t": "loveable"
+         }
+        ]
+       },
+       {
+        "key": "D",
+        "runs": [
+         {
+          "t": "controversial"
+         }
+        ]
+       },
+       {
+        "key": "E",
+        "runs": [
+         {
+          "t": "exotic and ordinary"
+         }
+        ]
+       },
+       {
+        "key": "F",
+        "runs": [
+         {
+          "t": "isolated"
+         }
+        ]
+       },
+       {
+        "key": "G",
+        "runs": [
+         {
+          "t": "unconfident"
+         }
+        ]
+       },
+       {
+        "key": "H",
+        "runs": [
+         {
+          "t": "unsurprising but satisfying"
+         }
+        ]
+       },
+       {
+        "key": "I",
+        "runs": [
+         {
+          "t": "magical"
+         }
+        ]
+       }
+      ]
+     }
+    },
     {
      "type": "mcq",
      "title": "Questions 36–40",
@@ -9378,7 +9621,7 @@
          "key": "C",
          "runs": [
           {
-           "t": "It is quite different from conventional fantasy."
+           "t": "It is quite different from conventional stories."
           }
          ]
         },
@@ -9386,7 +9629,7 @@
          "key": "D",
          "runs": [
           {
-           "t": "It does not reflect the usual themes in Mahy’s work."
+           "t": "It does not reflect the usual themes of Mahy’s work."
           }
          ]
         }
@@ -9428,7 +9671,7 @@
          "key": "D",
          "runs": [
           {
-           "t": "has not been read aloud by Mahy."
+           "t": "has not been read aloud by Mahy before."
           }
          ]
         }
@@ -9446,7 +9689,7 @@
          "key": "A",
          "runs": [
           {
-           "t": "show how Mahy’s style has changed."
+           "t": "show how Mahy’s style has changed through generations."
           }
          ]
         },
@@ -9454,7 +9697,7 @@
          "key": "B",
          "runs": [
           {
-           "t": "criticise Mahy’s children’s stories."
+           "t": "criticise Mahy’s children’s stories for being repetitive."
           }
          ]
         },
@@ -9462,7 +9705,7 @@
          "key": "C",
          "runs": [
           {
-           "t": "describe how new media have changed reading."
+           "t": "describe how new media have changed entertainment."
           }
          ]
         },
@@ -9470,7 +9713,7 @@
          "key": "D",
          "runs": [
           {
-           "t": "illustrate Mahy’s popularity with different generations."
+           "t": "illustrate Mahy’s popularity with generations of children."
           }
          ]
         }
@@ -9512,7 +9755,7 @@
          "key": "D",
          "runs": [
           {
-           "t": "Mahy does not realise how important readers are."
+           "t": "Mahy does not realise how important she is to some readers."
           }
          ]
         }
@@ -9530,7 +9773,7 @@
          "key": "A",
          "runs": [
           {
-           "t": "comparing Mahy’s writing to David Hill’s"
+           "t": "Illustrating Mahy’s view of the world."
           }
          ]
         },
@@ -9538,7 +9781,7 @@
          "key": "B",
          "runs": [
           {
-           "t": "giving an example of Mahy’s influence"
+           "t": "Comparing Mahy with another writer."
           }
          ]
         },
@@ -9546,7 +9789,7 @@
          "key": "C",
          "runs": [
           {
-           "t": "explaining why Mahy’s language is humorous"
+           "t": "Correcting a misconception about Mahy."
           }
          ]
         },
@@ -9554,7 +9797,7 @@
          "key": "D",
          "runs": [
           {
-           "t": "criticising the way Mahy plays with words"
+           "t": "Suggesting reasons for Mahy’s approach."
           }
          ]
         }
@@ -9564,6 +9807,462 @@
     }
    ],
    "key": {
+    "27": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 27 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Mahy và Knox chỉ trích tác phẩm của nhau (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Mahy’s clearest heir, I have always thought, is Elizabeth Knox—and maybe the true inheritance there is sheer singularity.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bài chỉ nói Knox là “người thừa kế” rõ nhất của Mahy vì cả hai đều độc đáo; không hề nhắc đến việc họ chỉ trích nhau."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " Cả hai tên xuất hiện cùng nhau nên dễ chọn YES/NO, nhưng không có thông tin về chuyện chỉ trích."
+        }
+       ]
+      }
+     ]
+    },
+    "28": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 28 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Mahy khai thác các chủ đề truyền thống của văn học New Zealand (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “In our solidly realist tradition, the linguistic fireworks of Mahy’s children’s fiction and the explorations of human behaviour at the heart of her supernatural teenage fiction stand gloriously alone.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Truyền thống New Zealand là hiện thực (“solidly realist”); tác phẩm của Mahy (giả tưởng, siêu nhiên, chơi chữ) đứng riêng, khác biệt → bà không khai thác chủ đề truyền thống → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "29": {
+     "answer": "NOT GIVEN",
+     "accept": [
+      "NOT GIVEN"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 29 → NOT GIVEN",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(sách thiếu nhi nổi tiếng hơn sách tuổi teen)",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " Bài nhắc đến cả sách thiếu nhi lẫn sách tuổi teen của Mahy nhưng không so sánh mức độ nổi tiếng."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Không có thông tin so sánh độ phổ biến giữa hai mảng sách này."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Bẫy:",
+         "b": true
+        },
+        {
+         "t": " Bubble Trouble được nói là “the Mahy that New Zealand children and their parents know so well” nhưng đó là so sánh với các tác phẩm khác, không phải với sách tuổi teen."
+        }
+       ]
+      }
+     ]
+    },
+    "30": {
+     "answer": "YES",
+     "accept": [
+      "YES"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 30 → YES",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Mahy chào đón người phỏng vấn (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “As with all journalists, she is generous to a fault with her time and attention…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " “generous to a fault with her time and attention” = rất hào phóng thời gian và sự chú ý → chào đón người phỏng vấn."
+        }
+       ]
+      }
+     ]
+    },
+    "31": {
+     "answer": "NO",
+     "accept": [
+      "NO"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 31 → NO",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Mahy thấy thoải mái khi nói về trải nghiệm của mình (đoạn 1))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…I’m reminded she isn’t truly comfortable making herself or her life the heart of any conversation.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Bà không thực sự thoải mái khi biến bản thân và cuộc đời mình thành trung tâm câu chuyện → ngược với “at ease” → NO."
+        }
+       ]
+      }
+     ]
+    },
+    "32": {
+     "answer": "B",
+     "accept": [
+      "B"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 32 → B",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nguồn ý tưởng của Mahy (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Dòng chữ trên xe buýt, lỗi chính tả trong ghi chú… đều là những thứ thường ngày → “everyday” (B) đứng trước “places”."
+        }
+       ]
+      }
+     ]
+    },
+    "33": {
+     "answer": "E",
+     "accept": [
+      "E"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 33 → E",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(bối cảnh các câu chuyện (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…the settings for her stories are delightfully varied… adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Biển cả, Nam Cực (lạ) và thư viện, gầm ghế ở nhà (bình thường) → “exotic and ordinary” (E)."
+        }
+       ]
+      }
+     ]
+    },
+    "34": {
+     "answer": "I",
+     "accept": [
+      "I"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 34 → I",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(nhân vật thanh thiếu niên (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways.”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Quyền năng đặc biệt, phép thuật, siêu nhiên và kỳ ảo → “magical” (I)."
+        }
+       ]
+      }
+     ]
+    },
+    "35": {
+     "answer": "H",
+     "accept": [
+      "H"
+     ],
+     "explanation": [
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "✅ Câu 35 → H",
+         "b": true
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(phần kết của truyện (đoạn 2))",
+         "i": true
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Dẫn chứng:",
+         "b": true
+        },
+        {
+         "t": " “…while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete…”"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "runs": [
+        {
+         "t": "Giải thích:",
+         "b": true
+        },
+        {
+         "t": " Kết thúc thường dễ đoán (unsurprising) nhưng khiến người đọc cảm thấy trọn vẹn (satisfying) → “unsurprising but satisfying” (H)."
+        }
+       ]
+      }
+     ]
+    },
     "36": {
      "answer": "B",
      "accept": [
@@ -9581,7 +10280,7 @@
          "t": " "
         },
         {
-         "t": "(The Magician of Hoad)",
+         "t": "(The Magician of Hoad (đoạn 3))",
          "i": true
         }
        ]
@@ -9618,7 +10317,7 @@
          "b": true
         },
         {
-         "t": " C: ban đầu nó được hình dung là một “entire fantasy” với “classical hero quest”, tức là khá truyền thống; D: tác giả nói “Many of these themes can be found in her new novel”; A không có thông tin."
+         "t": " C: ban đầu nó được hình dung là “entire fantasy” với “classical hero quest”, tức khá truyền thống; D: tác giả nói “Many of these themes can be found in her new novel”; A không có thông tin."
         }
        ]
       }
@@ -9641,7 +10340,7 @@
          "t": " "
         },
         {
-         "t": "(Bubble Trouble)",
+         "t": "(Bubble Trouble (đoạn 4))",
          "i": true
         }
        ]
@@ -9666,7 +10365,7 @@
          "b": true
         },
         {
-         "t": " Trẻ em và cha mẹ đều biết rất rõ → một tác phẩm quen thuộc, được yêu thích lâu năm với nhiều gia đình."
+         "t": " Trẻ em và cha mẹ đều biết rất rõ → một tác phẩm quen thuộc, được nhiều gia đình yêu thích lâu năm."
         }
        ]
       },
@@ -9678,7 +10377,7 @@
          "b": true
         },
         {
-         "t": " A: lần đầu xuất hiện năm 1991 nhưng bản minh họa mới là lần tái bản; B: nó là “tongue-twister” đầy trò chơi chữ; D: Mahy đã đọc nó ở vô số sự kiện."
+         "t": " A: xuất hiện lần đầu năm 1991, bản minh họa mới chỉ là tái bản; B: đây là “tongue-twister” đầy chơi chữ; D: Mahy đã đọc nó ở vô số sự kiện."
         }
        ]
       }
@@ -9726,7 +10425,7 @@
          "b": true
         },
         {
-         "t": " Tác giả liệt kê các thế hệ trong gia đình mình đều đọc sách của Mahy → minh họa sự nổi tiếng của bà qua nhiều thế hệ."
+         "t": " Tác giả liệt kê các thế hệ trong gia đình mình đều đọc sách của Mahy → minh họa độ nổi tiếng của bà qua nhiều thế hệ trẻ em."
         }
        ]
       },
@@ -9738,7 +10437,7 @@
          "b": true
         },
         {
-         "t": " Lưu ý đoạn 5 trong đề gồm cả phần nói về Bubble Trouble lẫn “Those connections are four or five deep now”."
+         "t": " A: phong cách không được nói là thay đổi; B: không có lời chê; C: không nhắc đến phương tiện truyền thông mới."
         }
        ]
       }
@@ -9798,23 +10497,23 @@
          "b": true
         },
         {
-         "t": " B: bà duy trì lịch xuất hiện công chúng vì quan tâm đến độc giả, nhưng không nói “khuyến khích phản hồi”; D ngược với ý “espousal of the act of reading”."
+         "t": " B: bà duy trì lịch xuất hiện công chúng vì quan tâm đến độc giả, nhưng không nói “khuyến khích phản hồi”; D: ngược với ý “espousal of the act of reading”."
         }
        ]
       }
      ]
     },
     "40": {
-     "answer": "B",
+     "answer": "A",
      "accept": [
-      "B"
+      "A"
      ],
      "explanation": [
       {
        "type": "p",
        "runs": [
         {
-         "t": "✅ Câu 40 → B",
+         "t": "✅ Câu 40 → A",
          "b": true
         },
         {
@@ -9834,7 +10533,7 @@
          "b": true
         },
         {
-         "t": " “…he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language.”"
+         "t": " “…he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language… His story was a wonderful comment on Mahy’s vision.”"
         }
        ]
       },
@@ -9846,7 +10545,7 @@
          "b": true
         },
         {
-         "t": " Câu chuyện của David Hill là ví dụ cho thấy cách nhìn ngôn ngữ của Mahy đã ảnh hưởng tới một nhà văn khác → giving an example of Mahy’s influence."
+         "t": " Câu chuyện của David Hill là minh họa cho “vision” (cách nhìn thế giới) của Mahy → illustrating Mahy’s view of the world."
         }
        ]
       },
@@ -9858,7 +10557,7 @@
          "b": true
         },
         {
-         "t": " A: Hill chỉ thừa nhận phong cách khác Mahy, không phải so sánh; C, D: tác giả không giải thích hay chê cách bà chơi chữ."
+         "t": " B: Hill chỉ thừa nhận phong cách khác Mahy, không phải so sánh hai nhà văn; C, D: không sửa quan niệm sai hay giải thích lý do cách tiếp cận của bà."
         }
        ]
       }
@@ -9866,7 +10565,113 @@
     }
    },
    "strategy": [],
-   "reading": []
+   "reading": [
+    {
+     "type": "h",
+     "runs": [
+      {
+       "t": "Đọc từng đoạn (tóm tắt tiếng Việt)",
+       "b": true
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(1) ",
+       "b": true
+      },
+      {
+       "t": "Mahy giữ vị trí độc đáo trong văn học New Zealand; người thừa kế rõ nhất là Elizabeth Knox; bà hào phóng với phóng viên nhưng không thoải mái nói về bản thân. → Q27–Q31."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(2) ",
+       "b": true
+      },
+      {
+       "t": "Phong cách của Mahy: tìm cảm hứng từ đời sống thường ngày, bối cảnh đa dạng, nhân vật gây xáo trộn, tuổi teen có sức mạnh đặc biệt, kết truyện dễ đoán nhưng trọn vẹn. → Q32–Q35."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(3) ",
+       "b": true
+      },
+      {
+       "t": "Cuốn The Magician of Hoad: bắt đầu từ hơn 15 năm trước, từng dài 800 trang, viết lại nhiều lần. → Q36."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(4) ",
+       "b": true
+      },
+      {
+       "t": "Bubble Trouble tái bản: câu chuyện chơi chữ quen thuộc với trẻ em và cha mẹ New Zealand. → Q37."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(5) ",
+       "b": true
+      },
+      {
+       "t": "Nhiều thế hệ trong gia đình tác giả đều đọc sách của Mahy. → Q38."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(6) ",
+       "b": true
+      },
+      {
+       "t": "Với Mahy, sách chỉ hoàn thành khi có người đọc, nên bà tham gia nhiều sự kiện công chúng. → Q39."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(7) ",
+       "b": true
+      },
+      {
+       "t": "Trò chuyện với Mahy luôn thú vị, tràn đầy tò mò."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "runs": [
+      {
+       "t": "(8) ",
+       "b": true
+      },
+      {
+       "t": "Câu chuyện của David Hill về tấm biển “This door is alarmed” minh họa cách nhìn ngôn ngữ độc đáo của Mahy. → Q40."
+      }
+     ]
+    }
+   ]
   },
   {
    "slug": "rights-for-apes",

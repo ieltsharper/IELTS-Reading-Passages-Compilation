@@ -638,43 +638,94 @@ def mahy():
         '''Private conversation with Mahy has always been a wild ride—marvellous, in the true sense of the word, the product of a hungry head and an infinite capacity to be astonished. She races away at one stage to consult an encyclopaedia for L.M. Montgomery’s date of death, and speculates about the ‘real’ Montgomery, creator of the ever-popular Anne of Green Gables. Although I’d come to talk about her new book, I couldn’t help but be captivated by her infectious curiosity.''',
         '''A few years ago, the writer David Hill told a funny story. Though his writing was, he often conceded, very different from Mahy’s, he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: “This door is alarmed.” Mahy would like that, thought Hill. She would enjoy the comedy just below the surface of the formal warning; she would leap immediately to the possibilities for story and language play: “Yes, and this window is concerned, this light fitting is intimidated.” His story was a wonderful comment on Mahy’s vision.''',
     ]
+    paras[1] = paras[1].replace('note to herself, the similarity', 'note to herself; the similarity') + ' ' + paras[2]   # the source prints one long second paragraph
+    del paras[2]
     body = [{'letter': None, 'runs': [R(clean(p))]} for p in paras]
-    g = mcq_group(36, 40, MCQ_INTRO, mcq_items(36, [
+    g1 = ynng_group(27, 31, YNNG_INTRO, [
+        'Mahy and Knox have sometimes criticised each other’s work.',
+        'Mahy explores the traditional themes of New Zealand literature.',
+        'Mahy’s children’s books have been more popular than her teenage books.',
+        'Mahy is welcoming to interviewers.',
+        'Mahy is at ease speaking about her experiences.'])
+    words = ['disruptive and unpredictable', 'everyday', 'loveable', 'controversial', 'exotic and ordinary', 'isolated',
+             'unconfident', 'unsurprising but satisfying', 'magical']
+    gaps = ['Mahy’s determination to earn a living from writing has encouraged her to find the ideas for her work in ', 32,
+            ' places. The stories themselves are set in locations that are ', 33,
+            '. In terms of characterisation, almost all of her books feature unruly people, and very often an adolescent who possesses ', 34,
+            ' abilities. Finally, the endings of the stories tend to be ', 35, '.']
+    runs = [{'gap': x} if isinstance(x, int) else R(x) for x in gaps]
+    g2 = {'type': 'bank', 'title': 'Questions 32–35', 'numbers': list(range(32, 36)),
+          'intro': [P(R('Complete the summary using the list of words, '), R('A-I', b=True), R(', below.'))],
+          'content': [P(R('Theories about Mahy’s style', b=True)), {'type': 'p', 'runs': runs}],
+          'options': {'title': None, 'list': [{'key': k, 'runs': [R(v)]} for k, v in zip('ABCDEFGHI', words)]}}
+    g3 = mcq_group(36, 40, MCQ_INTRO, mcq_items(36, [
         ('What does the writer say about The Magician of Hoad?',
          ['It is partly based on true history.', 'It was restructured in the writing process.',
-          'It is quite different from conventional fantasy.', 'It does not reflect the usual themes in Mahy’s work.']),
+          'It is quite different from conventional stories.', 'It does not reflect the usual themes of Mahy’s work.']),
         ('According to the writer, Bubble Trouble',
          ['was first illustrated in 1991.', 'is written in plain language.', 'is an old favourite for many families.',
-          'has not been read aloud by Mahy.']),
+          'has not been read aloud by Mahy before.']),
         ('The writer’s purpose in the fifth paragraph is to',
-         ['show how Mahy’s style has changed.', 'criticise Mahy’s children’s stories.',
-          'describe how new media have changed reading.', 'illustrate Mahy’s popularity with different generations.']),
+         ['show how Mahy’s style has changed through generations.', 'criticise Mahy’s children’s stories for being repetitive.',
+          'describe how new media have changed entertainment.', 'illustrate Mahy’s popularity with generations of children.']),
         ('According to the sixth paragraph, which of the following is true?',
          ['Readers sometimes do not finish Mahy’s books.', 'Mahy actively encourages feedback from readers.',
-          'Readers are necessary in order to complete a book.', 'Mahy does not realise how important readers are.']),
+          'Readers are necessary in order to complete a book.', 'Mahy does not realise how important she is to some readers.']),
         ('What is the writer doing in the final paragraph?',
-         ['comparing Mahy’s writing to David Hill’s', 'giving an example of Mahy’s influence',
-          'explaining why Mahy’s language is humorous', 'criticising the way Mahy plays with words'])]))
-    ans = {36: 'B', 37: 'C', 38: 'D', 39: 'C', 40: 'B'}
+         ['Illustrating Mahy’s view of the world.', 'Comparing Mahy with another writer.',
+          'Correcting a misconception about Mahy.', 'Suggesting reasons for Mahy’s approach.'])]))
+    ans = {27: 'NOT GIVEN', 28: 'NO', 29: 'NOT GIVEN', 30: 'YES', 31: 'NO', 32: 'B', 33: 'E', 34: 'I', 35: 'H',
+           36: 'B', 37: 'C', 38: 'D', 39: 'C', 40: 'A'}
     E = {
-        36: ex(36, 'B', 'The Magician of Hoad', '“The story ballooned at one point to 800 pages and has been through at least two substantial rewrites. Now half its original size…”',
+        27: ex(27, 'NOT GIVEN', 'Mahy và Knox chỉ trích tác phẩm của nhau (đoạn 1)', '“Mahy’s clearest heir, I have always thought, is Elizabeth Knox—and maybe the true inheritance there is sheer singularity.”',
+               'Bài chỉ nói Knox là “người thừa kế” rõ nhất của Mahy vì cả hai đều độc đáo; không hề nhắc đến việc họ chỉ trích nhau.',
+               'Cả hai tên xuất hiện cùng nhau nên dễ chọn YES/NO, nhưng không có thông tin về chuyện chỉ trích.'),
+        28: ex(28, 'NO', 'Mahy khai thác các chủ đề truyền thống của văn học New Zealand (đoạn 1)', '“In our solidly realist tradition, the linguistic fireworks of Mahy’s children’s fiction and the explorations of human behaviour at the heart of her supernatural teenage fiction stand gloriously alone.”',
+               'Truyền thống New Zealand là hiện thực (“solidly realist”); tác phẩm của Mahy (giả tưởng, siêu nhiên, chơi chữ) đứng riêng, khác biệt → bà không khai thác chủ đề truyền thống → NO.'),
+        29: ex(29, 'NOT GIVEN', 'sách thiếu nhi nổi tiếng hơn sách tuổi teen', 'Bài nhắc đến cả sách thiếu nhi lẫn sách tuổi teen của Mahy nhưng không so sánh mức độ nổi tiếng.',
+               'Không có thông tin so sánh độ phổ biến giữa hai mảng sách này.',
+               'Bubble Trouble được nói là “the Mahy that New Zealand children and their parents know so well” nhưng đó là so sánh với các tác phẩm khác, không phải với sách tuổi teen.'),
+        30: ex(30, 'YES', 'Mahy chào đón người phỏng vấn (đoạn 1)', '“As with all journalists, she is generous to a fault with her time and attention…”',
+               '“generous to a fault with her time and attention” = rất hào phóng thời gian và sự chú ý → chào đón người phỏng vấn.'),
+        31: ex(31, 'NO', 'Mahy thấy thoải mái khi nói về trải nghiệm của mình (đoạn 1)', '“…I’m reminded she isn’t truly comfortable making herself or her life the heart of any conversation.”',
+               'Bà không thực sự thoải mái khi biến bản thân và cuộc đời mình thành trung tâm câu chuyện → ngược với “at ease” → NO.'),
+        32: ex(32, 'B', 'nguồn ý tưởng của Mahy (đoạn 2)', '“…it has been a matter of going out and finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself…”',
+               'Dòng chữ trên xe buýt, lỗi chính tả trong ghi chú… đều là những thứ thường ngày → “everyday” (B) đứng trước “places”.'),
+        33: ex(33, 'E', 'bối cảnh các câu chuyện (đoạn 2)', '“…the settings for her stories are delightfully varied… adventures on the high seas or in Antarctica, and also in quite unassuming places like the library or even down the back of a chair at home.”',
+               'Biển cả, Nam Cực (lạ) và thư viện, gầm ghế ở nhà (bình thường) → “exotic and ordinary” (E).'),
+        34: ex(34, 'I', 'nhân vật thanh thiếu niên (đoạn 2)', '“Her fictions often have at their heart a young adult burdened with special powers, such as the ability to cast spells in order to transform their world in supernatural and fantastical ways.”',
+               'Quyền năng đặc biệt, phép thuật, siêu nhiên và kỳ ảo → “magical” (I).'),
+        35: ex(35, 'H', 'phần kết của truyện (đoạn 2)', '“…while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete…”',
+               'Kết thúc thường dễ đoán (unsurprising) nhưng khiến người đọc cảm thấy trọn vẹn (satisfying) → “unsurprising but satisfying” (H).'),
+        36: ex(36, 'B', 'The Magician of Hoad (đoạn 3)', '“The story ballooned at one point to 800 pages and has been through at least two substantial rewrites. Now half its original size…”',
                'Sách phình ra 800 trang, được viết lại ít nhất hai lần rồi rút còn một nửa = được cấu trúc lại trong quá trình viết.',
-               'C: ban đầu nó được hình dung là một “entire fantasy” với “classical hero quest”, tức là khá truyền thống; D: tác giả nói “Many of these themes can be found in her new novel”; A không có thông tin.'),
-        37: ex(37, 'C', 'Bubble Trouble', '“Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well.”',
-               'Trẻ em và cha mẹ đều biết rất rõ → một tác phẩm quen thuộc, được yêu thích lâu năm với nhiều gia đình.',
-               'A: lần đầu xuất hiện năm 1991 nhưng bản minh họa mới là lần tái bản; B: nó là “tongue-twister” đầy trò chơi chữ; D: Mahy đã đọc nó ở vô số sự kiện.'),
+               'C: ban đầu nó được hình dung là “entire fantasy” với “classical hero quest”, tức khá truyền thống; D: tác giả nói “Many of these themes can be found in her new novel”; A không có thông tin.'),
+        37: ex(37, 'C', 'Bubble Trouble (đoạn 4)', '“Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well.”',
+               'Trẻ em và cha mẹ đều biết rất rõ → một tác phẩm quen thuộc, được nhiều gia đình yêu thích lâu năm.',
+               'A: xuất hiện lần đầu năm 1991, bản minh họa mới chỉ là tái bản; B: đây là “tongue-twister” đầy chơi chữ; D: Mahy đã đọc nó ở vô số sự kiện.'),
         38: ex(38, 'D', 'mục đích của đoạn 5', '“I read The Lion in the Meadow … in the late 1960s; my stepdaughter … in the 1970s; my own children … in the 80s and 90s; now … my grandchildren have heard…”',
-               'Tác giả liệt kê các thế hệ trong gia đình mình đều đọc sách của Mahy → minh họa sự nổi tiếng của bà qua nhiều thế hệ.',
-               'Lưu ý đoạn 5 trong đề gồm cả phần nói về Bubble Trouble lẫn “Those connections are four or five deep now”.'),
+               'Tác giả liệt kê các thế hệ trong gia đình mình đều đọc sách của Mahy → minh họa độ nổi tiếng của bà qua nhiều thế hệ trẻ em.',
+               'A: phong cách không được nói là thay đổi; B: không có lời chê; C: không nhắc đến phương tiện truyền thông mới.'),
         39: ex(39, 'C', 'đoạn 6', '“…a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book.”',
                'Sách chỉ hoàn chỉnh khi có người đọc → độc giả cần thiết để hoàn thành một cuốn sách.',
-               'B: bà duy trì lịch xuất hiện công chúng vì quan tâm đến độc giả, nhưng không nói “khuyến khích phản hồi”; D ngược với ý “espousal of the act of reading”.'),
-        40: ex(40, 'B', 'đoạn cuối', '“…he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language.”',
-               'Câu chuyện của David Hill là ví dụ cho thấy cách nhìn ngôn ngữ của Mahy đã ảnh hưởng tới một nhà văn khác → giving an example of Mahy’s influence.',
-               'A: Hill chỉ thừa nhận phong cách khác Mahy, không phải so sánh; C, D: tác giả không giải thích hay chê cách bà chơi chữ.'),
+               'B: bà duy trì lịch xuất hiện công chúng vì quan tâm đến độc giả, nhưng không nói “khuyến khích phản hồi”; D: ngược với ý “espousal of the act of reading”.'),
+        40: ex(40, 'A', 'đoạn cuối', '“…he had been affected by her peculiarly alert way of looking at the world, particularly the mad, slippery life of language… His story was a wonderful comment on Mahy’s vision.”',
+               'Câu chuyện của David Hill là minh họa cho “vision” (cách nhìn thế giới) của Mahy → illustrating Mahy’s view of the world.',
+               'B: Hill chỉ thừa nhận phong cách khác Mahy, không phải so sánh hai nhà văn; C, D: không sửa quan niệm sai hay giải thích lý do cách tiếp cận của bà.'),
     }
+    reading = [
+        {'type': 'h', 'runs': [R('Đọc từng đoạn (tóm tắt tiếng Việt)', b=True)]},
+        P(R('(1) ', b=True), R('Mahy giữ vị trí độc đáo trong văn học New Zealand; người thừa kế rõ nhất là Elizabeth Knox; bà hào phóng với phóng viên nhưng không thoải mái nói về bản thân. → Q27–Q31.')),
+        P(R('(2) ', b=True), R('Phong cách của Mahy: tìm cảm hứng từ đời sống thường ngày, bối cảnh đa dạng, nhân vật gây xáo trộn, tuổi teen có sức mạnh đặc biệt, kết truyện dễ đoán nhưng trọn vẹn. → Q32–Q35.')),
+        P(R('(3) ', b=True), R('Cuốn The Magician of Hoad: bắt đầu từ hơn 15 năm trước, từng dài 800 trang, viết lại nhiều lần. → Q36.')),
+        P(R('(4) ', b=True), R('Bubble Trouble tái bản: câu chuyện chơi chữ quen thuộc với trẻ em và cha mẹ New Zealand. → Q37.')),
+        P(R('(5) ', b=True), R('Nhiều thế hệ trong gia đình tác giả đều đọc sách của Mahy. → Q38.')),
+        P(R('(6) ', b=True), R('Với Mahy, sách chỉ hoàn thành khi có người đọc, nên bà tham gia nhiều sự kiện công chúng. → Q39.')),
+        P(R('(7) ', b=True), R('Trò chuyện với Mahy luôn thú vị, tràn đầy tò mò.')),
+        P(R('(8) ', b=True), R('Câu chuyện của David Hill về tấm biển “This door is alarmed” minh họa cách nhìn ngôn ngữ độc đáo của Mahy. → Q40.')),
+    ]
     return passage('the-new-zealand-writer-margaret-mahy', 7, 'Tier S+', 'The New Zealand writer Margaret Mahy', None, body, [],
-                   [g], keys_with(ans, E), source='Recent actual test · Reading Passage 3 (Questions 36–40)')
+                   [g1, g2, g3], keys_with(ans, E), reading=reading, source='Recent actual test · Reading Passage 3')
 
 
 # --------------------------------------------------------------------------- Mobile technology and language (recentieltsreading.com; key + locations from its result page)
