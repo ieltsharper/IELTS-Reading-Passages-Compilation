@@ -677,6 +677,87 @@ def mahy():
                    [g], keys_with(ans, E), source='Recent actual test · Reading Passage 3 (Questions 36–40)')
 
 
+# --------------------------------------------------------------------------- Mobile technology and language (recentieltsreading.com; key + locations from its result page)
+def mobile():
+    paras = [
+        '''Sherry Turkle, a psychologist who studies the links between people and gadgets, believes that the mobile equipment or tools we use today are leading to ‘the emergence of a new type of person’. In the distant, landline-dominated past, she says, people thought: ‘I have a feeling so I want to make a call.’ Young people today seem to be thinking instead: ‘I want to have a feeling, so I need to make a call.’ What she means is that there is something derivative and inauthentic about a lot of mobile communication. As a species, Ms Turkle thinks, we run the risk of letting the wireless mobile clouds that surround us steal part of our nature.''',
+        '''Is that true? Certainly, tools have always played a big part in defining human nature. Homo habilis, ‘handy man’, is considered the first species in our genus, because he used primitive tools made from stone or bone. Homo erectus, ‘upright man’, got his name from his stature, but his crucial innovation was to tame fire for his use. And whether or not Homo sapiens, ‘wise man’, entirely lives up to his name, he has achieved astonishing breakthroughs in both hardware (e.g. the wheel) and software (e.g. language). If researchers in ivory towers now debate the arrival of Homo mobilis, their intentions are serious. It does seem to be the way we are going, and the biggest shift seems to involve language and, by implication, thought and feeling.''',
+        '''That major linguistic change is afoot is clear to anybody who has been around young people almost anywhere in the world. Richard Ling, for instance, has studied a teenage fad in Norway that had kids substituting the letter ‘z’ for ‘s’ in Norwegian words, yielding spellings such as ‘koz’ or ‘klemz’, both meaning ‘hug’. This substitution defined, as Ling puts it, ‘middle-class teenagers who liked popular music’ – until a young band ridiculed the trend, thus killing it off. The teens immediately took to writing their text messages and e-mails in pidgin Swedish. Among this group of Norwegians, a Swedish word such as ‘kramar’ (again, hugs) became ‘krämmar’. Both the ‘z’ endings and the pidgin Swedish showed up only in electronic media, never in spoken language.''',
+        '''So far, that suggests nothing more than a new kind of marker, such as tattoos, that identify people as members of a group. But Naomi Baron, a linguist at American University in Washington, DC, sees more worrying trends. For about 250 years, the consensus in Western societies has been that grammar, syntax and spelling matter, and that rules have to be observed. That consensus now appears to be at risk. In all electronic media, especially when typed on the small screens of mobile handsets, absolutely anything, linguistically speaking, seems to go. Apostrophes that once distinguished between ‘its’ and ‘it’s’ seem quaint and arbitrary. Entire words and sentences now compose themselves with the ever-present ‘autofill’ and spell-check features.''',
+        '''One response, fashionable among academics, is to welcome this trend with open arms. Language, after all, appears only to be returning to its natural and healthy state of flux. When the famous author Geoffrey Chaucer was writing in the 14th century there were no set spelling conventions, but he managed to compose interesting texts nonetheless. For all we know, today’s digital and mobile world might be teeming with potential Chaucers.''',
+        '''Naomi Baron will have none of it. Spelling is in decline today, she thinks, not because of the rich diversity of dialects, as in Chaucer’s day, but because the dominant view of those who work, rest and play using mobile technology is that language does not matter. We are entering, as she puts it, an age of ‘linguistic whateverism’. One reason is that people today are writing vastly larger amounts of text than ever before, and ‘the more we write online, the worse writers we become’. In the eras of quills, pens or even manual typewriters it was hard to write a lot, so people took time and care in clarifying their thoughts. Many people today are convinced that they don’t have that time, so they concentrate on speed alone.''',
+        '''Because language is the primary vehicle for thought, this has consequences. Ms Baron says that these days her students think incoherently. And that is how they write essays. Having internalised the new whateverism, they launch in and stumble through without a thought for what they actually want to say.''',
+        '''This criticism dovetails strikingly with what other sociologists and psychologists are observing in the interpersonal behaviour of some people. Older people use their mobile phones to ‘micro-coordinate’ with partners during the day, in order to run their errands more efficiently and perhaps to spend more time together as a result. But many younger people, who have never known paper diaries or an unconnected world, micro-coordinate in order to avoid committing themselves to any fixed meeting time, location, or person at all. After all, a better opportunity might yet present itself.''',
+        '''Much of this pessimism is probably overblown. Only a few decades ago the prevailing worry was that television was creating a generation of unimaginative couch potatoes. That description is quite the opposite of what youth culture has in fact become in today’s era of the internet. Every technology has created new excess and silliness. In time, each silliness has produced its own backlash and subsequent adjustment. At the simplest level, it is reasonable to assume that Homo sapiens, having invented the ‘on’ button, will discover the ‘off’ button as well.''',
+    ]
+    body = [{'letter': None, 'runs': [R(clean(p))]} for p in paras]
+    g1 = mcq_group(27, 31, MCQ_INTRO, mcq_items(27, [
+        ('According to Sherry Turkle, mobile communication has altered young people’s',
+         ['relationships with others.', 'ability to control their feelings.', 'motivation for making a phone call.', 'attitude towards modern technology.']),
+        ('The writer’s main purpose in the second paragraph is to show that',
+         ['not all people need tools.', 'not all tools are concrete items.', 'modern tools have changed the way we think.', 'the stages in our evolution have been linked to tools.']),
+        ('In the second paragraph, what point does the writer make about the term ‘Homo mobilis’?',
+         ['It may be replaced in the future.', 'It has not been widely understood.', 'It is not likely to come into common usage.', 'It is an appropriate description of modern people.']),
+        ('Richard Ling’s research showed that text messaging',
+         ['creates its own language.', 'is resulting in a loss of identity.', 'is producing a global language.', 'increases cross-cultural communication.']),
+        ('Why does the writer compare texting terms with tattoos?',
+         ['They both make use of symbols.', 'They are only temporary fashions.', 'They have the same social function.', 'They are both forms of communication.'])]))
+    summ = [{'type': 'p', 'runs': [R('Naomi Baron’s views', b=True)]},
+            {'type': 'p', 'runs': [R('Naomi Baron is critical of '), {'gap': 32}, R(' because of the errors it encourages among young people. The writer notes that in the 14th century, language lacked certain '),
+                                   {'gap': 33}, R(' but remained engaging. Baron also applauds the quality of hand-written texts of the past, and compares this with the current focus on the '),
+                                   {'gap': 34}, R(' of material that is produced. She feels that people today fail to give enough '), {'gap': 35},
+                                   R(' to the content of their writing. As a result of their '), {'gap': 36}, R(', she says, they produce texts that are not coherent.')]}]
+    bank = [('A', 'feelings'), ('B', 'thought'), ('C', 'texting'), ('D', 'rules'), ('E', 'haste'), ('F', 'quantity'), ('G', 'studying')]
+    g2 = {'type': 'bank', 'title': 'Questions 32–36', 'numbers': list(range(32, 37)),
+          'intro': [P(R('Complete the summary using the list of words, '), R('A-G', b=True), R(', below.'))],
+          'content': summ, 'options': {'title': None, 'list': [{'key': k, 'runs': [R(v)]} for k, v in bank]}}
+    g3 = ynng_group(37, 40, YNNG_INTRO, ['Older people make less use of mobile phones than young people.',
+                                         'Young people avoid making firm social arrangements.',
+                                         'Past concerns about the effects of television have proved correct.',
+                                         'Some kinds of new technologies tend to be popular for longer than others.'])
+    ans = {27: 'C', 28: 'D', 29: 'D', 30: 'A', 31: 'C', 32: 'C', 33: 'D', 34: 'F', 35: 'B', 36: 'E',
+           37: 'NOT GIVEN', 38: 'YES', 39: 'NO', 40: 'NOT GIVEN'}
+    E = {
+        27: ex(27, 'C', 'Turkle: giao tiếp di động đã thay đổi điều gì ở người trẻ?',
+               '“In the distant, landline-dominated past, she says, people thought: ‘I have a feeling so I want to make a call.’ Young people today seem to be thinking instead: ‘I want to have a feeling, so I need to make a call.’”',
+               'Trước đây có cảm xúc rồi mới gọi; nay gọi để có cảm xúc. Điều thay đổi là lý do/động cơ gọi điện (motivation for making a phone call).',
+               'A, B, D không được Turkle nói tới; bà chỉ nói mobile communication khiến cảm xúc trở nên “derivative and inauthentic”, không nói về quan hệ hay thái độ với công nghệ.'),
+        28: ex(28, 'D', 'mục đích chính của đoạn 2', '“Certainly, tools have always played a big part in defining human nature. Homo habilis … Homo erectus … Homo sapiens …”',
+               'Đoạn điểm qua từng giai đoạn tiến hóa (habilis, erectus, sapiens), mỗi giai đoạn gắn với một công cụ: đá/xương, lửa, bánh xe và ngôn ngữ → các giai đoạn tiến hóa gắn với công cụ.',
+               'A: bài không nói có người không cần công cụ. B: ngôn ngữ là “software” chỉ là một ví dụ phụ. C: ý “công cụ hiện đại đổi cách ta nghĩ” là của đoạn 1, đoạn 2 chỉ nhắc thoáng.'),
+        29: ex(29, 'D', 'điều tác giả nói về thuật ngữ “Homo mobilis”', '“If researchers in ivory towers now debate the arrival of Homo mobilis, their intentions are serious. It does seem to be the way we are going…”',
+               '“It does seem to be the way we are going” = tác giả thấy cách gọi này phản ánh đúng xu hướng hiện nay → mô tả phù hợp với con người hiện đại.',
+               'A, B, C: bài không nói nó sẽ bị thay thế, ít được hiểu hay khó phổ biến.'),
+        30: ex(30, 'A', 'nghiên cứu của Richard Ling cho thấy tin nhắn…', '“Both the ‘z’ endings and the pidgin Swedish showed up only in electronic media, never in spoken language.”',
+               'Những cách viết mới chỉ xuất hiện trong tin nhắn/email, không có trong lời nói → tin nhắn tạo ra ngôn ngữ riêng của nó.',
+               'B, C, D: Ling chỉ nói đến nhóm thiếu niên Na Uy, không nói mất bản sắc hay ngôn ngữ toàn cầu.'),
+        31: ex(31, 'C', 'vì sao so sánh thuật ngữ nhắn tin với hình xăm?', '“…nothing more than a new kind of marker, such as tattoos, that identify people as members of a group.”',
+               'Cả hai đều là dấu hiệu nhận diện một nhóm người = cùng chức năng xã hội (same social function).',
+               'A, D: tác giả không nói đến ký hiệu hay hình thức giao tiếp; B: nhóm “z” bị giết chết bởi một ban nhạc, nhưng đó không phải lý do so sánh.'),
+        32: ex(32, 'C – texting', 'Baron phê phán … vì gây lỗi ở người trẻ', '“In all electronic media, especially when typed on the small screens of mobile handsets, absolutely anything, linguistically speaking, seems to go.”',
+               'Baron lo ngại việc viết trên thiết bị di động khiến người ta bỏ qua ngữ pháp, chính tả → texting.'),
+        33: ex(33, 'D – rules', 'thế kỷ 14, ngôn ngữ thiếu một số … nhưng vẫn hấp dẫn', '“…Chaucer was writing in the 14th century there were no set spelling conventions, but he managed to compose interesting texts nonetheless.”',
+               'conventions = rules (quy tắc); “nonetheless” = “but remained engaging”.'),
+        34: ex(34, 'F – quantity', 'hiện nay tập trung vào … của văn bản được tạo ra', '“…people today are writing vastly larger amounts of text than ever before…”',
+               'larger amounts of text = quantity of material.', 'Phân biệt với E (haste): “quantity” là số lượng văn bản, còn “speed alone” ở câu 36 mới là sự vội vàng.'),
+        35: ex(35, 'B – thought', 'không dành đủ … cho nội dung bài viết', '“…they launch in and stumble through without a thought for what they actually want to say.”',
+               'fail to give enough thought to the content = “without a thought for what they actually want to say”.'),
+        36: ex(36, 'E – haste', 'vì … họ viết ra văn bản thiếu mạch lạc', '“Many people today are convinced that they don’t have that time, so they concentrate on speed alone.”',
+               'concentrate on speed alone = vội vàng (haste), dẫn tới viết thiếu mạch lạc.'),
+        37: ex(37, 'NOT GIVEN', 'người lớn tuổi dùng điện thoại ít hơn người trẻ', '“Older people use their mobile phones to ‘micro-coordinate’ with partners during the day…”',
+               'Bài chỉ nói người lớn tuổi dùng điện thoại để phối hợp hằng ngày; không so sánh mức độ sử dụng với người trẻ → thiếu thông tin.',
+               'Đừng suy ra “ít hơn” chỉ vì người trẻ được nhấn mạnh hơn.'),
+        38: ex(38, 'YES', 'người trẻ tránh sắp xếp cố định', '“…many younger people … micro-coordinate in order to avoid committing themselves to any fixed meeting time, location, or person at all.”',
+               'avoid committing to any fixed meeting time = avoid making firm social arrangements.'),
+        39: ex(39, 'NO', 'những lo ngại trước đây về tivi hóa ra đúng', '“…the prevailing worry was that television was creating a generation of unimaginative couch potatoes. That description is quite the opposite of what youth culture has in fact become…”',
+               '“quite the opposite” → nỗi lo đã không thành sự thật, trái với câu hỏi.'),
+        40: ex(40, 'NOT GIVEN', 'một số công nghệ mới được ưa chuộng lâu hơn số khác', '“Every technology has created new excess and silliness. In time, each silliness has produced its own backlash and subsequent adjustment.”',
+               'Bài nói mọi công nghệ đều gây ra phản ứng rồi được điều chỉnh; không so sánh công nghệ nào phổ biến lâu hơn → thiếu thông tin.'),
+    }
+    return passage('mobile-technology-and-language', 5, 'Tier S+', 'Mobile technology and language', None, body, [],
+                   [g1, g2, g3], keys_with(ans, E), source='Recent actual test · Reading Passage 3')
+
+
 # --------------------------------------------------------------------------- How did music begin? (Pummelish PDF, detailed key written for this site)
 def music():
     paras = [
@@ -768,7 +849,7 @@ def music():
 
 
 def main():
-    ps = [stevenson(), children(), rebranding(), landscapes(), origin(), mahy(), rights_for_apes(), music()]
+    ps = [stevenson(), children(), rebranding(), landscapes(), mobile(), origin(), mahy(), rights_for_apes(), music()]
     for p in ps:
         for g in p['groups']:
             for n in g['numbers']:
