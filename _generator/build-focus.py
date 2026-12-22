@@ -904,6 +904,7 @@ def music():
 # --------------------------------------------------------------------------- Tier S (passages parsed from the VOL TESTS text cache)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import focus_print as fp
+import focus_december
 
 
 def tier_s(slug, number, title, rel, first, last, sf, ans, E, source, reading=None, fix=(), force=None,
@@ -1570,7 +1571,7 @@ def talbot_park():
 def main():
     ps = [stevenson(), children(), rebranding(), landscapes(), mobile(), origin(), mahy(), rights_for_apes(), music(),
           headphones(), megafauna(), musical_expert(), rome(), voynich(), deaf_to_music(), class_size(),
-          tuatara(), science_filmmaking(), strizic(), social_history(), talbot_park()]
+          tuatara(), science_filmmaking(), strizic(), social_history(), talbot_park()] + focus_december.passages()
     for p in ps:
         for g in p['groups']:
             for n in g['numbers']:
@@ -1578,8 +1579,8 @@ def main():
                     continue
                 assert str(n) in p['key'], (p['slug'], n)
     data = {'topic': 'Focus Reading', 'slug': 'focus-reading', 'numberLabel': 'Passage',
-            'groups': ['Tier S+', 'Tier S', 'Tier A'], 'topicNotes': None,
-            'sources': {'questions': 'VOL TESTS (Vol 8, 9, 10)', 'key': 'VOL TESTS (answer keys)'},
+            'groups': ['Tier S+', 'Tier S', 'Tier A', focus_december.GROUP], 'topicNotes': None,
+            'sources': {'questions': 'VOL TESTS (Vol 8, 9, 10); December prediction compilation', 'key': 'VOL TESTS (answer keys)'},
             'passages': ps}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf8')
     print('wrote', OUT, [(p['slug'][:30], sum(len(g['numbers']) for g in p['groups'])) for p in ps])
