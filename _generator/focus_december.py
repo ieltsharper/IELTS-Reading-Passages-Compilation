@@ -8,6 +8,12 @@ Where the PDF itself has lost lines, the gap is marked […].
 import re
 from pathlib import Path
 
+import focus_vi_1
+import focus_vi_2
+import focus_vi_3
+
+VI = {**focus_vi_1.E, **focus_vi_2.E, **focus_vi_3.E}
+
 SRC = Path("D:/HARPER'S WRITING SCORING/exports/realieltsexams/focus/december-ocr.txt")
 GROUP = 'December Prediction'
 
@@ -43,6 +49,14 @@ def tidy(s):
     return re.sub(r'\s+', ' ', quotes(s)).strip()
 
 
+OCR_SLIPS = (('ut thanks to a decade-long', 'But thanks to a decade-long'), ("so-called'submerged forests'", "so-called 'submerged forests'"),
+             ("birds'reasons", "birds' reasons"), ("linguists'refusal", "linguists' refusal"), ("leaf-cutters'fungus", "leaf-cutters' fungus"),
+             ("ants'nests", "ants' nests"), ("insects'body", "insects' body"), ("ants'cuticle", "ants' cuticle"), ("their'instruments'", "their 'instruments'"),
+             ("beyond the'ice barrier'", "beyond the 'ice barrier'"), ("of'The Discovery", "of 'The Discovery"), ("rhythm.'A", "rhythm.' A"),
+             ("prevent'copy-cat'", "prevent 'copy-cat' "), ("chemical'cocktails'", "chemical 'cocktails'"),
+             ("parents'appearance", "parents' appearance"), ("'instruments'remains", "'instruments' remains"), ("forests'off", "forests' off"))
+
+
 def body(spec, fixes=(), letters=True):
     """spec: one entry per paragraph, a line number of the OCR file or a tuple of lines to join."""
     paras, used = [], set()
@@ -58,7 +72,10 @@ def body(spec, fixes=(), letters=True):
             if a in t:
                 t = t.replace(a, b)
                 used.add(k)
-        paras.append({'letter': letter, 'runs': [R(tidy(t))]})
+        t = tidy(t)
+        for a, b in OCR_SLIPS:
+            t = re.sub(r'(?<![A-Za-z])' + re.escape(a), lambda m: b, t)
+        paras.append({'letter': letter, 'runs': [R(re.sub(' +', ' ', t))]})
     missing = [fixes[k][0] for k in range(len(fixes)) if k not in used]
     assert not missing, missing
     return paras
@@ -511,6 +528,27 @@ def world_languages():
                 group='Tier A')
 
 
+def block(label, answer, quote, why, trap=None):
+    out = [P(R(f'✅ Câu {label} → {answer}', b=True)),
+           P(R('Dẫn chứng:', b=True), R(f' “{quote}”')),
+           P(R('Giải thích:', b=True), R(f' {why}'))]
+    if trap:
+        out.append(P(R('Bẫy:', b=True), R(f' {trap}')))
+    return out
+
+
+def explain(p):
+    """Attach the Vietnamese explanations (focus_vi_*.py); every question must have one."""
+    entries = dict(VI[p['slug']])
+    for g in p['groups']:
+        if g['type'] == 'multi':
+            g['key']['explanation'] = block(g['label'], g['key']['answer'], *entries.pop(g['numbers'][0]))
+    for n, k in p['key'].items():
+        k['explanation'] = block(n, k['answer'], *entries.pop(int(n)))
+    assert not entries, (p['slug'], list(entries))
+    return p
+
+
 def passages():
-    return [pencil(), skull(), pearl(), flood(), mother_tongue(), franklin(), ants(), malaria(), graffiti(), deserts(), birds(),
-            coastal(), music_speech(), babies(), world_languages()]
+    return [explain(p) for p in [pencil(), skull(), pearl(), flood(), mother_tongue(), franklin(), ants(), malaria(), graffiti(), deserts(), birds(),
+            coastal(), music_speech(), babies(), world_languages()]]
