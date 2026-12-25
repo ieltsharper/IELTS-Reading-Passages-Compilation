@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { withMeanings } from './vocab.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORTAL = 'https://ieltsharper.github.io/portal/';
@@ -359,7 +360,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const topics = fs
     .readdirSync(path.join(root, 'data'))
     .filter((f) => f.endsWith('.json'))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8')))
+    .map((f) => withMeanings(JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8')), path.join(root, '_generator', 'vocab-meanings', f)))
     .sort((a, b) => a.topic.localeCompare(b.topic));
   for (const t of topics) {
     const dir = path.join(root, t.slug);
