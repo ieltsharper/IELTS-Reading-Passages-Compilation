@@ -232,7 +232,12 @@ function passagePage(topic, p) {
   const qs = [];
   const groups = p.groups.map((g) => groupHtml(g, { ...p, topicSlug: topic.slug }, qs)).join('\n');
   const total = countOf(p);
-  const head = p.head.map((b) => `<p class="p-head">${runsHtml(b.runs)}</p>`).join('');
+  // Lines copied from the paper ("READING PASSAGE 1", "You should spend…") are hidden, not dropped:
+  // students' highlights are saved as character positions in this text.
+  const paperLine = /^\s*((V\d+T\d+-\s*)?(READING\s+)?PASS+AGE\s*\d|You should spend\b|Read the text and answer\b)/i;
+  const head = p.head
+    .map((b) => `<p class="p-head"${paperLine.test(b.runs.map((r) => r.t).join('')) ? ' hidden' : ''}>${runsHtml(b.runs)}</p>`)
+    .join('');
   // The source line is "27 ……": keep its dots, link the number to its question.
   const markerText = (b) =>
     `<p class="h-marker" id="marker-${b.marker}"><a class="qn" href="#item-q${b.marker}">${b.marker}</a> <span aria-hidden="true">${runsHtml(b.runs)}</span><span class="sr-only">Heading question ${b.marker} for the next paragraph</span></p>`;

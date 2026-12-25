@@ -31265,7 +31265,7 @@
        "n": 14,
        "stem": [
         {
-         "t": "Paragraph A   …………….."
+         "t": "Paragraph A"
         }
        ]
       },
@@ -31273,7 +31273,7 @@
        "n": 15,
        "stem": [
         {
-         "t": "Paragraph B   …………….."
+         "t": "Paragraph B"
         }
        ]
       },
@@ -31281,7 +31281,7 @@
        "n": 16,
        "stem": [
         {
-         "t": "Paragraph C   …………….."
+         "t": "Paragraph C"
         }
        ]
       },
@@ -31289,7 +31289,7 @@
        "n": 17,
        "stem": [
         {
-         "t": "Paragraph D   …………….."
+         "t": "Paragraph D"
         }
        ]
       },
@@ -31297,7 +31297,7 @@
        "n": 18,
        "stem": [
         {
-         "t": "Paragraph E   …………….."
+         "t": "Paragraph E"
         }
        ]
       },
@@ -31305,7 +31305,7 @@
        "n": 19,
        "stem": [
         {
-         "t": "Paragraph F   …………….."
+         "t": "Paragraph F"
         }
        ]
       },
@@ -31313,7 +31313,7 @@
        "n": 20,
        "stem": [
         {
-         "t": "Paragraph G   …………….."
+         "t": "Paragraph G"
         }
        ]
       }
@@ -58831,9 +58831,6 @@
         {
          "t": "⟨P⟩aragraph A",
          "b": true
-        },
-        {
-         "t": "                               …………… …"
         }
        ]
       },
