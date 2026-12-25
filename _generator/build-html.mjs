@@ -22,6 +22,8 @@ function runsHtml(runs, onGap, opts = {}) {
       if (r.img) return `<img class="chart" src="../assets/img/${opts.topic}/${r.img}.png" alt="${esc(opts.alt || 'Picture from the test paper')}">`;
       if (r.t === undefined) return '';
       let h = esc(r.t).replace(/\t/g, ' ').replace(/\n/g, '<br>');
+      // ⟨ ⟩ mark a corrected misprint of the paper: kept in the text for highlight positions, not shown.
+      h = h.replace(/[⟨⟩]/g, '<span hidden>$&</span>');
       if (r.u) h = `<u>${h}</u>`;
       if (r.i) h = `<em>${h}</em>`;
       if (r.b) h = `<strong>${h}</strong>`;
