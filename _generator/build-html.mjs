@@ -24,6 +24,8 @@ function runsHtml(runs, onGap, opts = {}) {
       let h = esc(r.t).replace(/\t/g, ' ').replace(/\n/g, '<br>');
       // ⟨ ⟩ mark a corrected misprint of the paper: kept in the text for highlight positions, not shown.
       h = h.replace(/[⟨⟩]/g, '<span hidden>$&</span>');
+      // "ParagraphA": the space is drawn by CSS, so no character is added (highlight positions).
+      h = h.replace(/(aragraph)([A-K])\b/g, '$1<span class="sp"></span>$2');
       if (r.u) h = `<u>${h}</u>`;
       if (r.i) h = `<em>${h}</em>`;
       if (r.b) h = `<strong>${h}</strong>`;

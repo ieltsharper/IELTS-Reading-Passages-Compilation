@@ -347,6 +347,11 @@ h1 {
   font-family: var(--passage-font);
 }
 
+.sp::before {
+  content: ' ';
+  white-space: pre;
+}
+
 .p-head {
   margin: 0 0 4px;
   color: var(--muted);
