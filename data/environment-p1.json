@@ -18502,8 +18502,7 @@
      "letter": "A",
      "runs": [
       {
-       "t": "Leatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback's flattened forelimbs are specially adapted for swimming in the open ocean. Claws are noticeably absent from both pairs of flippers. The leatherback's flippers are the largest in proportion to its body among the extant sea turtles. Leatherback front flippers can grow up to 2.7 meters in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. As the last surviving member of its family, the leatherback turtle has several distinguishing characteristics that differentiate it from other sea turtles. Its most notable feature is that it lacks the bony carapace of the other extant sea turtles.",
-       "b": true
+       "t": "Leatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback's flattened forelimbs are specially adapted for swimming in the open ocean. Claws are noticeably absent from both pairs of flippers. The leatherback's flippers are the largest in proportion to its body among the extant sea turtles. Leatherback front flippers can grow up to 2.7 meters in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. As the last surviving member of its family, the leatherback turtle has several distinguishing characteristics that differentiate it from other sea turtles. Its most notable feature is that it lacks the bony carapace of the other extant sea turtles."
       }
      ]
     },
@@ -18511,11 +18510,7 @@
      "letter": "B",
      "runs": [
       {
-       "t": "During the past month",
-       "b": true
-      },
-      {
-       "t": ", four turtles have washed up along Irish coasts from Wexford to Kerry. These turtles are more typical of warmer waters when they stray off course. It is likely that they may have originated from Florida, America. Two specimens have been taken to the Coastal and Marine Resources Centre, University College Cork, where a necropsy will be conducted to establish their age, sex and their exact origin. During this same period, two Leatherback turtles were found in Scotland, and a rare Kemp's Ridley turtle was found in Wales, thus making it an exceptional month for stranded turtles in Ireland and the UK."
+       "t": "During the past month, four turtles have washed up along Irish coasts from Wexford to Kerry. These turtles are more typical of warmer waters when they stray off course. It is likely that they may have originated from Florida, America. Two specimens have been taken to the Coastal and Marine Resources Centre, University College Cork, where a necropsy will be conducted to establish their age, sex and their exact origin. During this same period, two Leatherback turtles were found in Scotland, and a rare Kemp's Ridley turtle was found in Wales, thus making it an exceptional month for stranded turtles in Ireland and the UK."
       }
      ]
     },
@@ -18604,7 +18599,7 @@
          "t": "Write the correct number, "
         },
         {
-         "t": "i-ix",
+         "t": "i-x",
          "b": true
         },
         {
@@ -18658,7 +18653,7 @@
        "n": 6,
        "stem": [
         {
-         "t": "Paragraph G Save the Turtles"
+         "t": "Paragraph G"
         }
        ]
       }

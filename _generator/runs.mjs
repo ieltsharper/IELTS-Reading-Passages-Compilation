@@ -116,7 +116,11 @@ export function applyFixes(blocks, fixes = []) {
   for (const f of fixes) {
     const b = blocks[f.block];
     if (!b) throw new Error(`fix: block ${f.block} does not exist`);
-    if (b.kind === 'p') b.runs = replaceInRuns(b.runs, f.find, f.replace);
+    if (b.kind === 'p') {
+      b.runs = replaceInRuns(b.runs, f.find, f.replace);
+      // f.unbold: the source's bold on this paragraph is not wanted.
+      if (f.unbold) b.runs = clean(b.runs.map((r) => ({ ...r, b: false })));
+    }
     else {
       // A table (e.g. a one-cell box of notes): the paragraph that holds the text.
       const p = b.rows.flat(2).find((x) => x.kind === 'p' && x.runs.map((r) => r.t || '').join('').includes(f.find));

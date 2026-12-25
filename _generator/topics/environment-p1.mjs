@@ -28,7 +28,12 @@ export default {
   fixes: [
     // Unit 5: paragraph A is missing from the file; typed from the owner's picture (2026-11-03) and put before B
     // (the block is then split into A and B, see the unit's splits).
-    { block: 154, find: 'B\tDuring the past month', replace: "A\tLeatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback's flattened forelimbs are specially adapted for swimming in the open ocean. Claws are noticeably absent from both pairs of flippers. The leatherback's flippers are the largest in proportion to its body among the extant sea turtles. Leatherback front flippers can grow up to 2.7 meters in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. As the last surviving member of its family, the leatherback turtle has several distinguishing characteristics that differentiate it from other sea turtles. Its most notable feature is that it lacks the bony carapace of the other extant sea turtles. B\tDuring the past month" },
+    // Paragraph A took the bold of the line it is typed into: no paragraph of this passage is bold (unbold).
+    { block: 154, unbold: true, find: 'B\tDuring the past month', replace: "A\tLeatherback turtles follow the general sea turtle body plan of having a large, flattened, round body with two pairs of very large flippers and a short tail. Like other sea turtles, the leatherback's flattened forelimbs are specially adapted for swimming in the open ocean. Claws are noticeably absent from both pairs of flippers. The leatherback's flippers are the largest in proportion to its body among the extant sea turtles. Leatherback front flippers can grow up to 2.7 meters in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. As the last surviving member of its family, the leatherback turtle has several distinguishing characteristics that differentiate it from other sea turtles. Its most notable feature is that it lacks the bony carapace of the other extant sea turtles. B\tDuring the past month" },
+    // Owner, 2026-12-25: a heading of the source stuck to the last item of Unit 5 Questions 1–6.
+    { block: 173, find: ' Save the Turtles', replace: '' },
+    // Owner, 2026-12-25: Unit 5 lists ten headings (i-x), the instruction said i-ix.
+    { block: 164, find: 'i-ix', replace: 'i-x' },
     // Decision (e): words the PDF damaged, as the key restored them (restored letters in ⟨ ⟩).
     { block: 17, find: "five- hundredth", replace: "five-hundredth" },
     { block: 194, find: "predator- prey", replace: "predator-prey" },
@@ -102,7 +107,7 @@ export default {
       // The key gives Q7 only in its unit summary ("7 bony carapace"); the questions file's table: "(the) bony carapace".
       answerOverride: { 7: 'bony carapace' },
       groups: [
-        { type: 'match', title: [161, "Questions 1–6"], intro: [[162, "Reading Passage 1 "], [164, "Write the correct "]], items: [[168, "1\tParagraph B"], [173, "6\tParagraph G Save"]], options: [166, "List of Headin"] },
+        { type: 'match', title: [161, "Questions 1–6"], intro: [[162, "Reading Passage 1 "], [164, "Write the correct "]], items: [[168, "1\tParagraph B"], [173, "6\tParagraph G"]], options: [166, "List of Headin"] },
         { type: 'short', title: [174, "Questions 7–13"], intro: [[175, "Choose words from "], [176, "Write NO MORE THAN"]], items: [[177, "7\tWhat is the most"], [183, "13\tWhat kind of sp"]], alsoAccept: { 7: ['the bony carapace'] } },
       ],
     },
