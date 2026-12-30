@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decorate } from './decorate.mjs';
 import { withMeanings } from './vocab.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -381,4 +382,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     console.log(`${t.slug}: ${t.passages.length} passage pages`);
   }
   fs.writeFileSync(path.join(root, 'index.html'), rootPage(topics));
+  decorate(root); // Test/Practice mode and pictures
 }
