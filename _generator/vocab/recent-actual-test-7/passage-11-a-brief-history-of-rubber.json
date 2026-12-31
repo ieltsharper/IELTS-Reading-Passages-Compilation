@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "khu vực", "context": "With Japan occupying prime rubber producing **areas** in Southeast Asia, the US feared…"},
+  {"word": "economic", "forms": ["economists"], "sublist": 1, "vi": "nhà kinh tế", "context": "…rubber yielded a product that, in time, **economists** predicted would replace natural rubber."},
+  {"word": "established", "forms": ["establishing", "establish"], "sublist": 1, "vi": "thành lập, thiết lập", "context": "…acquisition, sought out other sources including **establishing** a rubber program that sent intrepid…"},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "One **major** obstacle was the success of tea and coffee gave planters no…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "Vulcanization, a refined version of this **process**, transformed the white sap from the…"},
+  {"word": "required", "forms": ["required"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "Every tire, hose, seal, valve, and inch of wiring **required** rubber."},
+  {"word": "source", "forms": ["sources"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…of rubber acquisition, sought out other **sources** including establishing a rubber program that…"},
+  {"word": "acquisition", "forms": ["acquire", "acquisition"], "sublist": 2, "vi": "giành được; sự tiếp thu, có được", "context": "…make a profit, barons had to **acquire** control over huge tracts of land."},
+  {"word": "consumer", "forms": ["consumers"], "sublist": 2, "vi": "người tiêu dùng", "context": "…of synthetic rubber and made oil **consumers** more conscious of their gas mileage."},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "**Finally**, in 1876, an English planter, Henry Wickham, collected 70,000 seeds and shipped…"},
+  {"word": "primary", "forms": ["primary"], "sublist": 2, "vi": "nguyên sinh", "context": "Wild Hevea trees, like all **primary** rainforest trees are widely dispersed, with an…"},
+  {"word": "sought", "forms": ["sought", "seeking"], "sublist": 2, "vi": "tìm kiếm, cố gắng", "context": "…the chief overseer of rubber acquisition, **sought** out other sources including establishing a…"},
+  {"word": "corporate", "forms": ["corporation"], "sublist": 3, "vi": "tập đoàn", "context": "The Rubber Development **Corporation**, the chief overseer of rubber acquisition, sought out other…"},
+  {"word": "shift", "forms": ["shift"], "sublist": 3, "vi": "chuyển, thay đổi", "context": "However the Second World War threatened to **shift** the rubber wealth."},
+  {"word": "domestic", "forms": ["domestic"], "sublist": 4, "vi": "trong nước", "context": "By 1993 natural rubber had recaptured 39% of the **domestic** market."},
+  {"word": "goals", "forms": ["goal"], "sublist": 4, "vi": "mục tiêu", "context": "The ultimate **goal** of the program was to establish rubber plantations close to home."},
+  {"word": "occupational", "forms": ["occupying"], "sublist": 4, "vi": "chiếm, sinh sống ở", "context": "With Japan **occupying** prime rubber producing areas in Southeast Asia, the US feared…"},
+  {"word": "predicted", "forms": ["predicted"], "sublist": 4, "vi": "dự đoán", "context": "…rubber yielded a product that, in time, economists **predicted** would replace natural rubber."},
+  {"word": "generation", "forms": ["generations"], "sublist": 5, "vi": "thế hệ", "context": "…America have been using rubber for **generations**, it was not until 1839 that…"},
+  {"word": "prime", "forms": ["prime"], "sublist": 5, "vi": "hàng đầu, chính yếu", "context": "With Japan occupying **prime** rubber producing areas in Southeast Asia, the US feared…"},
+  {"word": "version", "forms": ["version"], "sublist": 5, "vi": "phiên bản", "context": "Vulcanization, a refined **version** of this process, transformed the white sap from the…"},
+  {"word": "exceed", "forms": ["exceeded"], "sublist": 6, "vi": "vượt quá", "context": "The opulence of the rubber barons could only be **exceeded** by their brutality."},
+  {"word": "transformation", "forms": ["transformed"], "sublist": 6, "vi": "biến đổi, chuyển hóa", "context": "Vulcanization, a refined version of this process, **transformed** the white sap from the bark…"},
+  {"word": "adaptation", "forms": ["adaptation"], "sublist": 7, "vi": "sự thích nghi", "context": "…trees are widely dispersed, with an **adaptation** that protects species from the South…"},
+  {"word": "decades", "forms": ["decade"], "sublist": 7, "vi": "thập kỷ", "context": "…the plantations, shutting down production of natural rubber for at least a **decade**."},
+  {"word": "innovation", "forms": ["innovations"], "sublist": 7, "vi": "sự đổi mới", "context": "New **innovations** increased efficiency and production doubled every two years."},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…with oil and latex, could not **survive** the long Atlantic journey from Brazil."},
+  {"word": "ultimately", "forms": ["ultimate"], "sublist": 7, "vi": "cuối cùng", "context": "The **ultimate** goal of the program was to establish rubber plantations close to home."},
+  {"word": "bias", "forms": ["bias"], "sublist": 8, "vi": "chéo (bias tires: lốp bố chéo)", "context": "The radial tire replaced the simple **bias** tires (which made up 90% of…"},
+  {"word": "prospect", "forms": ["prospects"], "sublist": 8, "vi": "triển vọng, viễn cảnh", "context": "However, the **prospects** of developing plantations did not begin on a high note."},
+  {"word": "virtually", "forms": ["virtually"], "sublist": 8, "vi": "gần như", "context": "…earlier) and within a few years **virtually** all cars were rolling in radials."},
+  {"word": "refine", "forms": ["refined"], "sublist": 9, "vi": "tinh chỉnh, cải tiến", "context": "Vulcanization, a **refined** version of this process, transformed the white sap from the…"}
+ ],
+ "collocations": [
+  {"collocation": "domestic market", "forms": ["domestic market"], "vi": "thị trường trong nước"},
+  {"collocation": "ultimate goal", "forms": ["ultimate goal"], "vi": "mục tiêu cuối cùng"},
+  {"collocation": "widely dispersed", "forms": ["widely dispersed"], "vi": "phân tán rộng"}
+ ]
+}

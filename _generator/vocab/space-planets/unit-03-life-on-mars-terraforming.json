@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "consistent", "forms": ["consisted"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "…and plant life, our atmosphere also **consisted** entirely of carbon dioxide and nitrogen."},
+  {"word": "create", "forms": ["create"], "sublist": 1, "vi": "tạo ra", "context": "…this process is known, would initially **create** a greenhouse effect that would heat…"},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "…other conditions necessary to provide a suitable living **environment** for plants and animals."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…just possible that, contrary to photographic **evidence**, Mars may be more promising than…"},
+  {"word": "method", "forms": ["methods", "method"], "sublist": 1, "vi": "phương pháp", "context": "Three terraforming **methods** have been suggested, with the first already under development, albeit…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "…that some scientists believe the same **process** which turned Earth’s atmosphere from mostly…"},
+  {"word": "required", "forms": ["required", "require"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "…many of the elements that are **required** to support life, including carbon and…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "…it might be possible to use **similar** mirrors to reflect the Sun’s radiation…"},
+  {"word": "achieve", "forms": ["achieved"], "sublist": 2, "vi": "đạt được", "context": "…building hundreds of greenhouse-gas-emitting factories on Mars, a similar effect could be **achieved**."},
+  {"word": "elements", "forms": ["elements"], "sublist": 2, "vi": "yếu tố, thành phần", "context": "Furthermore, it holds many of the **elements** that are required to support life,…"},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "Terraforming, as this process is known, would **initially** create a greenhouse effect that would…"},
+  {"word": "removed", "forms": ["removing"], "sublist": 3, "vi": "loại bỏ, lấy đi", "context": "…used to propel spacecraft through space, **removing** the need for heavy and expensive…"},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "…repeated on Mars, but by using **technology** rather than by letting nature and…"},
+  {"word": "commitment", "forms": ["commitment"], "sublist": 4, "vi": "sự cam kết", "context": "…will require levels of will and **commitment** that have rarely been seen before."},
+  {"word": "concentration", "forms": ["concentrated"], "sublist": 4, "vi": "tập trung", "context": "If they were **concentrated** on the polar ice caps, they would provide enough…"},
+  {"word": "parallel", "forms": ["parallels"], "sublist": 4, "vi": "điểm tương đồng", "context": "…years, you would notice some remarkable **parallels** between the atmosphere on Earth then…"},
+  {"word": "undertaken", "forms": ["undertaking"], "sublist": 4, "vi": "việc thực hiện, công việc", "context": "However, it would be a highly challenging **undertaking**, and the process of terraforming the…"},
+  {"word": "challenge", "forms": ["challenge", "challenging", "challenges"], "sublist": 5, "vi": "thách thức; đầy thử thách", "context": "…is a very distant place, and getting there would be an enormous **challenge**."},
+  {"word": "energy", "forms": ["energy"], "sublist": 5, "vi": "năng lượng", "context": "The **energy** produced by one asteroid slamming into Mars’ surface, say Zubrin and…"},
+  {"word": "evolution", "forms": ["evolution"], "sublist": 5, "vi": "sự tiến hóa", "context": "…using technology rather than by letting nature and **evolution** take its natural course."},
+  {"word": "sustainable", "forms": ["sustainable"], "sublist": 5, "vi": "bền vững", "context": "…Martian global warming, the first stage in making the planet **sustainable** for life."},
+  {"word": "furthermore", "forms": ["furthermore"], "sublist": 6, "vi": "hơn nữa", "context": "**Furthermore**, it holds many of the elements that are required to support life,…"},
+  {"word": "contrary", "forms": ["contrary"], "sublist": 7, "vi": "trái ngược", "context": "It is just possible that, **contrary** to photographic evidence, Mars may be more…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…be achieved in five or six **decades**, the reality is that terraforming is…"},
+  {"word": "global", "forms": ["global"], "sublist": 7, "vi": "toàn cầu", "context": "…would create a form of Martian **global** warming, the first stage in making…"},
+  {"word": "release", "forms": ["release", "released"], "sublist": 7, "vi": "thải ra, giải phóng", "context": "…melt the polar ice caps and **release** the carbon dioxide that is believed…"},
+  {"word": "survive", "forms": ["survival"], "sublist": 7, "vi": "sự sống còn", "context": "However, the planet might just hold the key to long-term human **survival**."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…seven billion and climbing, we may **eventually** be forced to look elsewhere in…"},
+  {"word": "albeit", "forms": ["albeit"], "sublist": 10, "vi": "mặc dù", "context": "…been suggested, with the first already under development, **albeit** for a different purpose."},
+  {"word": "enormous", "forms": ["enormous"], "sublist": 10, "vi": "khổng lồ, to lớn", "context": "…is a very distant place, and getting there would be an **enormous** challenge."}
+ ],
+ "collocations": [
+  {"collocation": "create conditions", "forms": ["create other conditions"], "vi": "tạo điều kiện"},
+  {"collocation": "generally accepted", "forms": ["generally accepted"], "vi": "được chấp nhận rộng rãi"},
+  {"collocation": "natural process", "forms": ["natural process"], "vi": "quá trình tự nhiên"},
+  {"collocation": "similar effect", "forms": ["similar effect"], "vi": "tác động tương tự"},
+  {"collocation": "solar system", "forms": ["solar system"], "vi": "hệ mặt trời"}
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "diện tích, vùng", "context": "…the longest distance, cover the greatest **area** and include the largest number of people."},
+  {"word": "create", "forms": ["creation"], "sublist": 1, "vi": "sự sáng tạo, tạo ra", "context": "In ancient Greece it symbolized the **creation** of the world, renewal and light."},
+  {"word": "environment", "forms": ["environmentally", "environmental"], "sublist": 1, "vi": "về mặt môi trường; thuộc môi trường", "context": "The Torch construction is also **environmentally** conscious."},
+  {"word": "identified", "forms": ["identified"], "sublist": 1, "vi": "xác định, nhận ra", "context": "…magic has marked and has been **identified** with the beginning of the Games."},
+  {"word": "required", "forms": ["requirements"], "sublist": 1, "vi": "yêu cầu, điều kiện cần", "context": "The materials are recyclable, and the propane fuel meets environmental **requirements**."},
+  {"word": "role", "forms": ["role"], "sublist": 1, "vi": "vai trò", "context": "…Relay continued to play an important **role**, having been enriched with the characteristics…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "The enchanting power of fire was a **source** of inspiration."},
+  {"word": "construction", "forms": ["construction"], "sublist": 2, "vi": "việc xây dựng, công trình", "context": "The Torch **construction** is also environmentally conscious."},
+  {"word": "cultural", "forms": ["cultures", "cultural"], "sublist": 2, "vi": "văn hóa; thuộc văn hóa", "context": "…role, having been enriched with the characteristics and **cultures** of the host countries."},
+  {"word": "design", "forms": ["design"], "sublist": 2, "vi": "thiết kế", "context": "The **design** of the Beijing 2008 Olympic Torch takes advantage of Chinese artistic…"},
+  {"word": "distinction", "forms": ["distinctive"], "sublist": 2, "vi": "đặc trưng, dễ nhận ra", "context": "“The Beijing Olympic Torch boasts both **distinctive** Chinese cultural features, and technical excellence…"},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "có, mang (đặc điểm)", "context": "The design of the aluminum torch **features** traditional scrolls and “Lucky Cloud”."},
+  {"word": "traditional", "forms": ["traditional"], "sublist": 2, "vi": "truyền thống", "context": "The design of the aluminum torch features **traditional** scrolls and “Lucky Cloud”."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "…turned into a team athletic event, **initially** among adolescents, and further developed to…"},
+  {"word": "technical", "forms": ["technical"], "sublist": 3, "vi": "thuộc kỹ thuật", "context": "…Torch boasts both distinctive Chinese cultural features, and **technical** excellence and sophisticated materials."},
+  {"word": "technology", "forms": ["technological"], "sublist": 3, "vi": "thuộc công nghệ", "context": "…Beijing 2008 Olympic Torch takes advantage of Chinese artistic heritage and **technological** expertise."},
+  {"word": "concentration", "forms": ["concentrate"], "sublist": 4, "vi": "tập trung", "context": "…mirror, which has the ability to **concentrate** the rays of the sun on…"},
+  {"word": "cycle", "forms": ["recyclable"], "sublist": 4, "vi": "có thể tái chế", "context": "The materials are **recyclable**, and the propane fuel meets environmental requirements."},
+  {"word": "undertaken", "forms": ["undertaken"], "sublist": 4, "vi": "thực hiện, đảm nhận", "context": "…received the Torch and have thereby **undertaken** to preserve and quicken its precious Flame."},
+  {"word": "symbolic", "forms": ["symbol", "symbolized", "symbolic", "symbols"], "sublist": 5, "vi": "biểu tượng, ký hiệu; tượng trưng cho; mang tính biểu tượng", "context": "Fire is a sacred **symbol** dating back to prehistoric times."},
+  {"word": "expert", "forms": ["expertise"], "sublist": 6, "vi": "chuyên môn", "context": "…Beijing 2008 Olympic Torch takes advantage of Chinese artistic heritage and technological **expertise**."},
+  {"word": "incorporated", "forms": ["incorporates"], "sublist": 6, "vi": "kết hợp, đưa vào", "context": "The Torch **incorporates** technological innovations to be able to remain lit in winds…"},
+  {"word": "preceding", "forms": ["preceded"], "sublist": 6, "vi": "đi trước, xảy ra trước", "context": "…1936 and since then the Torch Relay has **preceded** every Olympic Summer Games."},
+  {"word": "transport", "forms": ["transportation"], "sublist": 6, "vi": "vận chuyển, giao thông", "context": "…sacred Flame was preserved through its **transportation** by the quickest means; in this…"},
+  {"word": "innovation", "forms": ["innovations"], "sublist": 7, "vi": "sự đổi mới", "context": "The Torch incorporates technological **innovations** to be able to remain lit in winds…"},
+  {"word": "transmission", "forms": ["transmitted"], "sublist": 7, "vi": "truyền, phát", "context": "The Flame is then **transmitted** to the Torch of the first runner and…"},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "…Relay will also add a very **unique** Chinese flavor to the relay, as…"},
+  {"word": "thereby", "forms": ["thereby"], "sublist": 8, "vi": "nhờ đó, do đó", "context": "…have received the Torch and have **thereby** undertaken to preserve and quicken its…"},
+  {"word": "route", "forms": ["route"], "sublist": 9, "vi": "tuyến đường, lộ trình", "context": "…in Rome, the Flame followed a **route** in homage to the Greek and…"},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "Soon they turned into a **team** athletic event, initially among adolescents, and further…"},
+  {"word": "temporary", "forms": ["temporarily"], "sublist": 9, "vi": "tạm thời", "context": "Lest our youth **temporarily** let the Olympic Torch fall from their hands other…"}
+ ],
+ "collocations": [
+  {"collocation": "cover (an) area", "forms": ["cover the greatest area"], "vi": "bao phủ một khu vực"},
+  {"collocation": "meet (a) requirement", "forms": ["meets environmental requirements"], "vi": "đáp ứng yêu cầu"},
+  {"collocation": "play (a) role", "forms": ["play an important role"], "vi": "đóng vai trò"},
+  {"collocation": "technological innovation", "forms": ["technological innovations"], "vi": "cải tiến công nghệ"}
+ ]
+}
