@@ -1,0 +1,36 @@
+{
+ "awl": [
+  {"word": "create", "forms": ["created"], "sublist": 1, "vi": "tạo ra", "context": "Printing technology rapidly developed and **created** an ever-increasing demand for paper."},
+  {"word": "derived", "forms": ["derives"], "sublist": 1, "vi": "bắt nguồn từ, thu được", "context": "The word paper **derives** from the Greek term for the ancient Egyptian writing…"},
+  {"word": "estimate", "forms": ["estimated"], "sublist": 1, "vi": "ước tính", "context": "In fact, it has been **estimated** that a single book written on parchment…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "…in Iran, where they invented a **method** to make a thicker sheet of…"},
+  {"word": "occur", "forms": ["occur"], "sublist": 1, "vi": "xảy ra", "context": "…a practical everyday item did not **occur** until the 15th century when Johannes…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "During the same **period**, according to a written account, tea was served from…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "Instruction in the manufacturing **process** was required, and the Chinese were reluctant to…"},
+  {"word": "required", "forms": ["requires", "required"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "As the papyrus plant **requires** subtropical conditions to grow, papyrus was not much…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "Yet soon this **source** became insufficient and some curious attempts were made to…"},
+  {"word": "specific", "forms": ["specifically"], "sublist": 1, "vi": "cụ thể là, riêng cho", "context": "The skins had to be **specifically** prepared by drying them and they were…"},
+  {"word": "cultural", "forms": ["cultures"], "sublist": 2, "vi": "văn hóa", "context": "…slowly outside of China; other Asian **cultures**, even after seeing paper, could not…"},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "**Finally**, when the Moors from North Africa invaded Spain and Portugal they brought…"},
+  {"word": "items", "forms": ["item"], "sublist": 2, "vi": "món đồ, mục", "context": "…being used as a practical everyday **item** did not occur until the 15th…"},
+  {"word": "normal", "forms": ["normally"], "sublist": 2, "vi": "thông thường", "context": "…material of silk was sometimes used, but was **normally** too expensive to consider."},
+  {"word": "previous", "forms": ["previously"], "sublist": 2, "vi": "trước đây", "context": "**Previously**, during the Shang (1600-1050 BC) and Zhou (1050-256 BC) dynasties of Ancient…"},
+  {"word": "document", "forms": ["documents"], "sublist": 3, "vi": "tài liệu", "context": "…(1050-256 BC) dynasties of Ancient China, **documents** were ordinarily written on bone or…"},
+  {"word": "sufficient", "forms": ["insufficient"], "sublist": 3, "vi": "không đầy đủ", "context": "Yet soon this source became **insufficient** and some curious attempts were made to…"},
+  {"word": "technology", "forms": ["technology"], "sublist": 3, "vi": "công nghệ", "context": "Samarkanders changed the **technology** of manufacturing paper."},
+  {"word": "cycle", "forms": ["recycled"], "sublist": 4, "vi": "tái chế", "context": "The early European papers were made from **recycled** cotton and linen - and a…"},
+  {"word": "notion", "forms": ["notion"], "sublist": 5, "vi": "quan niệm, khái niệm", "context": "The **notion** of paper being used as a practical everyday item did not…"},
+  {"word": "instructions", "forms": ["instruction"], "sublist": 6, "vi": "sự hướng dẫn, dạy học", "context": "**Instruction** in the manufacturing process was required, and the Chinese were reluctant to…"},
+  {"word": "transformation", "forms": ["transform"], "sublist": 6, "vi": "biến đổi, chuyển hóa", "context": "…thicker sheet of paper, which helped **transform** papermaking from an art into an…"},
+  {"word": "transport", "forms": ["transport"], "sublist": 6, "vi": "vận chuyển, giao thông", "context": "…and rolled together into scrolls), making them very heavy and awkward to **transport**."},
+  {"word": "bulk", "forms": ["bulk"], "sublist": 9, "vi": "phần lớn, khối lượng lớn", "context": "…process of papermaking was refined and **bulk** manufacturing of paper began in Iran,…"},
+  {"word": "medium", "forms": ["medium"], "sublist": 9, "vi": "chất liệu", "context": "In Europe, the preferred **medium** for the artists and literati of the time…"},
+  {"word": "refine", "forms": ["refined"], "sublist": 9, "vi": "tinh chỉnh, cải tiến", "context": "…and laborious process of papermaking was **refined** and bulk manufacturing of paper began…"},
+  {"word": "reluctant", "forms": ["reluctant"], "sublist": 10, "vi": "miễn cưỡng", "context": "…manufacturing process was required, and the Chinese were **reluctant** to share their secrets."}
+ ],
+ "collocations": [
+  {"collocation": "become (a) source", "forms": ["source became", "become the most suitable source"], "vi": "trở thành nguồn (cung cấp)"},
+  {"collocation": "ever increasing", "forms": ["ever-increasing"], "vi": "ngày càng tăng"},
+  {"collocation": "increasing demand", "forms": ["increasing demand"], "vi": "nhu cầu ngày càng tăng"}
+ ]
+}

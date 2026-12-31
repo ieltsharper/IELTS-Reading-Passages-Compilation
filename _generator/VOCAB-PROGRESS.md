@@ -9,9 +9,9 @@ Nguồn: `_generator/vocab/<topic>/<slug>.json`, `study.mjs` đưa vào trang kh
 | education | 8/8 | xong |
 | environment-p1 | 15/15 | xong |
 | environment-p2 | 24/24 | xong |
-| focus-reading | 34/36 | what-do-babies-know, the-future-of-the-worlds-languages |
-| food-health-p3 | 0/6 | unit-01-stealth-forces-in-weight-loss, unit-02-the-history-of-chocolate, unit-03-the-dunedin-study, unit-04-learning-to-walk, unit-05-the-analysis-of-fear, unit-06-the-fluoridation-controversy |
-| history-p1 | 0/9 | passage-1-the-history-of-the-pencil, passage-2-the-origin-of-paper, passage-3-the-early-history-of-olive-oil, passage-4-the-history-of-the-guitar, passage-5-dolls-through-the-ages, passage-6-the-history-of-the-chicken, passage-7-the-development-of-plastics, passage-8-the-development-of-the-silk-industry, passage-9-history-of-tea |
+| focus-reading | 36/36 | xong |
+| food-health-p3 | 6/6 | xong |
+| history-p1 | 2/9 | passage-3-the-early-history-of-olive-oil, passage-4-the-history-of-the-guitar, passage-5-dolls-through-the-ages, passage-6-the-history-of-the-chicken, passage-7-the-development-of-plastics, passage-8-the-development-of-the-silk-industry, passage-9-history-of-tea |
 | languages | 0/5 | passage-1-an-important-language-development, passage-2-the-worlds-first-cities, passage-3-the-history-of-celtic-language, passage-4-ancient-storytelling, passage-5-the-origin-of-ancient-writing |
 | psychology-p3 | 0/19 | unit-01-conformity, unit-02-inside-the-mind-of-a-fan, unit-03-the-art-of-deception, unit-04-all-in-the-family, unit-05-willpower, unit-06-when-the-senses-mix-together, unit-07-the-placebo-effect, unit-08-blind-to-change, unit-09-when-people-are-deaf-to-music, unit-10-mapping-the-mind, unit-11-looking-for-inspiration, unit-12-understanding-symbols, unit-13-jean-piaget, unit-14-what-makes-a-musical-expert, unit-15-the-benefits-of-learning-an-instrument, unit-16-the-psychology-of-new-product-adoption, unit-17-the-science-of-shopping, unit-18-the-power-of-persuasion, unit-19-marketing-and-mind-control |
 | psychology | 0/9 | unit-01-optimism-and-health, unit-02-how-to-be-happy, unit-03-how-the-mind-ages, unit-04-developmental-tasks-of-normal-adolescence, unit-05-multiple-intelligences, unit-06-mental-gymnastics, unit-07-becoming-an-expert, unit-08-sorry-who-are-you, unit-09-advertising-needs-attention |

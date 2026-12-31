@@ -1,0 +1,30 @@
+{
+ "awl": [
+  {"word": "assume", "forms": ["assumed"], "sublist": 1, "vi": "nắm lấy (quyền kiểm soát)", "context": "…of the graphite at Borrowdale, and **assumed** control of all the mines there…"},
+  {"word": "identified", "forms": ["identify"], "sublist": 1, "vi": "xác định, nhận ra", "context": "…used the newly discovered material as a handy way to **identify** their sheep."},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "…during the late 1700s, developed a **method** of mixing powdered graphite and clay…"},
+  {"word": "section", "forms": ["section", "sections"], "sublist": 1, "vi": "bộ phận; phần, mục", "context": "The Royal Ordnance, or weaponry **section** of the British armed forces, used graphite…"},
+  {"word": "significant", "forms": ["significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "**Significant** seams of graphite exist in parts of China, which now produces most…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…Lake District remains the only significant **source** of graphite in its near-pure form…"},
+  {"word": "variables", "forms": ["varying"], "sublist": 1, "vi": "thay đổi, khác nhau", "context": "The **varying** quality of pencil leads eventually gave rise to a system for…"},
+  {"word": "categories", "forms": ["categorizing"], "sublist": 2, "vi": "phân loại", "context": "…gave rise to a system for **categorizing** the fineness of the pencil mark."},
+  {"word": "potential", "forms": ["potential"], "sublist": 2, "vi": "tiềm năng, tiềm tàng", "context": "However, others quickly realised the **potential** for using this intriguing substance to write…"},
+  {"word": "core", "forms": ["core"], "sublist": 3, "vi": "cốt lõi, lõi", "context": "…with paper, people enclosed a thin **core** of the substance in stiff sheep…"},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "**Initially**, the local farmers used the newly discovered material as a handy way…"},
+  {"word": "techniques", "forms": ["technique", "techniques"], "sublist": 3, "vi": "kỹ thuật", "context": "The Germans took this **technique** and developed it further by applying mass-production techniques…"},
+  {"word": "contrast", "forms": ["contrast"], "sublist": 4, "vi": "sự tương phản", "context": "The Russians, by **contrast**, simply equipped their astronauts with good old-fashioned pencils that…"},
+  {"word": "precise", "forms": ["precise"], "sublist": 5, "vi": "chính xác", "context": "…mixture helped make the pencil harder, sharper, and more **precise** in its mark."},
+  {"word": "capable", "forms": ["capable"], "sublist": 6, "vi": "có khả năng", "context": "…of dollars to invent a pen **capable** of writing in the zero gravity…"},
+  {"word": "trace", "forms": ["trace"], "sublist": 6, "vi": "dấu vết", "context": "…is now known that there is no **trace** of real lead in graphite."},
+  {"word": "equipment", "forms": ["equipped"], "sublist": 7, "vi": "được trang bị", "context": "The Russians, by contrast, simply **equipped** their astronauts with good old-fashioned pencils that…"},
+  {"word": "grade", "forms": ["grading", "grade", "grades"], "sublist": 7, "vi": "việc chấm điểm; cấp, loại (chất lượng); lớp, cấp độ", "context": "Pencil manufacturers all over the world still use this so-called HB **grading** system today."},
+  {"word": "survive", "forms": ["survived"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…and valuable tool whose use has **survived** well into our high-tech times, as…"},
+  {"word": "accompany", "forms": ["accompanied"], "sublist": 8, "vi": "đi kèm, đi cùng", "context": "Armed guards **accompanied** the precious graphite all the way down to the metal…"},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "The varying quality of pencil leads **eventually** gave rise to a system for…"}
+ ],
+ "collocations": [
+  {"collocation": "develop (a) method", "forms": ["developed a method"], "vi": "phát triển phương pháp"},
+  {"collocation": "develop (a) technique", "forms": ["technique and developed"], "vi": "phát triển kỹ thuật"},
+  {"collocation": "newly discovered", "forms": ["newly discovered"], "vi": "mới được phát hiện"}
+ ]
+}
