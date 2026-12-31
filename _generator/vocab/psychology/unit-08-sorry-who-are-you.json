@@ -1,0 +1,38 @@
+{
+ "awl": [
+  {"word": "context", "forms": ["context"], "sublist": 1, "vi": "bối cảnh, ngữ cảnh", "context": "…see a familiar person out of **context**, with a new hairstyle or in…"},
+  {"word": "data", "forms": ["data"], "sublist": 1, "vi": "dữ liệu", "context": "…how the brain deals with information in general – not just visual **data**."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…German team believe they have good **evidence** that a single gene could be responsible."},
+  {"word": "factors", "forms": ["factors", "factor"], "sublist": 1, "vi": "yếu tố", "context": "…face blindness could be inherited but thinks other **factors** might be more significant."},
+  {"word": "identified", "forms": ["identified", "identify"], "sublist": 1, "vi": "xác định, nhận ra", "context": "Recently, though, researchers **identified** a second form of face blindness – developmental prosopagnosia,…"},
+  {"word": "issues", "forms": ["issues", "issue"], "sublist": 1, "vi": "vấn đề", "context": "Despite these **issues**, the majority of developmental prosopagnosics possess strategies that allow them…"},
+  {"word": "major", "forms": ["majority", "major"], "sublist": 1, "vi": "phần lớn, đa số; lớn, quan trọng", "context": "Despite these issues, the **majority** of developmental prosopagnosics possess strategies that allow them…"},
+  {"word": "percent", "forms": ["percent"], "sublist": 1, "vi": "phần trăm", "context": "…people, suggesting that up to 2 **percent** of people have some degree of…"},
+  {"word": "process", "forms": ["processor"], "sublist": 1, "vi": "bộ xử lý", "context": "…specialised parts for specific tasks or is more of a general-purpose information **processor**."},
+  {"word": "research", "forms": ["researchers", "researcher"], "sublist": 1, "vi": "nhà nghiên cứu", "context": "According to **researchers**, he is far from alone."},
+  {"word": "significant", "forms": ["significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "…face blindness could be inherited but thinks other factors might be more **significant**."},
+  {"word": "similar", "forms": ["similarly"], "sublist": 1, "vi": "tương tự như vậy", "context": "…for Human Genetics in Munster, Germany, **similarly** reported that 2.5 percent of 700…"},
+  {"word": "specific", "forms": ["specific"], "sublist": 1, "vi": "cụ thể, riêng biệt", "context": "…the brain has specialised parts for **specific** tasks or is more of a…"},
+  {"word": "injury", "forms": ["injury"], "sublist": 2, "vi": "chấn thương", "context": "…ever been described, and all of these had been caused by brain **injury**."},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "…Martina Gruter and colleagues at the **Institute** for Human Genetics in Munster, Germany,…"},
+  {"word": "normal", "forms": ["normally"], "sublist": 2, "vi": "thông thường", "context": "…objects and, it turns out, animals, which would **normally** be familiar as well."},
+  {"word": "strategies", "forms": ["strategies"], "sublist": 2, "vi": "chiến lược", "context": "…the majority of developmental prosopagnosics possess **strategies** that allow them to get around…"},
+  {"word": "survey", "forms": ["survey"], "sublist": 2, "vi": "cuộc khảo sát", "context": "…announced the results of a web **survey** of 1,600 people, suggesting that up…"},
+  {"word": "instance", "forms": ["instance"], "sublist": 3, "vi": "ví dụ (for instance)", "context": "For **instance**, they recognise hair, clothing or a person's way of speaking."},
+  {"word": "task", "forms": ["tasks"], "sublist": 3, "vi": "nhiệm vụ, bài tập", "context": "…brain has specialised parts for specific **tasks** or is more of a general-purpose…"},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "**Despite** these issues, the majority of developmental prosopagnosics possess strategies that allow them…"},
+  {"word": "challenge", "forms": ["challenges"], "sublist": 5, "vi": "thách thức", "context": "One issue, however, that will present **challenges** for researchers is that no two…"},
+  {"word": "medical", "forms": ["medical"], "sublist": 5, "vi": "thuộc y tế, y khoa", "context": "Prosopagnosia is a **medical** condition that stops people from recognizing people's faces."},
+  {"word": "diversity", "forms": ["diversity"], "sublist": 6, "vi": "sự đa dạng", "context": "Because of this **diversity**, working out the cause of prosopagnosia will not be easy."},
+  {"word": "ignored", "forms": ["ignoring"], "sublist": 6, "vi": "phớt lờ, bỏ qua", "context": "Jacob then spent the rest of the year **ignoring** him."},
+  {"word": "visual", "forms": ["visual"], "sublist": 8, "vi": "thuộc thị giác", "context": "…how the brain deals with information in general – not just **visual** data."},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "In May, a **team** from Harvard University in the US and University College…"},
+  {"word": "colleagues", "forms": ["colleagues"], "sublist": 10, "vi": "đồng nghiệp", "context": "Then in August, Martina Gruter and **colleagues** at the Institute for Human Genetics…"},
+  {"word": "convinced", "forms": ["convinced"], "sublist": 10, "vi": "tin chắc", "context": "…who also works on her team, however, is not **convinced** it will work."}
+ ],
+ "collocations": [
+  {"collocation": "major factor", "forms": ["major risk factor"], "vi": "yếu tố nguy cơ lớn"},
+  {"collocation": "present (a) challenge", "forms": ["present challenges"], "vi": "đặt ra thách thức"},
+  {"collocation": "provide (an) example", "forms": ["provides an example"], "vi": "đưa ra ví dụ"}
+ ]
+}
