@@ -1,0 +1,25 @@
+{
+ "awl": [
+  {"word": "context", "forms": ["context"], "sublist": 1, "vi": "bối cảnh, ngữ cảnh", "context": "…lands, and it is within this **context** that the story of pepper really begins."},
+  {"word": "create", "forms": ["created"], "sublist": 1, "vi": "tạo ra", "context": "This genus was **created** in 1753 by Carl Linnaeus, the Swedish botanist whose…"},
+  {"word": "involved", "forms": ["involves"], "sublist": 1, "vi": "bao gồm, đòi hỏi", "context": "Preparing the berries for sale **involves** a lengthy process of drying, cleaning and sorting."},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "…many of the recipes from the **period** called for substantial quantities of pepper,…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "Preparing the berries for sale involves a lengthy **process** of drying, cleaning and sorting."},
+  {"word": "required", "forms": ["requires"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "Pepper also **requires** well-drained soils, and its preferred habitat is forests."},
+  {"word": "role", "forms": ["role"], "sublist": 1, "vi": "vai trò", "context": "…part of the reason for pepper's popularity; health played an equally important **role**."},
+  {"word": "consequences", "forms": ["consequence"], "sublist": 2, "vi": "hậu quả, hệ quả", "context": "…the pain that was a common **consequence** of numerous medical conditions and complaints."},
+  {"word": "items", "forms": ["item"], "sublist": 2, "vi": "món đồ, mục", "context": "…pepper's renown made it a must-have **item** for the European wealthy, who loved…"},
+  {"word": "considerable", "forms": ["considerable"], "sublist": 3, "vi": "đáng kể", "context": "Belief in the spice's **considerable** usefulness is reflected in India's ancient Ayurvedic system…"},
+  {"word": "apparent", "forms": ["apparently"], "sublist": 4, "vi": "có vẻ như", "context": "…it was the ancient Romans who **apparently** first made pepper an essential part…"},
+  {"word": "exposure", "forms": ["exposed"], "sublist": 5, "vi": "được tiếp xúc với", "context": "Unshaded plants which are **exposed** too long to the sun will not yield…"},
+  {"word": "medical", "forms": ["medical"], "sublist": 5, "vi": "thuộc y tế, y khoa", "context": "…the pain that was a common consequence of numerous **medical** conditions and complaints."},
+  {"word": "commodity", "forms": ["commodity"], "sublist": 8, "vi": "hàng hóa", "context": "…their jackets or trousers so that this valuable **commodity** would not be stolen."},
+  {"word": "accommodation", "forms": ["accommodation"], "sublist": 9, "vi": "chỗ ở", "context": "…was even possible to use pepper as rent in some kinds of **accommodation**."},
+  {"word": "mature", "forms": ["maturing", "mature"], "sublist": 9, "vi": "trưởng thành", "context": "Pepper isn't a fast-**maturing** plant."}
+ ],
+ "collocations": [
+  {"collocation": "equally important", "forms": ["equally important"], "vi": "quan trọng không kém"},
+  {"collocation": "play (a) role", "forms": ["played an equally important role"], "vi": "đóng vai trò"},
+  {"collocation": "roughly equal", "forms": ["roughly equal"], "vi": "gần bằng nhau"}
+ ]
+}

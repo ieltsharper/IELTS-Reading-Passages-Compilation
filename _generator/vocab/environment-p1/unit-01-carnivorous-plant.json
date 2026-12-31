@@ -1,0 +1,37 @@
+{
+ "awl": [
+  {"word": "benefit", "forms": ["benefit", "benefits"], "sublist": 1, "vi": "được hưởng lợi; lợi ích", "context": "Carnivorous plants clearly **benefit** from eating animals; when scientists feed pitcher plants extra…"},
+  {"word": "create", "forms": ["creating"], "sublist": 1, "vi": "tạo ra", "context": "…the bladder then begin to pump water out again, **creating** a new vacuum."},
+  {"word": "environment", "forms": ["environmental"], "sublist": 1, "vi": "thuộc môi trường", "context": "…to survive in harsh habitats also make them extremely sensitive to **environmental** changes."},
+  {"word": "response", "forms": ["response"], "sublist": 1, "vi": "phản ứng, sự đáp lại", "context": "…a single strand of human hair was enough to bring about a **response**."},
+  {"word": "consumer", "forms": ["consume"], "sublist": 2, "vi": "nuốt, tiêu hóa", "context": "…up to 30cm deep and can **consume** whole frogs unlucky enough to fall…"},
+  {"word": "strategies", "forms": ["strategy"], "sublist": 2, "vi": "chiến lược", "context": "Pitcher plants use yet another **strategy**, growing long tube-shaped leaves into which insects fall."},
+  {"word": "convention", "forms": ["conventional"], "sublist": 3, "vi": "thông thường, truyền thống", "context": "…nitrogen and phosphorus, so carnivorous plants enjoy an advantage there over ‘**conventional**’ plants."},
+  {"word": "reaction", "forms": ["react", "reacting"], "sublist": 3, "vi": "phản ứng", "context": "To **react** to such a false alarm, he reasoned, would obviously be a…"},
+  {"word": "sufficient", "forms": ["insufficient"], "sublist": 3, "vi": "không đầy đủ", "context": "…insects to escape, saving the plant the expense of digesting an **insufficient** meal."},
+  {"word": "job", "forms": ["job"], "sublist": 4, "vi": "công việc", "context": "Unfortunately, they do a really bad **job** of it."},
+  {"word": "obvious", "forms": ["obviously"], "sublist": 4, "vi": "rõ ràng là", "context": "…a false alarm, he reasoned, would **obviously** be a great evil to the plant."},
+  {"word": "contact", "forms": ["contact"], "sublist": 5, "vi": "tiếp xúc (contact lens: kính áp tròng)", "context": "…rapidly flip in shape from convex to concave, like a soft **contact** lens."},
+  {"word": "enable", "forms": ["enable"], "sublist": 5, "vi": "cho phép, giúp", "context": "Unfortunately, the adaptations that **enable** carnivorous plants to survive in harsh habitats also…"},
+  {"word": "energy", "forms": ["energy"], "sublist": 5, "vi": "năng lượng", "context": "…in protein and the fat in meat to build muscles and store **energy**."},
+  {"word": "evolution", "forms": ["evolutionary", "evolution"], "sublist": 5, "vi": "thuộc tiến hóa; sự tiến hóa", "context": "…is trying to figure out what **evolutionary** forces pushed these plants towards meat."},
+  {"word": "expansion", "forms": ["expanded"], "sublist": 5, "vi": "mở rộng", "context": "Darwin **expanded** his studies from sundews to other species in his book Insectivorous Plants."},
+  {"word": "marginal", "forms": ["margin"], "sublist": 5, "vi": "lề, rìa", "context": "…that the interlocking spines along the **margin** of the leaf allowed tiny insects…"},
+  {"word": "author", "forms": ["author"], "sublist": 6, "vi": "tác giả", "context": "The naturalist and **author** of Origin of Species, Charles Darwin, was fascinated by…"},
+  {"word": "ignored", "forms": ["ignored"], "sublist": 6, "vi": "phớt lờ, bỏ qua", "context": "Yet sundews, he observed, **ignored** raindrops."},
+  {"word": "revealed", "forms": ["reveal"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "Volkov's experiments **reveal** that the electric charge travels down fluid-filled tunnels in a…"},
+  {"word": "adaptation", "forms": ["adaptation", "adaptations", "adapted"], "sublist": 7, "vi": "sự thích nghi; thích nghi, điều chỉnh", "context": "This was **adaptation**."},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "**Chemical** fertilizers used in agriculture and pollution from power plants are adding extra…"},
+  {"word": "equipment", "forms": ["equipment"], "sublist": 7, "vi": "thiết bị", "context": "…lot of energy to make the **equipment** they need to catch animals -…"},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…so even an inefficient carnivorous plant can carry out enough photosynthesis to **survive**."},
+  {"word": "temporary", "forms": ["temporary"], "sublist": 9, "vi": "tạm thời", "context": "…shut, it formed itself into a **temporary** ‘stomach’, secreting enzymes that could dissolve…"},
+  {"word": "panel", "forms": ["panels"], "sublist": 10, "vi": "tấm, bảng", "context": "…they do not have flat solar **panels** that can absorb lots of sunlight."}
+ ],
+ "collocations": [
+  {"collocation": "environmental changes", "forms": ["environmental changes"], "vi": "những thay đổi của môi trường"},
+  {"collocation": "extremely sensitive", "forms": ["extremely sensitive"], "vi": "cực kỳ nhạy cảm"},
+  {"collocation": "low level", "forms": ["low levels"], "vi": "mức thấp"},
+  {"collocation": "solar panel", "forms": ["solar panels"], "vi": "tấm pin mặt trời"},
+  {"collocation": "use (a) strategy", "forms": ["use yet another strategy"], "vi": "dùng chiến lược, cách làm"}
+ ]
+}
