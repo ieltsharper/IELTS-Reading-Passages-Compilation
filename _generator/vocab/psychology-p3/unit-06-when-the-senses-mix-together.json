@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "vùng", "context": "…when synesthetes were listening to words, **areas** of the brain lit up that…"},
+  {"word": "concept", "forms": ["concept"], "sublist": 1, "vi": "khái niệm", "context": "'It's the **concept** of a number that's coloured.'"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "However, Smilek subsequently came up with **evidence** that what really matters is the…"},
+  {"word": "individual", "forms": ["individual"], "sublist": 1, "vi": "cá nhân, từng cá thể", "context": "…see the letter 'o' as white – most of the responses are **individual**."},
+  {"word": "percent", "forms": ["per cent"], "sublist": 1, "vi": "phần trăm", "context": "…gave the same answers in 92 **per cent** of instances when tested again a…"},
+  {"word": "process", "forms": ["processing"], "sublist": 1, "vi": "xử lý", "context": "'My research suggests that colour experiences coincide with the **processing** of meaning,' says Smilek."},
+  {"word": "research", "forms": ["research", "researchers"], "sublist": 1, "vi": "nghiên cứu; nhà nghiên cứu", "context": "But it proved impossible to **research** and people lost interest."},
+  {"word": "response", "forms": ["responses", "response"], "sublist": 1, "vi": "phản ứng, sự đáp lại", "context": "…see the letter 'o' as white – most of the **responses** are individual."},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "Non-synesthetes, given **similar** examples to imagine, returned the same answers in only 37…"},
+  {"word": "normal", "forms": ["normal", "abnormal", "normally"], "sublist": 2, "vi": "bình thường; bất thường; thông thường", "context": "'When scientists study **normal** perception,' says Daniel Smilek of the University of Waterloo…"},
+  {"word": "perceived", "forms": ["perception", "perceive", "perceived"], "sublist": 2, "vi": "nhận thức, cảm nhận; nhận thấy, cảm nhận", "context": "'When scientists study normal **perception**,' says Daniel Smilek of the University of Waterloo…"},
+  {"word": "instance", "forms": ["instances"], "sublist": 3, "vi": "trường hợp", "context": "…answers in 92 per cent of **instances** when tested again a week later."},
+  {"word": "link", "forms": ["linked", "links"], "sublist": 3, "vi": "được liên kết với; mối liên hệ, liên kết", "context": "…the multi-sensory experiences of synesthesia were **linked** with the hallucinations of mental illness…"},
+  {"word": "philosophy", "forms": ["philosopher"], "sublist": 3, "vi": "nhà triết học", "context": "Seventeenth-century English **philosopher** John Locke was the first westerner to describe synesthesia."},
+  {"word": "emerged", "forms": ["emerging"], "sublist": 4, "vi": "đang nổi lên", "context": "…explanation for any of this, but small pieces of the jigsaw are **emerging**."},
+  {"word": "investigation", "forms": ["investigating"], "sublist": 4, "vi": "điều tra, nghiên cứu", "context": "But to neurologists **investigating** the brain it is of great interest."},
+  {"word": "mechanism", "forms": ["mechanism"], "sublist": 4, "vi": "cơ chế", "context": "…so our senses become separated and the synesthetic **mechanism** is no longer intact."},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…made by the twos were very **obvious** as a different colour from the fives."},
+  {"word": "subsequent", "forms": ["subsequently"], "sublist": 4, "vi": "sau đó", "context": "However, Smilek **subsequently** came up with evidence that what really matters is the…"},
+  {"word": "challenge", "forms": ["challenged"], "sublist": 5, "vi": "thách thức, nghi ngờ", "context": "It's an idea that has been **challenged**, however, on the grounds that if…"},
+  {"word": "image", "forms": ["image"], "sublist": 5, "vi": "hình ảnh", "context": "…specially drawn twos and fives that were a mirror **image** of each other."},
+  {"word": "mental", "forms": ["mental"], "sublist": 5, "vi": "thuộc tinh thần, trí óc", "context": "…synesthesia were linked with the hallucinations of **mental** illness have long been disproved."},
+  {"word": "notion", "forms": ["notion"], "sublist": 5, "vi": "quan niệm, khái niệm", "context": "From this comes the **notion** that we may all have synesthesia at birth,…"},
+  {"word": "precise", "forms": ["precise"], "sublist": 5, "vi": "chính xác", "context": "…some people these are questions to which very **precise** answers can be given."},
+  {"word": "adults", "forms": ["adults"], "sublist": 7, "vi": "người trưởng thành", "context": "…have synesthetic experiences, which suggests the mechanism is intact in **adults** but repressed."},
+  {"word": "random", "forms": ["random"], "sublist": 8, "vi": "ngẫu nhiên", "context": "The fives were placed at **random** on the page but the twos were…"},
+  {"word": "coincide", "forms": ["coincide"], "sublist": 9, "vi": "trùng với, xảy ra cùng lúc", "context": "'My research suggests that colour experiences **coincide** with the processing of meaning,' says Smilek."},
+  {"word": "insights", "forms": ["insights"], "sublist": 9, "vi": "hiểu biết sâu sắc", "context": "Synesthesia, because it's abnormal, can give us new **insights** into normal perception."},
+  {"word": "overlap", "forms": ["overlap"], "sublist": 9, "vi": "chồng chéo, trùng nhau", "context": "Although there is some **overlap** between synesthetes as to what colour is linked…"},
+  {"word": "trigger", "forms": ["triggered"], "sublist": 9, "vi": "kích hoạt, gây ra", "context": "…colour response to a number five **triggered** by actually seeing the number five…"},
+  {"word": "vision", "forms": ["vision"], "sublist": 9, "vi": "thị giác", "context": "…lit up that are normally only active in response to **vision** and colour."}
+ ],
+ "collocations": [
+  {"collocation": "give insight", "forms": ["give us new insights"], "vi": "giúp hiểu rõ hơn"},
+  {"collocation": "mental illness", "forms": ["mental illness"], "vi": "bệnh tâm thần"},
+  {"collocation": "new insight", "forms": ["new insights"], "vi": "hiểu biết mới"},
+  {"collocation": "renewed interest", "forms": ["renewed interest"], "vi": "sự quan tâm trở lại"}
+ ]
+}
