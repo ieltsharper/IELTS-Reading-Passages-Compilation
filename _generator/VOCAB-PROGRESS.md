@@ -4,7 +4,7 @@ Nguồn: `_generator/vocab/<topic>/<slug>.json`, `study.mjs` đưa vào trang kh
 
 | Topic | Xong | Còn lại |
 |---|---|---|
-| archaeology-history-p2-3 | 0/4 | passage-1-the-peopling-of-patagonia, passage-2-drawing-lessons-from-history, passage-3-the-animal-connection, passage-4-a-new-stage-in-the-study-and-teaching-of-history |
+| archaeology-history-p2-3 | 1/4 | passage-2-drawing-lessons-from-history, passage-3-the-animal-connection, passage-4-a-new-stage-in-the-study-and-teaching-of-history |
 | archaeology-p1 | 0/7 | passage-1-caral-an-ancient-south-american-city, passage-2-the-pyramid-of-cestius, passage-3-fishbourne-roman-palace, passage-4-the-iceman, passage-5-mungo-lady-and-mungo-man, passage-6-what-lucy-taught-us, passage-7-the-olmec-and-their-great-stone-heads |
 | education | 0/8 | passage-1-starting-school-later, passage-2-the-gender-gap-in-new-zealand, passage-3-literacy-and-rural-communities-in-australia, passage-4-babies-cry-in-their-mother-tongue, passage-5-the-role-of-mother-tongue-language-in-education, passage-6-practical-learning-in-the-classroom, passage-7-the-effectiveness-of-an-online-course, passage-8-iq-scores |
 | environment-p1 | 0/15 | unit-01-carnivorous-plant, unit-02-a-brief-introduction-to-pepper, unit-03-seaweed, unit-04-deep-sea-discovery, unit-05-leatherback-turtles, unit-06-reef-fish-study, unit-07-listening-to-the-ocean, unit-08-health-in-the-wild, unit-10-new-understanding-of-giraffes-in-the-wild, unit-11-bovids, unit-12-dust-and-the-american-west, unit-13-keeping-the-water-away, unit-14-the-baobabs-of-madagascar, unit-15-wood-a-valuable-resource-in-new-zealands-economy, unit-16-cranberry-fruit |
