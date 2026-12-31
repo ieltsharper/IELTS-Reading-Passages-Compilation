@@ -1,0 +1,40 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approach"], "sublist": 1, "vi": "sự đến gần", "context": "When alarmed by the **approach** of wolves or other predators, hairs on the…"},
+  {"word": "consistent", "forms": ["consisting"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "Bovids are a highly diverse group **consisting** of 137 species, some of which…"},
+  {"word": "major", "forms": ["majority"], "sublist": 1, "vi": "phần lớn, đa số", "context": "…tundra to deep tropical forest, the **majority** of species favour open grassland, scrub…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "It is **similar** in appearance and habits to the Old World antelope."},
+  {"word": "structure", "forms": ["structures"], "sublist": 1, "vi": "cấu trúc", "context": "…bovid are solitary, but others live in large groups with complex social **structures**."},
+  {"word": "variables", "forms": ["vary"], "sublist": 1, "vi": "thay đổi, khác nhau", "context": "They **vary** in shape and size: the relatively simple horns of a large…"},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "…bovid are solitary, but others live in large groups with **complex** social structures."},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "…size and appearance, bovids are united by the possession of certain common **features**."},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "phạm vi, nhiều loại", "context": "Although bovids have adapted to a wide **range** of habitats, from arctic tundra to…"},
+  {"word": "considerable", "forms": ["considerable"], "sublist": 3, "vi": "đáng kể", "context": "…the pronghorn is still found in **considerable** numbers throughout North America, from Washington…"},
+  {"word": "constant", "forms": ["constantly"], "sublist": 3, "vi": "liên tục, không ngừng", "context": "…sheath of horny material that is **constantly** renewed from within; they are unbranched…"},
+  {"word": "core", "forms": ["cores"], "sublist": 3, "vi": "cốt lõi, lõi", "context": "Bovid horns have bony **cores** covered in a sheath of horny material that…"},
+  {"word": "emphasis", "forms": ["emphasizing"], "sublist": 3, "vi": "nhấn mạnh", "context": "…on the pronghorn's rump stand erect, showing and **emphasizing** the white patch there."},
+  {"word": "excluded", "forms": ["exclusively"], "sublist": 3, "vi": "chỉ riêng, độc quyền", "context": "Bovids are almost **exclusively** herbivorous."},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "**Despite** differences in size and appearance, bovids are united by the possession of…"},
+  {"word": "domestic", "forms": ["domestic"], "sublist": 4, "vi": "được nuôi, thuần hóa", "context": "…consisting of 137 species, some of which are man's most important **domestic** animals."},
+  {"word": "retained", "forms": ["retain"], "sublist": 4, "vi": "giữ lại, duy trì", "context": "…are ruminants, which means that they **retain** undigested food in their stomachs, and…"},
+  {"word": "subsequent", "forms": ["subsequent"], "sublist": 4, "vi": "tiếp theo, sau đó", "context": "…the arrival of Europeans, and the **subsequent** enclosure of grasslands, the pronghorn is…"},
+  {"word": "enable", "forms": ["enable"], "sublist": 5, "vi": "cho phép, giúp", "context": "…sitatunga has long, splayed hooves that **enable** it to walk freely on swampy ground."},
+  {"word": "modified", "forms": ["modified"], "sublist": 5, "vi": "sửa đổi", "context": "Typically their teeth are highly **modified** for browsing and grazing: grass or foliage…"},
+  {"word": "precise", "forms": ["precise"], "sublist": 5, "vi": "chính xác", "context": "The term ‘antelope’ is not a very **precise** zoological name – it is used…"},
+  {"word": "diversity", "forms": ["diverse", "diversity"], "sublist": 6, "vi": "đa dạng; sự đa dạng", "context": "Bovids are a highly **diverse** group consisting of 137 species, some of which…"},
+  {"word": "adaptation", "forms": ["adapted"], "sublist": 7, "vi": "thích nghi, điều chỉnh", "context": "Although bovids have **adapted** to a wide range of habitats, from arctic tundra…"},
+  {"word": "comprise", "forms": ["comprises"], "sublist": 7, "vi": "bao gồm", "context": "The sub-family Bovinae **comprises** most of the larger bovids, including the African bongo,…"},
+  {"word": "solely", "forms": ["sole"], "sublist": 7, "vi": "duy nhất", "context": "The pronghorn is the **sole** survivor of a New World sub-family of herbivorous…"},
+  {"word": "survive", "forms": ["survive", "survivor"], "sublist": 7, "vi": "sống sót, tồn tại; người sống sót", "context": "…arid deserts, while Rocky Mountain sheep **survive** high up in mountains and musk…"}
+ ],
+ "collocations": [
+  {"collocation": "common feature", "forms": ["common features"], "vi": "đặc điểm chung"},
+  {"collocation": "complex structure", "forms": ["complex social structures"], "vi": "cấu trúc phức tạp"},
+  {"collocation": "diverse group", "forms": ["diverse group"], "vi": "nhóm đa dạng"},
+  {"collocation": "great diversity", "forms": ["great diversity"], "vi": "sự đa dạng lớn"},
+  {"collocation": "greatly reduced", "forms": ["greatly reduced"], "vi": "giảm mạnh"},
+  {"collocation": "relatively simple", "forms": ["relatively simple"], "vi": "tương đối đơn giản"},
+  {"collocation": "social structure", "forms": ["social structures"], "vi": "cấu trúc xã hội"},
+  {"collocation": "wide range", "forms": ["wide range"], "vi": "nhiều loại, phạm vi rộng"}
+ ]
+}

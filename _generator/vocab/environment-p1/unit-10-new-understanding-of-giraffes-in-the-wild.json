@@ -1,0 +1,34 @@
+{
+ "awl": [
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…as endangered, but researchers point to **evidence** that in the past 15 years,…"},
+  {"word": "indicate", "forms": ["indicates"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "Research **indicates** that giraffes also have excellent sight, can see in color and…"},
+  {"word": "percent", "forms": ["percent"], "sublist": 1, "vi": "phần trăm", "context": "…that in the past 15 years, the population has fallen some 40 **percent**."},
+  {"word": "research", "forms": ["researcher", "researchers", "research"], "sublist": 1, "vi": "nhà nghiên cứu; nghiên cứu", "context": "…done,' said Megan Strauss, an animal **researcher** at the University of Minnesota, USA."},
+  {"word": "structure", "forms": ["structures"], "sublist": 1, "vi": "cấu trúc", "context": "Recent studies have allowed researchers new insights into giraffes' social **structures**."},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "…seek to understand the biology and **complex** behavior of this graceful giant in…"},
+  {"word": "consumer", "forms": ["consumes"], "sublist": 2, "vi": "ăn", "context": "Each day, a giraffe **consumes** about 30 kilograms of leaves, shoots and vines,…"},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "…to nine varieties that differ by **features** like head shape and whether the…"},
+  {"word": "sought", "forms": ["seek"], "sublist": 2, "vi": "tìm kiếm, cố gắng", "context": "…as a growing number of researchers **seek** to understand the biology and complex…"},
+  {"word": "dominant", "forms": ["dominance", "dominant"], "sublist": 3, "vi": "sự thống trị; nổi trội, thống trị", "context": "…age, and older bulls display that **dominance** physically and behaviorally: as their neck…"},
+  {"word": "physical", "forms": ["physically", "physical"], "sublist": 3, "vi": "về mặt thể chất; thuộc thể chất, vật lý", "context": "…and older bulls display that dominance **physically** and behaviorally: as their neck muscles…"},
+  {"word": "proportion", "forms": ["proportionally"], "sublist": 3, "vi": "theo tỷ lệ", "context": "…blood pumped into circulation is modest, **proportionally** lower than it is in humans."},
+  {"word": "reaction", "forms": ["reacting"], "sublist": 3, "vi": "phản ứng", "context": "…the giraffe faces real challenges in **reacting** quickly to a rock beneath its…"},
+  {"word": "reliance", "forms": ["rely"], "sublist": 3, "vi": "dựa vào", "context": "…and it makes sense they might **rely** on each other for clues to…"},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "**Despite** being a favorite in zoos, until recently almost nobody studied giraffes in…"},
+  {"word": "stress", "forms": ["stress"], "sublist": 4, "vi": "sự căng thẳng, áp lực", "context": "…care of their young, or the reduction of **stress**, by staying in groups."},
+  {"word": "challenge", "forms": ["challenge", "challenges"], "sublist": 5, "vi": "thách thức", "context": "Recent studies show that the greatest **challenge** to the giraffe's cardiovascular system is…"},
+  {"word": "attached", "forms": ["attached"], "sublist": 6, "vi": "gắn vào, gắn bó", "context": "…and neck are held up by large muscles **attached** to the lower spine."},
+  {"word": "display", "forms": ["displayed", "display"], "sublist": 6, "vi": "thể hiện, trưng bày", "context": "Mother giraffes have **displayed** signs of grief after losing their young, known as…"},
+  {"word": "adaptation", "forms": ["adaptations"], "sublist": 7, "vi": "sự thích nghi", "context": "Other **adaptations** in the cardiovascular system allow the giraffe to bend over for…"},
+  {"word": "adults", "forms": ["adult", "adults"], "sublist": 7, "vi": "(con vật) trưởng thành; con trưởng thành", "context": "…calf, refusing food, and often in the company of two other **adult** females."},
+  {"word": "survive", "forms": ["survived"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "One bull somehow **survived** with a broken neck."},
+  {"word": "insights", "forms": ["insights"], "sublist": 9, "vi": "hiểu biết sâu sắc", "context": "Recent studies have allowed researchers new **insights** into giraffes' social structures."}
+ ],
+ "collocations": [
+  {"collocation": "face (a) challenge", "forms": ["faces real challenges"], "vi": "gặp thách thức"},
+  {"collocation": "new insight", "forms": ["new insights"], "vi": "hiểu biết mới"},
+  {"collocation": "physical features", "forms": ["physical features"], "vi": "đặc điểm hình thể"},
+  {"collocation": "recent study", "forms": ["recent studies"], "vi": "nghiên cứu gần đây"},
+  {"collocation": "social structure", "forms": ["social structures"], "vi": "cấu trúc xã hội"}
+ ]
+}

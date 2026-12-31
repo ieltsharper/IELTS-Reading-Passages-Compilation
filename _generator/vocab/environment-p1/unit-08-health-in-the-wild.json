@@ -1,0 +1,39 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "khu vực", "context": "But geophagy occurs in **areas** where the earth is not a useful source…"},
+  {"word": "assume", "forms": ["assumption"], "sublist": 1, "vi": "giả định", "context": "His (and everybody else's) **assumption** was that Aspilia released a drug, and this…"},
+  {"word": "environment", "forms": ["environmental"], "sublist": 1, "vi": "thuộc môi trường", "context": "…Dr Cindy Engel, a lecturer in **Environmental** Sciences at Britain's Open University, has…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "Since the Veronia-eating chimps were discovered, more **evidence** has emerged suggesting that animals often…"},
+  {"word": "factors", "forms": ["factor"], "sublist": 1, "vi": "yếu tố", "context": "The **factor** common to all 19 species of leaves swallowed by the chimps…"},
+  {"word": "interpretation", "forms": ["interpretations"], "sublist": 1, "vi": "sự diễn giải, cách hiểu", "context": "…was, indeed, one of the earliest **interpretations** of a behaviour pattern known as self-medication."},
+  {"word": "occur", "forms": ["occurs"], "sublist": 1, "vi": "xảy ra", "context": "But geophagy **occurs** in areas where the earth is not a useful source…"},
+  {"word": "research", "forms": ["researcher", "research"], "sublist": 1, "vi": "nhà nghiên cứu; nghiên cứu", "context": "In 1972, Dr Richard Wrangham, a **researcher** at the Gombe Stream Reserve in…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "…eat a type of clay rather **similar** to kaolinite — the main ingredient…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "…the earth is not a useful **source** of minerals, and also in places…"},
+  {"word": "affect", "forms": ["affect"], "sublist": 2, "vi": "giả vờ, làm ra vẻ", "context": "…tradition, which gave their owners one more excuse to **affect** to despise them."},
+  {"word": "appropriate", "forms": ["appropriate"], "sublist": 2, "vi": "phù hợp", "context": "…sell tablets made of different sorts of clays, **appropriate** to different medical conditions."},
+  {"word": "consumer", "forms": ["consume"], "sublist": 2, "vi": "ăn", "context": "Many species, for example, **consume** dirt - a behaviour known as geophagy."},
+  {"word": "obtained", "forms": ["obtained"], "sublist": 2, "vi": "đạt được, thu được", "context": "…where minerals can be more easily **obtained** from certain plants that are known…"},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "phạm vi, nhiều loại", "context": "…studied the health of a wide **range** of wild animals, including anaconda snakes,…"},
+  {"word": "traditional", "forms": ["tradition"], "sublist": 2, "vi": "truyền thống", "context": "…the Americas as slaves continued this **tradition**, which gave their owners one more…"},
+  {"word": "instance", "forms": ["instance"], "sublist": 3, "vi": "trường hợp", "context": "A third **instance** of animals' self-medication is the use of mechanical scours to…"},
+  {"word": "physical", "forms": ["physical"], "sublist": 3, "vi": "thuộc thể chất, vật lý", "context": "The animals were mostly in good **physical** condition, which is not surprising since…"},
+  {"word": "concentration", "forms": ["concentration", "concentrating"], "sublist": 4, "vi": "nồng độ; tập trung", "context": "Its pith contains a strong enough **concentration** to kill gut parasites, but not…"},
+  {"word": "emerged", "forms": ["emerged"], "sublist": 4, "vi": "xuất hiện, nổi lên", "context": "…chimps were discovered, more evidence has **emerged** suggesting that animals often eat things…"},
+  {"word": "hypothesis", "forms": ["hypothesis"], "sublist": 4, "vi": "giả thuyết", "context": "…bloodstreams than those that had not, suggesting that the current **hypothesis** is correct."},
+  {"word": "mechanism", "forms": ["mechanism"], "sublist": 4, "vi": "cơ chế", "context": "However, he guessed wrong about what the **mechanism** was."},
+  {"word": "medical", "forms": ["medical"], "sublist": 5, "vi": "thuộc y tế, y khoa", "context": "…think that wild animals can and do deal with their own **medical** needs."},
+  {"word": "lecture", "forms": ["lecturer"], "sublist": 6, "vi": "giảng viên", "context": "…past decade, Dr Cindy Engel, a **lecturer** in Environmental Sciences at Britain's Open…"},
+  {"word": "chemical", "forms": ["chemicals", "chemical"], "sublist": 7, "vi": "hóa chất; chất hóa học", "context": "This plant produces poisonous **chemicals** called terpenes."},
+  {"word": "decades", "forms": ["decade", "decades"], "sublist": 7, "vi": "thập kỷ", "context": "For the past **decade**, Dr Cindy Engel, a lecturer in Environmental Sciences at…"},
+  {"word": "release", "forms": ["released"], "sublist": 7, "vi": "thải ra, giải phóng", "context": "…everybody else's) assumption was that Aspilia **released** a drug, and this sparked more…"},
+  {"word": "erosion", "forms": ["eroding"], "sublist": 9, "vi": "xói mòn", "context": "In the wild, the birds are frequently seen perched on **eroding** riverbanks eating clay."},
+  {"word": "colleagues", "forms": ["colleagues"], "sublist": 10, "vi": "đồng nghiệp", "context": "…by Dr James Gilardi and his **colleagues** at the University of California, Davis."},
+  {"word": "encountered", "forms": ["encountered"], "sublist": 10, "vi": "gặp phải", "context": "But blood tests showed that many had **encountered** unpleasant viral and bacterial diseases in…"}
+ ],
+ "collocations": [
+  {"collocation": "living conditions", "forms": ["living conditions"], "vi": "điều kiện sống"},
+  {"collocation": "useful source", "forms": ["useful source"], "vi": "nguồn hữu ích"},
+  {"collocation": "wide range", "forms": ["wide range"], "vi": "nhiều loại, phạm vi rộng"}
+ ]
+}

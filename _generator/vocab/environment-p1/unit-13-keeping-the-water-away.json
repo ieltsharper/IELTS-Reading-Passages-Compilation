@@ -1,0 +1,32 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approaches", "approach"], "sublist": 1, "vi": "cách tiếp cận", "context": "New **approaches** to flood control"},
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "khu vực", "context": "…trying to drain cities and protect **areas** from flooding, and how little this…"},
+  {"word": "create", "forms": ["created", "creating", "create"], "sublist": 1, "vi": "tạo ra", "context": "…of a water pipe, engineers have often **created** danger where they promised safety."},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "…keep London's feet dry, the UK **Environment** Agency is reflooding 10 square kilometres…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "…drain cities and protect areas from flooding, and how little this **method** achieves."},
+  {"word": "section", "forms": ["section"], "sublist": 1, "vi": "khu vực", "context": "…new scheme to utilise floodwater in the Sun Valley **section** of the city."},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "**Similar** ideas are being tested in Austria, in one of Europe's largest river…"},
+  {"word": "achieve", "forms": ["achieves"], "sublist": 2, "vi": "đạt được", "context": "…drain cities and protect areas from flooding, and how little this method **achieves**."},
+  {"word": "community", "forms": ["communities"], "sublist": 2, "vi": "cộng đồng", "context": "…spent digging huge drains and concreting riverbeds, but many **communities** still flood regularly."},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "…more violent and uncontrollable; by turning **complex** river systems into the simple mechanics…"},
+  {"word": "traditional", "forms": ["traditionally"], "sublist": 2, "vi": "theo truyền thống", "context": "**Traditionally**, river engineers have tried to get rid of the water quickly, draining…"},
+  {"word": "scheme", "forms": ["scheme"], "sublist": 3, "vi": "kế hoạch, chương trình", "context": "Los Angeles has recently launched a new **scheme** to utilise floodwater in the Sun…"},
+  {"word": "volume", "forms": ["volume"], "sublist": 3, "vi": "khối lượng, thể tích", "context": "…the sea, floodwaters lost force and **volume** while meandering across flood plains and…"},
+  {"word": "annual", "forms": ["annual"], "sublist": 4, "vi": "hằng năm", "context": "…can store a sixth of its **annual** rainfall, and reuse most of the rest."},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "**Despite** some $7 billion spent over the last century on levees (embankments) the…"},
+  {"word": "challenge", "forms": ["challenge"], "sublist": 5, "vi": "thách thức", "context": "With non-porous surfaces covering 70% of the city, drainage is a huge **challenge**."},
+  {"word": "expansion", "forms": ["expanded"], "sublist": 5, "vi": "mở rộng", "context": "Could this be **expanded** to protect a whole city?"},
+  {"word": "utility", "forms": ["utilise"], "sublist": 6, "vi": "sử dụng, tận dụng", "context": "…recently launched a new scheme to **utilise** floodwater in the Sun Valley section…"},
+  {"word": "channel", "forms": ["channel"], "sublist": 7, "vi": "kênh dẫn nước", "context": "…creating new wetlands and a relief **channel** across 16 kilometres of flood plain."},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…severe shocks in the last two **decades**, when very large numbers of people…"},
+  {"word": "survive", "forms": ["survival"], "sublist": 7, "vi": "sự sống còn", "context": "The Dutch, for whom preventing floods is a matter of **survival**, have gone furthest."},
+  {"word": "restore", "forms": ["restorations", "restored"], "sublist": 8, "vi": "sự phục chế, khôi phục; khôi phục, phục hồi", "context": "…being tested in Austria, in one of Europe's largest river **restorations** to date."},
+  {"word": "coincide", "forms": ["coincide"], "sublist": 9, "vi": "trùng với, xảy ra cùng lúc", "context": "…from several branches of the Rhine **coincide** where once they arrived separately, and…"}
+ ],
+ "collocations": [
+  {"collocation": "complex system", "forms": ["complex river systems"], "vi": "hệ thống phức tạp"},
+  {"collocation": "take into consideration", "forms": ["takes the whole landscape into consideration"], "vi": "tính đến, cân nhắc"},
+  {"collocation": "urban development", "forms": ["urban development"], "vi": "phát triển đô thị"}
+ ]
+}
