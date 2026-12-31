@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề cho biết đây là bài chân dung nhà văn New Zealand Margaret Mahy. Đoán được có phần về phong cách, về các cuốn sách và về con người bà.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "YES / NO / NOT GIVEN",
+   "Được, theo tên riêng, phần đầu bài",
+   "Knox; traditional themes; teenage books; interviewers; at ease"
+  ],
+  [
+   "32–35",
+   "Summary Completion (chọn từ A–I)",
+   "Được, theo chữ \"theories\" và \"style\"",
+   "earn a living; locations; adolescent; endings"
+  ],
+  [
+   "36–40",
+   "Multiple Choice",
+   "Được, theo tên sách và số đoạn",
+   "The Magician of Hoad; Bubble Trouble; generations; complete a book; final paragraph"
+  ]
+ ],
+ "typesNote": "Bài trên trang có 7 đoạn, không đánh chữ cái. Q38 ghi \"fifth paragraph\" và Q39 ghi \"sixth paragraph\", nhưng nội dung ứng với đoạn 4 và đoạn 5 của trang. Hãy dò theo ý thay vì chỉ đếm số đoạn.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Mahy có vị trí độc nhất; bà niềm nở với nhà báo nhưng không thích nói về mình.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "NOT GIVEN",
+     "quote": "Mahy’s clearest heir, I have always thought, is Elizabeth Knox",
+     "how": "Tác giả đặt hai người cạnh nhau vì cùng độc đáo. Không câu nào kể họ nhận xét hay chê tác phẩm của nhau."
+    },
+    {
+     "q": 28,
+     "ans": "NO",
+     "quote": "Mahy, too, has ventured into imaginative territory unknown to other local writers",
+     "how": "\"traditional themes\" trái với \"imaginative territory unknown to other local writers\". Truyện của bà đứng riêng giữa truyền thống hiện thực (\"stand gloriously alone\")."
+    },
+    {
+     "q": 29,
+     "ans": "NOT GIVEN",
+     "quote": "the linguistic fireworks of Mahy’s children’s fiction and the explorations of human behaviour at the heart of her supernatural teenage fiction",
+     "how": "Bài khen cả hai mảng, không so mảng nào được ưa chuộng hơn."
+    },
+    {
+     "q": 30,
+     "ans": "YES",
+     "quote": "As with all journalists, she is generous to a fault with her time and attention",
+     "how": "\"welcoming\" ↔ \"generous to a fault with her time and attention\"; \"interviewers\" ↔ \"journalists\"."
+    },
+    {
+     "q": 31,
+     "ans": "NO",
+     "quote": "she isn’t truly comfortable making herself or her life the heart of any conversation",
+     "how": "\"at ease\" trái với \"isn’t truly comfortable\"; \"her experiences\" ↔ \"herself or her life\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Phong cách của Mahy: ý tưởng từ đời thường, bối cảnh đa dạng, nhân vật quậy phá, năng lực siêu nhiên, kết thúc trọn vẹn.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "B",
+     "quote": "finding inspiration from her immediate environment: the writing on the side of a bus; a spelling mistake in a note to herself",
+     "how": "\"determination to earn a living\" ↔ \"committed to supporting herself through her art\"; \"everyday\" ↔ \"her immediate environment\", sau đó gọi là \"mundane origins\"."
+    },
+    {
+     "q": 33,
+     "ans": "E",
+     "quote": "adventures on the high seas or in Antarctica, and also in quite unassuming places like the library",
+     "how": "\"exotic\" ứng với \"on the high seas or in Antarctica\"; \"ordinary\" ↔ \"quite unassuming places\"."
+    },
+    {
+     "q": 34,
+     "ans": "I",
+     "quote": "a young adult burdened with special powers, such as the ability to cast spells",
+     "how": "\"an adolescent\" ↔ \"a young adult\"; \"magical abilities\" ↔ \"the ability to cast spells\"."
+    },
+    {
+     "q": 35,
+     "ans": "H",
+     "quote": "while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete",
+     "how": "\"endings\" ↔ \"conclusions\"; \"unsurprising\" ↔ \"usually predictable\"; \"satisfying\" ↔ \"leave the reader feeling absolutely complete\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "The Magician of Hoad: viết hơn 15 năm, sửa lớn ít nhất hai lần, còn một nửa độ dài.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "B",
+     "quote": "has been through at least two substantial rewrites",
+     "how": "\"restructured in the writing process\" ↔ \"at least two substantial rewrites\", và bản cuối chỉ còn \"half its original size\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Bubble Trouble được in lại; nhiều thế hệ trong nhà tác giả lớn lên cùng sách của Mahy.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "C",
+     "quote": "Bubble Trouble is the Mahy that New Zealand children and their parents know so well",
+     "how": "\"an old favourite\" ứng với truyện có từ 1991 và \"know so well\"; \"many families\" ↔ \"New Zealand children and their parents\"."
+    },
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "Those connections are four or five deep now",
+     "how": "\"generations\" ↔ \"four or five deep\". Tác giả kể mình đọc thập niên 1960, con gái kế nghe thập niên 1970, rồi con, rồi cháu."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Mahy coi trọng người đọc: sách chỉ hoàn thành khi có người đọc.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "C",
+     "quote": "a book is not properly finished, she has often said, until it has been read",
+     "how": "\"Readers are necessary\" ↔ \"a reader brings something important to the book\"; \"complete\" ↔ \"properly finished\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Trò chuyện riêng với Mahy: tò mò, luôn thấy điều lạ.",
+   "answers": [],
+   "note": "Không có câu hỏi nào lấy ý ở đoạn này. Đọc để hiểu tính cách bà, chuẩn bị cho Q40."
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "David Hill thấy tấm biển \"This door is alarmed\" và nghĩ ngay Mahy sẽ thích.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "A",
+     "quote": "His story was a wonderful comment on Mahy’s vision",
+     "how": "\"Illustrating\" thể hiện bằng một câu chuyện nhỏ; \"view of the world\" ↔ \"way of looking at the world\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q40: David Hill cũng là nhà văn nên dễ chọn B (so sánh). Câu chuyện của Hill chỉ để cho thấy cách Mahy nhìn sự vật.",
+  "Q37: năm 1991 là năm truyện ra đời. Bản có tranh mới là bản năm nay, nên phương án A sai.",
+  "Q33: phải đủ cả hai vế, vừa xa lạ vừa bình thường. Phương án B \"everyday\" chỉ đúng một nửa.",
+  "Q39: \"finished\" trong bài nói về cuốn sách được hoàn thành, không phải người đọc bỏ dở sách như phương án A."
+ ]
+}

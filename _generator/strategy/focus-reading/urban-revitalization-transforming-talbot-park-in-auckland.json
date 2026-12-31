@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề nói về việc cải tạo khu Talbot Park ở Auckland. Đoán được bài đi từ tình trạng cũ, kế hoạch sửa đến cách quản lý mới.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–33",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính mỗi đoạn A–G"
+  ],
+  [
+   "34–36",
+   "Matching Features (nối với người)",
+   "Được, dò tên người",
+   "Michael Thompson; Graham Bodman; Stuart Bracey; James Lunday"
+  ],
+  [
+   "37–40",
+   "Summary Completion (tối đa hai từ)",
+   "Được, từ năm 2002",
+   "2002; maximum accommodation; various plans; low; conventional house"
+  ]
+ ],
+ "typesNote": "Có 11 tiêu đề cho 7 đoạn, nên bốn tiêu đề bị thừa: i, vii, x, xi. Q37–39 nằm gọn trong đoạn D.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Khu nhà ở xã hội từng tai tiếng nay đẹp đến mức nhiều người hỏi mua.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "vi",
+     "quote": "“It doesn’t look like social housing,”",
+     "how": "\"social housing community\" ↔ \"state housing\"; \"unexpected high standard\" ứng với việc nó giống nhà ở \"more affluent suburbs\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Thời đầu, hàng xóm ở đây thân thiết và tôn trọng nhau.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "viii",
+     "quote": "Initially, there was a strong sense of a family-friendly community",
+     "how": "\"Closer relationship among neighbors\" ↔ \"a strong sense of a family-friendly community\"; \"original\" ↔ \"Initially\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Từ cuối thập niên 1970, cư dân xa cách nhau, nhà cửa xuống cấp, trộm cắp tăng.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "v",
+     "quote": "a “them and us” mentality developed, and residents interacted with their neighbours less",
+     "how": "\"alienation\" ↔ \"“them and us” mentality\"; \"later\" ↔ \"in the late 1970s\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Kế hoạch năm 2002: mật độ, số nhà, chiến lược trộn kiểu nhà, chi phí.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "iii",
+     "quote": "The Talbot strategy can be summed up as mix, match and manage",
+     "how": "\"Details of plans\" ứng với hàng loạt con số trong \"The master renewal plan\"; \"makeover and upgrade\" ↔ \"the properties needed upgrading\"."
+    },
+    {
+     "q": 37,
+     "ans": "density",
+     "quote": "didn’t take advantage of the maximum accommodation density allowable",
+     "how": "\"did not utilise\" ↔ \"didn’t take advantage of\"; \"allowed\" ↔ \"allowable\"."
+    },
+    {
+     "q": 38,
+     "ans": "architects",
+     "quote": "Mix up the housing with various plans from a mix of architects",
+     "how": "\"the various plans\" ↔ \"various plans\"; \"many … together\" ↔ \"a mix of\"."
+    },
+    {
+     "q": 39,
+     "ans": "cost",
+     "quote": "Inevitably cost comes into the equation",
+     "how": "\"low\" + chỗ trống ↔ \"low-cost homes\"; \"As for the finance\" ứng với câu mở ý về tiền này."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Tiền dành cho công viên và số liệu cho thấy vùng này thu nhập thấp.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "ix",
+     "quote": "if there was any doubt this is a low socio-economic area, the demographics for the surrounding Tamaki area are sobering",
+     "how": "\"a low financial background\" ↔ \"a low socio-economic area\"; \"makeup\" ↔ \"demographics\"; \"Different needs\" ứng với sân chơi, sân bóng rổ, ghế ngồi."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Nhà thiết kế cho gia đình thuộc nhiều nền văn hóa.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "iv",
+     "quote": "“The design is for people with different culture background,”",
+     "how": "\"various ethnic origins\" ↔ \"different culture background\"; \"families\" ↔ \"the 21 large family homes\"."
+    },
+    {
+     "q": 34,
+     "ans": "D",
+     "quote": "“The design is for people with different culture background,” says architect James Lunday",
+     "how": "\"mix-raced cultural background\" ↔ \"different culture background\"."
+    },
+    {
+     "q": 40,
+     "ans": "garden",
+     "quote": "a nice house in its own garden with a bit of space and good indoor-outdoor flow",
+     "how": "\"relatively conventional\" ↔ \"relatively conservative\"; \"its own\" lặp lại ngay trước chỗ trống."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Quan trọng hơn kiến trúc là cách quản lý người thuê: kiểm tra thường xuyên, nội quy, gặp mặt.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "ii",
+     "quote": "probably more important is a new standard of social control",
+     "how": "\"strengthening the supervision\" ↔ \"intensive tenancy management\" và \"frequent inspections\"."
+    },
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "The focus is on frequent inspections, helping tenants to get to know each other and trying to create an environment of respect for neighbours",
+     "how": "\"regulations and social control\" ↔ \"some strict rules\", nêu ngay sau lời của Bodman."
+    },
+    {
+     "q": 36,
+     "ans": "C",
+     "quote": "if you are going to put more people living closer together, you have to actually help them to live closer together",
+     "how": "\"Organising more community’s activities\" ↔ \"organising morning teas and street barbecues\", câu đứng ngay trước lời của Bracey."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q31: tiêu đề i (Financial hardship of community) nghe rất giống. Nửa đầu đoạn E nói về sân chơi và tiện ích cho công viên, nên tiêu đề ix bao được cả hai nửa.",
+  "Q30: tiêu đề xi chỉ nói cấu trúc nhà, trong khi đoạn D còn có mật độ, cách xếp người thuê và chi phí.",
+  "Q35 và Q36: Bodman cũng nhắc tới việc giúp người thuê quen nhau. Ông gắn với kiểm tra và nội quy, còn Bracey là người nói ngay sau phần tiệc trà, tiệc nướng.",
+  "Q34: Michael Thompson cũng là kiến trúc sư nhưng ông nói về nhà giá thấp, không nói về văn hóa."
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề là tên một bản viết tay. Nhìn các dạng câu hỏi thấy có danh sách người nghiên cứu, nên đoán được bài kể nhiều người đã thử giải mã nó.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, dò phần đầu bài",
+   "when … written; Beinecke Library; amateur; 70 symbols"
+  ],
+  [
+   "31–34",
+   "Matching Features (nối ý với người)",
+   "Không, đọc tới người nào xét ý người đó",
+   "words occur; direct access; sane; author"
+  ],
+  [
+   "35–39",
+   "Summary Completion (tối đa hai từ)",
+   "Được, theo tên người",
+   "William Newbold; William Friedman; Landini; Rugg, grille"
+  ],
+  [
+   "40",
+   "Multiple Choice (mục đích bài viết)",
+   "Không, để làm cuối cùng",
+   "main aim"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 7. Khoanh tên người trước vì Q31–39 đều bám theo tên.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Giới thiệu: bản thảo ở Yale, không rõ tuổi và tác giả, chữ như mật mã, Voynich mua năm 1912.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "TRUE",
+     "quote": "240-odd pages of drawings and text of unknown age and authorship",
+     "how": "\"uncertain when … was written\" ↔ \"of unknown age\"."
+    },
+    {
+     "q": 28,
+     "ans": "NOT GIVEN",
+     "quote": "the American book dealer Wilfrid Voynich, who bought the manuscript from a Jesuit college in Italy in 1912",
+     "how": "Bài cho biết Voynich mua nó và nay nó ở Beinecke. Nó đến thư viện bằng cách nào thì không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Từ người tò mò đến chuyên gia đều thử giải; ai cũng xem được nội dung.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "TRUE",
+     "quote": "attracted the attention of everyone from amateur dabblers to top codebreakers",
+     "how": "\"extends beyond\" thể hiện ở \"amateur dabblers\", tức là người nghiệp dư cũng quan tâm."
+    },
+    {
+     "q": 32,
+     "ans": "A",
+     "quote": "But this is one that you can see for yourself",
+     "how": "\"Unlike some other similar objects\" ↔ \"Most other mysteries involve secondhand reports\"; \"gain direct access to\" ↔ \"see for yourself\". Người nói là Dr Gordon Rugg."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Voynich cho rằng tác giả là Roger Bacon; Newbold tưởng đã chứng minh được; nhóm Friedman bắt đầu năm 1944.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "C",
+     "quote": "Voynich’s view that Bacon was the writer appeared to win support from the work of William Newbold",
+     "how": "\"the same person as suggested by Wilfrid Voynich\" ↔ \"Voynich’s view that Bacon was the writer\". Người ủng hộ ý này là Newbold."
+    },
+    {
+     "q": 35,
+     "ans": "microscope",
+     "quote": "the manuscript proved that Bacon had access to a microscope centuries before they were supposedly first invented",
+     "how": "\"look at cells\" ↔ \"observed living cells\"; \"had been able to\" ↔ \"had access to\". Chỗ trống sau \"a\" cần danh từ số ít."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Friedman gặp khó: hơn 70 ký hiệu, một số từ lặp nhiều bất thường.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "FALSE",
+     "quote": "it’s possible to make out more than 70 distinct symbols",
+     "how": "\"just under 70\" trái với \"more than 70\"."
+    },
+    {
+     "q": 31,
+     "ans": "D",
+     "quote": "some words and phrases appeared more often than expected in a standard language, casting doubt on claims that the manuscript concealed a real language",
+     "how": "\"The number of times that some words occur\" ↔ \"appeared more often than expected\"; \"unlikely\" ↔ \"casting doubt on\"; \"an authentic language\" ↔ \"a real language\". Người phát hiện là Friedman."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Friedman kết luận đó là ngôn ngữ nhân tạo và đoán máy tính sẽ giúp đột phá.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "concepts",
+     "quote": "whose words are devised from concepts, rather than linguistics",
+     "how": "\"based on\" ↔ \"devised from\". \"rather than linguistics\" loại luôn từ còn lại."
+    },
+    {
+     "q": 37,
+     "ans": "computer",
+     "quote": "major insights would come from using the device that had already transformed codebreaking: the computer",
+     "how": "\"advances\" ↔ \"major insights\"; \"code breaking\" ↔ \"codebreaking\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Kết quả trái ngược: Landini thấy có từ thật, Zandbergen thấy giống ngôn ngữ nhân tạo.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "spectral analysis",
+     "quote": "using a pattern-detecting method called spectral analysis",
+     "how": "\"a system known as\" ↔ \"method called\"; \"the presence of genuine words\" ↔ \"contains genuine words\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Rugg tạo được văn bản tương tự bằng khung lưới, nên có thể là trò lừa; người khác không đồng ý.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "table",
+     "quote": "a specially constructed grille is used to pick out symbols from a table",
+     "how": "\"select symbols\" ↔ \"pick out symbols\"; \"quickly\" ↔ \"rapidly\"."
+    },
+    {
+     "q": 33,
+     "ans": "E",
+     "quote": "Others, such as Churchill, have suggested that the sheer weirdness of the illustrations and text hint at an author who had lost touch with reality",
+     "how": "\"may not have been entirely sane\" ↔ \"had lost touch with reality\"."
+    },
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "has continued to defy the efforts of world-class experts",
+     "how": "\"numerous attempts to decode\" là sợi chỉ xuyên suốt: Newbold, Friedman, Landini, Zandbergen, Rugg. Chưa ai giải được nên A và B không thể là mục đích."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q34: tên Roger Bacon có trong danh sách. Bacon là người bị cho là tác giả, còn câu hỏi cần người đưa ra ý kiến.",
+  "Q31: Zandbergen cũng nói tới ngôn ngữ nhân tạo, nhưng ông dùng entropy, không đếm số lần từ xuất hiện.",
+  "Q39: Cardano nghĩ ra cách này, Rugg dùng lại. Câu hỏi chỉ cần nơi lấy ký hiệu, đừng ghi tên người.",
+  "Q35–39: tối đa hai từ. \"spectral analysis\" vừa đủ, không thêm \"method\"."
+ ]
+}

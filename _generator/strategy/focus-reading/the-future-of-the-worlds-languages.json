@@ -1,0 +1,188 @@
+{
+ "step1": "Tiêu đề: tương lai của các ngôn ngữ trên thế giới. Đoán được bài nói nhiều ngôn ngữ sắp mất và có người đang tìm cách ghi lại.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Summary Completion (chọn từ A–J)",
+   "Được, ba đoạn đầu",
+   "6,500; Turin, WOLP; provides; oral tradition; written documents"
+  ],
+  [
+   "32–35",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "selecting an area; Thangmi; 1000-page; Nepalese schools"
+  ],
+  [
+   "36–40",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "apostrophe in French; ninth paragraph; prospect; globalisation; community people"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 11. Trong bảng từ, \"education\" bị in hai lần và đều không dùng tới.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Một nửa trong 6.500 ngôn ngữ sắp mất; 95% ngôn ngữ do 5% dân số nói; Turin lập dự án WOLP.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "95 percent of the world's languages are spoken by only five percent of its population",
+     "how": "\"Most of the world's languages\" ↔ \"95 percent\"; \"a minority\" ↔ \"only five percent\"."
+    },
+    {
+     "q": 28,
+     "ans": "J",
+     "quote": "to prevent the language from the brink of extinction",
+     "how": "\"disappearance\" ↔ \"extinction\"; \"prevent\" lặp lại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Dự án cấp tiền để cộng đồng ghi lại văn học truyền miệng.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "C",
+     "quote": "by awarding grants from a £30,000 pot that the project has secured this year",
+     "how": "\"funding\" ↔ \"grants\"; \"provides\" ↔ \"awarding\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Truyền miệng là trung tâm của văn hóa; ít cộng đồng có bản ghi ngôn ngữ của mình.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "B",
+     "quote": "the oral tradition is at the heart of their culture",
+     "how": "\"a great cultural significance\" ↔ \"at the heart of their culture\"."
+    },
+    {
+     "q": 31,
+     "ans": "F",
+     "quote": "Unlike the languages with celebrated written traditions, such as Sanskrit, Hebrew and Ancient Greek, few indigenous communities have recorded their own languages",
+     "how": "\"difference\" ↔ \"Unlike\"; \"celebrated written documents\" ↔ \"celebrated written traditions\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Ý tưởng đến từ tấm bản đồ cắm ghim các ngôn ngữ chưa được ghi.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Turin chọn ngẫu nhiên một chiếc ghim: tộc Thangmi.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "FALSE",
+     "quote": "“Many of the choices anthropologists and linguists who work on these traditional field-work projects are quite random,”",
+     "how": "\"think carefully before selecting\" trái với \"quite random\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Ông viết 1.000 trang ngữ pháp mà không ai dùng được, rồi làm danh sách từ ba thứ tiếng.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "TRUE",
+     "quote": "“I wrote 1,000 pages of grammar in English that nobody could use",
+     "how": "\"inappropriate\" ↔ \"nobody could use\" và \"It simply wasn't going to work as something for the community\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "not only was this language and its culture entirely undocumented, it was known to few outside the tiny community",
+     "how": "Bài nói ít người biết tiếng này. Nó giống hay khác các tiếng khác thì không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Cuốn từ điển nhỏ được bán trong trường; người Thangmi chuyển sang nói tiếng Nepal.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "That small dictionary is still sold in local schools for a modest 20 rupees",
+     "how": "Trường học được nhắc tới, còn việc thiếu nguồn lực dạy ngôn ngữ thì không."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Turin ngạc nhiên vì phần lớn nhà ngôn ngữ học không quan tâm tới ngôn ngữ sắp mất.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "There are more linguists in universities around the world than there are spoken languages-but most of them aren't working on this issue",
+     "how": "\"a limited role\" ứng với việc họ làm luận án về dấu lược tiếng Pháp trong khi \"we still don't know how many languages are spoken\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Tiếng Hebrew hồi sinh cho thấy phục hồi ngôn ngữ là có thể.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "A",
+     "quote": "there are historical examples that point to the possibility that language restoration is no mere academic pipe dream",
+     "how": "\"can survive\" ↔ \"can be resurrected\"; \"Forces driving people to believe\" ↔ \"one of the best proofs\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Nghịch lý toàn cầu hóa: vừa bào mòn vừa cho công cụ để ghi lại.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "B",
+     "quote": "on the one hand globalisation and rapid socio-economic change are the things that are eroding and challenging diversity",
+     "how": "\"both advantages and disadvantages\" ↔ \"on the one hand\" và \"on the other\"; mặt lợi là \"new and very exciting tools\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "Dự án có giới hạn; chính cộng đồng phải giữ tiếng nói của mình.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "They need to be reminded that it's good to speak their own language and I think we can help them do that",
+     "how": "\"has a chance to succeed\" ứng với \"I think we can help\": dự án góp sức được, dù không cứu được mọi ngôn ngữ."
+    },
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "becoming modern doesn't mean you have to lose your language",
+     "how": "\"Keep up with modern society\" ↔ \"becoming modern\"; \"without losing their language\" ↔ \"doesn't mean you have to lose your language\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q38: phương án B bị bác bởi \"was not designed, to keep languages alive\". Người giữ được ngôn ngữ là chính cộng đồng.",
+  "Q39: phương án A chỉ nêu một nửa. Turin gọi đây là \"the globalisation paradox\", nên phải có cả hai mặt.",
+  "Q36: câu chữ phương án A hơi gượng, nên loại trừ sẽ chắc hơn: ông không so phương pháp, và không khuyên cách nghiên cứu tiếng Pháp.",
+  "Q40: phương án D trộn hai ý. \"The race\" và \"realistic\" nói về dự án của Turin, không phải lời khuyên cho cộng đồng."
+ ]
+}

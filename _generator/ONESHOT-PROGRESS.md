@@ -29,7 +29,7 @@ Guide mới nằm ở `_generator/strategy/<topic>/<slug>.json`, `study.mjs` đ�
 | education | 8/8 | xong |
 | environment-p1 | 15/15 | xong |
 | environment-p2 | 24/24 | xong |
-| focus-reading | 22/36 | robert-louis-stevenson, the-new-zealand-writer-margaret-mahy, rights-for-apes, some-views-on-the-use-of-headphones, what-makes-a-musical-expert, the-voynich-manuscript, when-people-are-deaf-to-music, the-tuatara-past-and-future, science-and-filmmaking, what-is-social-history, urban-revitalization-transforming-talbot-park-in-auckland, the-history-of-pencil, what-do-babies-know, the-future-of-the-worlds-languages |
+| focus-reading | 32/36 | what-makes-a-musical-expert, when-people-are-deaf-to-music, what-is-social-history, what-do-babies-know |
 | food-health-p3 | 6/6 | xong |
 | history-p1 | 9/9 | xong |
 | languages | 5/5 | xong |

@@ -1,0 +1,145 @@
+{
+ "step1": "Tiêu đề và dòng giới thiệu nói về giới khoa học làm việc với giới làm phim nhờ CGI. Đoán được bài kể một nghiên cứu cụ thể giúp hình ảnh máy tính trông thật hơn.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "2004 Oscar; close-ups; translucent; subsurface scattering; published"
+  ],
+  [
+   "32–36",
+   "Summary Completion (tối đa hai từ)",
+   "Được, từ đoạn 3",
+   "After winning the Oscar; medical science; three-dimensional"
+  ],
+  [
+   "37–40",
+   "Short Answer (tối đa ba từ)",
+   "Được, nằm rải trong cả bài",
+   "early CGI; mathematical concepts; close-ups; two types of reflection"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 4. Bài chỉ có bốn đoạn dài, mỗi đoạn chốt được vài câu thuộc các dạng khác nhau.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Nhóm của Steve Marschner ở Stanford nhận Oscar năm 2004; CGI cũ kém thuyết phục khi quay cận cảnh.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "NOT GIVEN",
+     "quote": "In 2004 a notable event took place: the academic world met the cinematographic world",
+     "how": "Bài gọi đây là sự kiện đáng chú ý. Trước đó đã có Oscar nào cho CGI chưa thì không nói."
+    },
+    {
+     "q": 28,
+     "ans": "TRUE",
+     "quote": "this effect only works well if the modified actors are not shown in extreme close-up shots",
+     "how": "\"most effective\" ↔ \"works well\"; \"rather than close-ups\" ↔ \"not shown in extreme close-up shots\"."
+    },
+    {
+     "q": 29,
+     "ans": "NOT GIVEN",
+     "quote": "They identified that one of the key problems in making believable computer-generated characters is that CGI often treats skin as opaque",
+     "how": "Nhóm chỉ ra lỗi của CGI. Ai là người đầu tiên biết da người cho ánh sáng đi qua thì bài không nói."
+    },
+    {
+     "q": 37,
+     "ans": "opaque and flat",
+     "quote": "CGI often treats skin as opaque and flat (two-dimensional), whereas real skin is translucent",
+     "how": "\"incorrectly assume\" ứng với \"treats … as\", rồi \"whereas real skin is\" cho thấy giả định đó sai."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Hệ thống mới bắt chước độ trong của da; toán học lấy từ vật lý thiên văn; các hãng lớn đều dùng.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "astrophysics",
+     "quote": "based on mathematical concepts that date back decades to their use in astrophysics",
+     "how": "\"original mathematical concepts\" ↔ \"mathematical concepts that date back decades\"."
+    },
+    {
+     "q": 30,
+     "ans": "FALSE",
+     "quote": "based on mathematical concepts that date back decades to their use in astrophysics",
+     "how": "\"originally developed for filmmaking\" trái với \"their use in astrophysics\"."
+    },
+    {
+     "q": 31,
+     "ans": "FALSE",
+     "quote": "within two years of their research being published, every major visual effects company had adopted it",
+     "how": "\"before the research was officially published\" trái với \"within two years of their research being published\", tức là sau khi công bố."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Sau giải thưởng, nhóm nghiên cứu cách da và vải phản chiếu ánh sáng, dùng kỹ thuật chụp y khoa.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "reflection",
+     "quote": "the fine details of light reflection still were not reproduced convincingly",
+     "how": "Chỗ trống đứng sau \"light\" ↔ \"light reflection\"; \"After winning the Oscar\" ↔ \"Even after receiving their award\"."
+    },
+    {
+     "q": 39,
+     "ans": "light reflection",
+     "quote": "believing that the fine details of light reflection still were not reproduced convincingly",
+     "how": "\"visual problem\" ↔ \"not reproduced convincingly\"; \"after winning the Oscar\" ↔ \"Even after receiving their award\"."
+    },
+    {
+     "q": 33,
+     "ans": "computerized tomography",
+     "quote": "Marschner's team used computerized tomography, a medical imaging technique",
+     "how": "\"employed\" ↔ \"used\"; \"a method from medical science\" ↔ \"a medical imaging technique\"."
+    },
+    {
+     "q": 34,
+     "ans": "radiation",
+     "quote": "Like traditional X-rays, it uses radiation",
+     "how": "\"uses\" lặp lại; \"composite images from various angles\" ↔ \"combines images taken from multiple angles\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Ảnh ba chiều giúp viết thuật toán mới, mô phỏng hai kiểu phản chiếu.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "three-dimensional map",
+     "quote": "a highly detailed, three-dimensional map of the microstructure of various materials",
+     "how": "\"material structures\" ↔ \"the microstructure of various materials\". Đề đã có \"detailed\" nên không chép lại từ này."
+    },
+    {
+     "q": 36,
+     "ans": "algorithms",
+     "quote": "the researchers could develop new algorithms that accurately simulate how light interacts with",
+     "how": "\"created\" ↔ \"develop\"; \"simulate the interaction of light\" ↔ \"simulate how light interacts\"."
+    },
+    {
+     "q": 40,
+     "ans": "specular and diffuse",
+     "quote": "Their subsequent work focused on replicating the phenomenon of specular reflection, where light glints off individual fibers or skin oils, and diffuse reflection",
+     "how": "\"later work\" ↔ \"subsequent work\". Đề hỏi hai loại nên phải ghi đủ hai tính từ trong giới hạn ba từ."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q27 và Q29: chữ \"the first\" trong câu hỏi cần bằng chứng về thứ tự. Bài khen thành tựu nhưng không xếp ai là người đầu tiên.",
+  "Q31: bài có mốc \"two years\" và \"published\". Đọc kỹ xem việc dùng xảy ra trước hay sau khi công bố.",
+  "Q35: chỗ trống tối đa hai từ. \"three-dimensional\" có gạch nối tính là một từ nên \"three-dimensional map\" vừa đủ."
+ ]
+}

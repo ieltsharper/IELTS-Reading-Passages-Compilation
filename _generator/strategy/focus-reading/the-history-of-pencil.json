@@ -1,0 +1,146 @@
+{
+ "step1": "Tiêu đề: lịch sử cây bút chì. Đoán được bài đi theo thời gian, từ lúc tìm ra than chì đến công dụng ngày nay.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–7",
+   "Sentence Completion (một từ)",
+   "Được, theo thứ tự bài",
+   "Borrowdale; dirty; sign; Britain; animal skin; harder; Russian astronauts"
+  ],
+  [
+   "8–13",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo tên nước",
+   "Italy; Germany; harder; Britain; American astronauts; future"
+  ]
+ ],
+ "typesNote": "Mỗi chỗ trống chỉ được một từ. Hai dạng bài chạy song song từ đoạn A tới F, nên đọc một đoạn rồi xét cả hai.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Than chì được tìm thấy ở Borrowdale năm 1564 dưới gốc cây bị sét đánh, dùng để đánh dấu cừu.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "tree",
+     "quote": "the black substance spotted at the root of the unlucky tree",
+     "how": "\"found under\" ↔ \"spotted at the root of\"; \"Graphite\" ↔ \"the black substance\"."
+    },
+    {
+     "q": 2,
+     "ans": "soft",
+     "quote": "It was soft, thus left marks everywhere",
+     "how": "\"dirty to use\" ↔ \"left marks everywhere\"; \"because\" ↔ \"thus\"."
+    },
+    {
+     "q": 3,
+     "ans": "sheep",
+     "quote": "It was soon put to use by locals in marking their sheep for ownership and calculation",
+     "how": "\"sign\" ↔ \"marking\"; \"used\" ↔ \"put to use\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Anh có mỏ than chì, nhưng bút chì đầu tiên ra đời ở Ý, rồi người Đức cải tiến.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "mines",
+     "quote": "Britain turns out to be major country where mines of graphite can be detected and developed",
+     "how": "\"found\" ↔ \"detected\". Tiếng Anh viết \"graphite mines\" thay cho \"mines of graphite\"."
+    },
+    {
+     "q": 5,
+     "ans": "string",
+     "quote": "graphite sticks were initially wrapped in string or sheepskin for stability",
+     "how": "\"animal skin\" ↔ \"sheepskin\", nên từ còn lại là \"string\"; \"first\" ↔ \"initially\"."
+    },
+    {
+     "q": 8,
+     "ans": "TRUE",
+     "quote": "becoming perhaps the very first pencil in the world",
+     "how": "\"probably\" ↔ \"perhaps\"; \"Italy\" ứng với \"In Italy\" ở đầu câu đó."
+    },
+    {
+     "q": 9,
+     "ans": "NOT GIVEN",
+     "quote": "two wooden halves were carved, a graphite stick inserted, and the halves then glued together",
+     "how": "Bài nói cách người Đức ghép hai nửa gỗ. Họ dùng mấy loại gỗ thì không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Ruột bút là than chì trộn đất sét; càng nhiều đất sét càng cứng; thang H và B.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "clay",
+     "quote": "The more clay you put in, the higher hardness the core has",
+     "how": "\"added\" ↔ \"put in\"; \"to make it harder\" ↔ \"the higher hardness\"."
+    },
+    {
+     "q": 10,
+     "ans": "FALSE",
+     "quote": "the amount of clay content added to the graphite depends on the intended pencil hardness",
+     "how": "Thứ làm bút cứng là đất sét. Câu hỏi gán việc đó cho \"Graphite\", mà than chì thì mềm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Bút chì vẫn được sản xuất ở Anh; than chì còn dùng làm khuôn đạn đại bác.",
+   "answers": [
+    {
+     "q": 11,
+     "ans": "FALSE",
+     "quote": "In England, pencils continue to be made from whole sawn graphite",
+     "how": "\"not produced any more\" trái với \"continue to be made\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Phi hành gia Nga dùng bút sáp, phi hành gia Mỹ dùng bút chì kim.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "grease",
+     "quote": "astronauts in Russia used grease pencils",
+     "how": "\"Russian astronauts\" ↔ \"astronauts in Russia\"; \"preferred\" ↔ \"that Russians favored\"."
+    },
+    {
+     "q": 12,
+     "ans": "FALSE",
+     "quote": "their counterparts in the United States used pencils in the outer space before real zero gravity pencil was invented",
+     "how": "\"did not use pencils\" trái với \"used pencils in the outer space\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Dù thời đại số, bút chì vẫn được nhiều người dùng tiếp.",
+   "answers": [
+    {
+     "q": 13,
+     "ans": "FALSE",
+     "quote": "A spectrum of users are likely to continue to use it into the future",
+     "how": "\"unlikely\" trái với \"likely to continue\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q12: câu mở đầu đoạn E dài và có vẻ nói Mỹ không dùng bút chì, nhưng cuối câu là \"is in fact a fiction\". Đọc hết câu mới hiểu.",
+  "Q13: \"the prospect of pencils seems bleak\" bị phủ nhận ngay sau đó bằng \"In reality, it does not\".",
+  "Q3: \"sign\" ở đây là đánh dấu, không phải ký tên.",
+  "Q10: trong câu của Q6, chất làm cứng là clay. Hai câu này dùng chung một bằng chứng."
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: tuatara (bò sát cổ của New Zealand), quá khứ và tương lai. Đoán được bài kể lịch sử nghiên cứu loài này rồi bàn việc bảo tồn sắp tới.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Multiple Choice",
+   "Được, theo năm và tên người",
+   "1769; Albert Gunther; Ian Crook; Richard Holdaway"
+  ],
+  [
+   "32–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "Holdaway’s theory; destroy … rats; Crook; numbers"
+  ],
+  [
+   "36–40",
+   "Summary Completion (chọn từ A–H)",
+   "Được, hai đoạn cuối",
+   "most important result; mainland rivers; similarities; our generation"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 8. Các nhà khoa học xuất hiện theo thời gian: Gunther, Crook, Holdaway.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Người New Zealand gắn bó với tuatara và chấp nhận phải chủ động bảo tồn.",
+   "answers": [],
+   "note": "Không chốt câu nào, chỉ giới thiệu con vật."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Người châu Âu đến năm 1769 không để ý tuatara; Gunther biết nó sẽ tuyệt chủng nhưng coi đó là chuyện tự nhiên.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "The naturalists who came with the explorers disregarded the tuatara, though it is improbable none were seen",
+     "how": "\"had no interest in\" ↔ \"disregarded\"."
+    },
+    {
+     "q": 28,
+     "ans": "B",
+     "quote": "He and his contemporaries were products of their age, strongly influenced by Charles Darwin's theory",
+     "how": "\"typical of his generation of scientists\" ↔ \"He and his contemporaries were products of their age\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Gunther biết chuột ăn tuatara nhưng không biết có hai loài chuột đến vào hai thời điểm.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "B",
+     "quote": "Gunther failed to recognise the distinction, believing all rats to be a relatively recent introduction",
+     "how": "\"one species of rat\" suy từ \"what he did not realise was that New Zealand has two species of rat\": ông tưởng chỉ có một."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Crook: nơi có chuột thì tuatara không sống nổi; nơi còn cả hai chỉ là đang tuyệt chủng dần.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "D",
+     "quote": "This should not be seen, however, as evidence that tuatara and kiore can coexist",
+     "how": "\"cannot live together\" ↔ \"should not be seen … as evidence that tuatara and kiore can coexist\"; với chuột tàu thì \"Tuatara never survived\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Holdaway: chuột kiore đến trước khi người định cư khoảng một nghìn năm và đã diệt rất nhiều loài.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "D",
+     "quote": "tuatara and many other species were already rare or extinct when permanent human inhabitants—the Maori—arrived around 1300",
+     "how": "\"Rats caused extinctions\" ↔ \"the rats were agents of ecological warfare\"; \"before any humans settled\" ↔ \"already rare or extinct when permanent human inhabitants\"."
+    },
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "This hypothesis is still being debated, but the evidence continues to accumulate in its favour",
+     "how": "\"has not been proved\" ↔ \"still being debated\"; \"research supports\" ↔ \"evidence continues to accumulate in its favour\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Từ khoảng 1980 đã diệt sạch chuột được; thả tuatara lên đảo mới; số lượng bắt đầu tăng.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "YES",
+     "quote": "Eradication of rats from any given environment was believed to be virtually impossible until about 1980, but since then has become routine",
+     "how": "\"totally destroy\" ↔ \"Eradication\"; \"Nowadays, it is possible\" ↔ \"since then has become routine\"; \"small island\" ↔ \"newly rat-free offshore islands\"."
+    },
+    {
+     "q": 34,
+     "ans": "NOT GIVEN",
+     "quote": "Conservation practice has changed dramatically since Crook's findings were published in 1973",
+     "how": "Bài nói nghiên cứu của Crook dẫn tới thay đổi. Ông có phải người đầu tiên nghĩ tới đảo làm nơi trú ẩn hay không thì không nói."
+    },
+    {
+     "q": 35,
+     "ans": "NO",
+     "quote": "for the first time in 1800 years the decline has been reversed",
+     "how": "\"continuing to fall\" trái với \"the decline has been reversed\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Điều quan trọng nhất là dám nghĩ xa hơn: dọn loài ngoại lai khỏi đất liền, kể cả cá hồi trong sông.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "B",
+     "quote": "the truly significant outcome of this research is that it liberates the imagination",
+     "how": "\"most important result\" ↔ \"the truly significant outcome\"; \"frees\" ↔ \"liberates\"."
+    },
+    {
+     "q": 37,
+     "ans": "G",
+     "quote": "we can once again establish those species of indigenous fish that used to live in our rivers",
+     "how": "\"reintroducing\" ↔ \"once again establish\"; \"native fish\" ↔ \"indigenous fish\"."
+    },
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "trout have replaced a whole native fauna in our waterways, just as rats replaced tuatara on the mainland",
+     "how": "\"similarities between rats and trout\" ↔ \"just as rats replaced tuatara\"; bài còn gọi cá hồi là \"surrogate rats\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Kết: bảo tồn là hình dung và tạo ra tương lai mình muốn cho con cháu.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "F",
+     "quote": "in the future we may no longer accept a mainland devoid of the biological wonders of our past such as tuatara",
+     "how": "\"restoration\" ứng với việc đưa các loài đã mất trở lại, vì không còn chấp nhận đất liền \"devoid of the biological wonders\"."
+    },
+    {
+     "q": 40,
+     "ans": "H",
+     "quote": "Just as we now no longer tolerate extinction",
+     "how": "\"refuses to accept\" ↔ \"no longer tolerate\"; \"our generation\" ↔ \"we now\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q28: phương án A dựa vào chữ \"valuable\". Bài nói quý về mặt giải phẫu, không nói giá tiền.",
+  "Q30: phương án A thiếu điều kiện. Tuatara chỉ sống tốt trên đảo không có chuột.",
+  "Q35: tuatara vẫn ít hơn xưa rất nhiều (\"a fraction of what they once were\") nhưng đang tăng lại. Ít và đang giảm là hai chuyện khác nhau.",
+  "Q37: C (indigenous plants) có đúng chữ \"indigenous\" trong bài, nhưng câu đang nói về sông nên phải là cá."
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề và dòng giới thiệu cho biết bài gom nhiều ý kiến về việc đeo tai nghe, lợi và hại đều có. Khi đọc, để ý khoa học nói gì và tác giả nghiêng về đâu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "surveys; silence; blood pressure; Nathaniel Baldwin; writing"
+  ],
+  [
+   "32–36",
+   "Multiple Choice",
+   "Được, theo cụm riêng",
+   "service economy; early music; personal independence; Jonah Lehrer"
+  ],
+  [
+   "37–40",
+   "Summary Completion (chọn từ A–I)",
+   "Được, theo tên Dr Michael Bull",
+   "public spaces; centre of cities; isolate; interrupted"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 8. Cả bốn câu Q37–40 nằm trong đoạn 7.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Nhiều nhân viên trẻ đeo tai nghe và tin rằng nhạc giúp mình làm tốt hơn.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "NOT GIVEN",
+     "quote": "nearly all of them think it makes them better at their jobs",
+     "how": "Khảo sát ở đây ghi lại niềm tin có sẵn của người trẻ. Bài không nói họ tin vì đọc khảo sát."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Các nhà khoa học nói ngược lại: nhạc làm giảm trí nhớ và khả năng tập trung.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "YES",
+     "quote": "As silence has the best overall performance, it would still be advisable that people work in silence",
+     "how": "\"the desirability of working in silence\" ↔ \"it would still be advisable that people work in silence\". Nghiên cứu ở Đài Loan và \"other research\" đều cho cùng kết quả là nhạc gây hại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Vì sao vẫn đeo: việc văn phòng cần tập trung, phòng mở ồn ào, nhạc giúp thư giãn.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "A",
+     "quote": "jobs in offices that require higher levels of concentration, reflection and creativity",
+     "how": "\"mentally demanding\" ↔ \"require higher levels of concentration, reflection and creativity\"."
+    },
+    {
+     "q": 29,
+     "ans": "NOT GIVEN",
+     "quote": "may even moderately reduce blood pressure, heart rate and anxiety",
+     "how": "Bài nói nhạc có thể hạ huyết áp. Không có bác sĩ nào khuyên đeo tai nghe để chữa."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Lịch sử tai nghe: Nathaniel Baldwin làm trong bếp nhà mình rồi gửi thư cho Hải quân Mỹ.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "NO",
+     "quote": "an eccentric inventor and repairman named Nathaniel Baldwin",
+     "how": "\"a respected government researcher\" trái với \"an eccentric inventor and repairman\", người tự làm \"in his kitchen\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Trước nay âm nhạc gắn kết cộng đồng; tai nghe biến nó thành việc riêng tư, như chữ viết đã làm với ngôn ngữ.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "C",
+     "quote": "evidence of musical notation dates back to Sumeria, 3,500 years ago",
+     "how": "Bằng chứng khảo cổ đi kèm câu \"to serve as a technology of social bonding\" để cho thấy âm nhạc đã quan trọng với con người từ rất lâu. \"lending support\" ở đây là vai trò của ví dụ."
+    },
+    {
+     "q": 34,
+     "ans": "D",
+     "quote": "a radical departure from music’s social purpose in history",
+     "how": "\"changed\" ↔ \"a radical departure from\"; \"the traditional role of music in society\" ↔ \"music’s social purpose in history\"."
+    },
+    {
+     "q": 31,
+     "ans": "YES",
+     "quote": "headphones have done what writing and literacy did for language - they made music private",
+     "how": "\"comparable to the effect of the invention of writing\" ↔ \"have done what writing and literacy did for language\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Marche: người Mỹ, và con người nói chung, dùng tiền để mua sự độc lập riêng tư.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "wealth can buy - and modern technology can deliver - personal independence",
+     "how": "\"can be purchased\" ↔ \"wealth can buy\". Tác giả đồng ý vì viết \"Marche is right\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Dr Michael Bull: tai nghe thay đổi cách ta sống trong không gian công cộng, tạo lá chắn và phép lịch sự riêng.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "B",
+     "quote": "personal music devices change how we relate to public spaces",
+     "how": "\"relationship\" ↔ \"how we relate to\"; \"has changed\" ↔ \"change\"."
+    },
+    {
+     "q": 38,
+     "ans": "E",
+     "quote": "more people are moving from the edges of cities to live in urban centers",
+     "how": "\"suburbs\" ↔ \"the edges of cities\"; \"the centre of cities\" ↔ \"urban centers\"."
+    },
+    {
+     "q": 39,
+     "ans": "G",
+     "quote": "Headphones create shields for wearers, separating them from other people and their surroundings",
+     "how": "\"barriers\" ↔ \"shields\"; \"isolate people from fellow citizens and from their environment\" ↔ \"separating them from other people and their surroundings\"."
+    },
+    {
+     "q": 40,
+     "ans": "A",
+     "quote": "We assume that people wearing them are busy and we should respect their privacy",
+     "how": "\"courtesy\" ↔ \"good manners\"; \"occupied in some way\" ↔ \"busy\"; \"should not be interrupted\" ↔ \"Do not disturb\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Tác giả kết: nhạc giúp thư giãn, nghĩ vào bên trong và nghe được chính mình.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "When our minds are at ease, we’re more likely to direct the spotlight of attention inward",
+     "how": "Câu trích của Lehrer đứng ngay sau ý của tác giả \"music causes people to relax and reflect and pause\" và được nối tiếp bằng \"helping us listen to ourselves\". Cả ba cùng một hướng."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q28: đoạn 1 có khảo sát nói nhạc tốt, dễ khiến em chọn NO. Đó là cảm nhận của nhân viên, còn \"studies\" là nghiên cứu ở đoạn 2.",
+  "Q38: có \"cities\" nên dễ chọn D (countryside). Rìa thành phố là ngoại ô, vẫn thuộc thành phố.",
+  "Q39: C, G và H gần nghĩa nhau. \"obstacles\" là vật cản đường đi, còn ở đây là lớp chắn che cho người đeo nên chọn \"barriers\".",
+  "Q35: phương án A sai vì bài viết rõ \"Americans are not alone in their desire\"."
+ ]
+}

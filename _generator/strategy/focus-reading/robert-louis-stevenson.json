@@ -1,0 +1,152 @@
+{
+ "step1": "Tiêu đề là tên một nhà văn, dòng giới thiệu nhắc hai tác phẩm nổi tiếng của ông. Đoán được bài bàn về sự nghiệp và cách người đời đánh giá ông, nên khi đọc phải tách rõ ý của tác giả bài viết với ý của các nhà phê bình.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Multiple Choice",
+   "Được, câu hỏi đi theo thứ tự bài",
+   "Balfour, Crouch; second paragraph; adventure story; Scotland; lifestyle"
+  ],
+  [
+   "32–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo tên riêng",
+   "Oscar Wilde; Galsworthy, Hardy; Chesterton"
+  ],
+  [
+   "36–40",
+   "Summary Completion (chọn từ A–I)",
+   "Được, theo tên riêng",
+   "Sir Walter Scott; Shostakovich, Prokofiev; tragedy; expression"
+  ]
+ ],
+ "typesNote": "Q32–35 nằm trọn trong đoạn D, Q36–40 nằm trọn trong đoạn E. Biết vậy thì chỉ cần đọc kỹ từng đoạn một lần.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Sau khi mất, Stevenson được gia đình và người viết tiểu sử thần thánh hóa; đến thập niên 1920 thì bị phê bình nặng.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "Crouch absurdly overstated Stevenson’s significance by placing him in the same company as those most revered names in English literature",
+     "how": "\"elevated … above his true status\" ↔ \"absurdly overstated Stevenson’s significance\". Balfour cũng nằm trong nhóm biến ông thành \"a writer of almost religious importance\". Hai người cùng nâng ông lên quá mức, và chữ \"absurdly\", \"nonsense\" là ý của tác giả bài viết."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Lý do thứ nhất khiến ông bị đánh giá thấp: bị chê chỉ giỏi chơi chữ, thiếu chiều sâu.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "C",
+     "quote": "juggling words very prettily to strike effects which overawed an ignorant public, and served to distract from the inadequacy of his ideas",
+     "how": "\"his style\" ↔ \"juggling words very prettily\"; \"covered up\" ↔ \"served to distract from\"; \"faults\" ↔ \"the inadequacy of his ideas\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Các lý do còn lại: định kiến với truyện phiêu lưu, quan điểm bảo thủ khác truyền thống Scotland, cuộc đời ly kỳ lấn át tác phẩm.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "B",
+     "quote": "The absurdity of this becomes apparent when we think of writers like Joseph Conrad and Graham Greene",
+     "how": "\"moral\" ↔ \"deep moral seriousness\". Tác giả gọi việc coi thường truyện phiêu lưu là vô lý và lấy Conrad, Greene làm bằng chứng, tức là nhà văn dùng thể loại này để nói chuyện đạo đức được."
+    },
+    {
+     "q": 30,
+     "ans": "A",
+     "quote": "his conservatism so often collides with the strong radical tradition in Scotland",
+     "how": "\"contrasted with\" ↔ \"collides with\"; \"those of many Scots\" ↔ \"the strong radical tradition in Scotland\"."
+    },
+    {
+     "q": 31,
+     "ans": "C",
+     "quote": "tended to make his own life a greater story than any he could devise",
+     "how": "\"lifestyle\" ↔ \"the high adventure of Stevenson’s own lifestyle\"; \"attracted more attention than his books\" ↔ \"has sometimes obscured his output\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Ảnh hưởng của Stevenson lên các nhà văn khác: Wilde, Shaw, Galsworthy, Chesterton.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "he declared that Stevenson would have produced better work if he had lived in London rather than Samoa",
+     "how": "\"admired\" ↔ \"deeply influenced by Stevenson\"; \"could have written something better\" ↔ \"would have produced better work\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "The writer and poet Oscar Wilde was deeply influenced by Stevenson",
+     "how": "Bài chỉ nói Wilde chịu ảnh hưởng. Không có câu nào cho biết Stevenson khuyên Wilde cầm bút hay Wilde bắt đầu viết khi nào."
+    },
+    {
+     "q": 34,
+     "ans": "NO",
+     "quote": "the superiority of Stevenson over the novelist Hardy was that Stevenson was all life and Hardy all death",
+     "how": "Câu hỏi nói Galsworthy trọng Hardy hơn. Bài viết \"the superiority of Stevenson over the novelist Hardy\", tức là ông xếp Stevenson trên Hardy. Hai ý ngược nhau."
+    },
+    {
+     "q": 35,
+     "ans": "YES",
+     "quote": "The influence on the novelist Chesterton would also repay detailed study",
+     "how": "\"More research is needed\" ↔ \"would also repay detailed study\" (đáng bỏ công nghiên cứu kỹ)."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "So sánh Stevenson với Walter Scott: Scott hơn về kỹ thuật và chiều sâu bi kịch, Stevenson hơn về tài năng bẩm sinh, cách kể chuyện và hiểu tâm lý.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "F",
+     "quote": "in terms of craftsmanship, precision and the ability to minutely regulate language to create the desired effect, Scott takes the prize",
+     "how": "\"technical control\" ↔ \"craftsmanship, precision and the ability to minutely regulate language\"; \"Scott had greater\" ↔ \"Scott takes the prize\"."
+    },
+    {
+     "q": 37,
+     "ans": "A",
+     "quote": "this is not the same thing at all as inherent talent",
+     "how": "\"natural ability\" ↔ \"inherent talent\", được nhắc lại bằng \"intrinsic genius\". Prokofiev hơn về thiên tài, và \"so it seems to be with Scott and Stevenson\" cho thấy Stevenson ở vế này."
+    },
+    {
+     "q": 38,
+     "ans": "H",
+     "quote": "Scott’s detailed style does permit his stories to explore levels of tragedy that are beyond Stevenson’s reach",
+     "how": "\"depth\" ↔ \"levels of tragedy that are beyond Stevenson’s reach\"; \"old-fashioned\" ↔ \"the musty smell of the museum\"."
+    },
+    {
+     "q": 39,
+     "ans": "G",
+     "quote": "Stevenson’s skill with plotting and narrative give his books a timeless quality, so that they still live today",
+     "how": "\"story telling\" ↔ \"plotting and narrative\"; \"still popular\" ↔ \"they still live today\"."
+    },
+    {
+     "q": 40,
+     "ans": "I",
+     "quote": "Stevenson was also the shrewder judge of behaviour and psychology",
+     "how": "\"human nature\" ↔ \"behaviour and psychology\"; \"widespread use of an expression\" ↔ \"has entered common English usage\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q28: phương án D nghe giống \"lacked moral depth\". Bài chê ông thiếu chiều sâu, còn D nói đạo đức trong truyện bị chê, đó là hai chuyện khác nhau.",
+  "Q29: phương án A đảo ngược bài. Bài nói người ta chấp nhận phim phiêu lưu nói về đạo đức nhưng không chấp nhận ở sách.",
+  "Q33: \"influenced\" không có nghĩa là \"encouraged to start\". Đừng suy thêm một bước.",
+  "Q36 và Q37: Scott và Stevenson, Shostakovich và Prokofiev xếp theo đúng thứ tự \"former\" và \"latter\". Đọc nhầm thứ tự là đổi chỗ hai đáp án F và A."
+ ]
+}

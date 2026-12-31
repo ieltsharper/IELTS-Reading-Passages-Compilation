@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề nói về quyền cho vượn lớn, dòng giới thiệu cho biết đây là một chiến dịch gây tranh cãi. Bài sẽ có nhiều tên người với nhiều phe, nên mỗi khi gặp tên mới hãy ghi nhanh người đó ủng hộ hay phản đối.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Summary Completion (chọn từ A–J)",
+   "Được, nằm ở đoạn 1 và 2",
+   "not go far enough; One country introduced; go-ahead from the state; researchers"
+  ],
+  [
+   "32–36",
+   "Multiple Choice",
+   "Được, theo tên người",
+   "Stumpe, layman’s terms; Singer; Francione; de Waal"
+  ],
+  [
+   "37–40",
+   "YES / NO / NOT GIVEN",
+   "Được, dò theo cụm riêng",
+   "animals in captivity; de Waal; in the wild; Western countries"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 7.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Có phong trào đòi quyền cho vượn lớn; người thì chê quá đà, người thì chê chưa đủ.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "J",
+     "quote": "the proposal is not radical enough and should be extended to other intelligent social animals such as elephants and dolphins",
+     "how": "\"does not go far enough\" ↔ \"not radical enough\"; \"include\" ↔ \"be extended to\"; \"other species … judged to demonstrate understanding\" ↔ \"other intelligent social animals\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "New Zealand có luật bảo vệ vượn, nhưng GAP nói vẫn chưa đủ vì vượn chỉ được coi là tài sản.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "D",
+     "quote": "New Zealand considered the possibility of extending human rights to great apes in 1999 as part of its new animal welfare bill",
+     "how": "\"One country\" ↔ \"New Zealand\"; \"regulations\" ↔ \"animal welfare bill\". Cuối đoạn bài gọi thẳng là \"these regulations\"."
+    },
+    {
+     "q": 29,
+     "ans": "F",
+     "quote": "Testing or teaching involving apes now requires government approval",
+     "how": "\"research\" ↔ \"Testing or teaching\"; \"the official go-ahead from the state\" ↔ \"government approval\"."
+    },
+    {
+     "q": 30,
+     "ans": "B",
+     "quote": "must demonstrate that any likely benefits are not outweighed by harm to the individual animal",
+     "how": "\"prove\" ↔ \"demonstrate\"; \"advances\" ↔ \"benefits\"; \"at the expense of the animal’s well-being\" ↔ \"harm to the individual animal\"."
+    },
+    {
+     "q": 31,
+     "ans": "C",
+     "quote": "only studies that increase our understanding of these species",
+     "how": "\"acquisition of further knowledge\" ↔ \"increase our understanding\"; \"projects\" ↔ \"studies\"."
+    },
+    {
+     "q": 37,
+     "ans": "NOT GIVEN",
+     "quote": "they still allow people who own great apes to lawfully neglect their needs",
+     "how": "Bài có nói vượn nuôi nhốt chưa được bảo vệ đủ. Không có so sánh nào giữa con quý và con thường."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Vì sao bị phản đối: Stumpe cho là do từ ngữ, Singer cho là do con người muốn tách mình khỏi động vật.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "C",
+     "quote": "when we talk about rights, it really just means protection in layman’s terms",
+     "how": "\"inflated terminology\" ↔ \"terms like ‘rights’ and ‘personhood’\"; \"unnecessary\" thể hiện ở \"it really just means protection\": nói đơn giản là bảo vệ thì đỡ làm người ta sợ."
+    },
+    {
+     "q": 33,
+     "ans": "D",
+     "quote": "It’s that gulf between humans and animals that people want to maintain",
+     "how": "\"see themselves as separate from animals\" ↔ \"that gulf between humans and animals\"; \"the root of the problem\" ↔ \"therein lies the problem\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Phe phản đối lo không biết dừng ở đâu; Singer vẫn cho rằng nên bước bước đầu tiên.",
+   "answers": [],
+   "note": "Không chốt câu nào. Steve Jones là người phản đối duy nhất được nêu tên, đọc để hiểu mạch."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Francione chỉ đòi một quyền: không bị coi là tài sản. Tác giả thấy ý này quá xa với nhiều người.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "A",
+     "quote": "it would bring an end to captive animals altogether",
+     "how": "\"could not be kept in cages\" ↔ \"an end to captive animals altogether\"; \"sentient animals\" ↔ \"all sentient beings\"."
+    },
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "Francione’s approach is certainly several steps too far for many people",
+     "how": "\"doubtful of its chances of being generally accepted\" ↔ \"several steps too far for many people\". Đây là câu bình luận của chính tác giả."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "De Waal: quyền chỉ dành cho ai gánh được trách nhiệm; nên bàn về nghĩa vụ của con người.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "the emphasis should be on the obligations humans have towards other animals, both for their care and for their conservation",
+     "how": "\"focusing on\" ↔ \"the emphasis should be on\"; \"the way people look after animals\" ↔ \"the obligations humans have towards other animals … for their care\"."
+    },
+    {
+     "q": 38,
+     "ans": "NO",
+     "quote": "The concept of rights applies only to those capable of carrying responsibilities within our society",
+     "how": "Câu hỏi nói de Waal thấy cần trao quyền. Ông nói ngược lại: quyền chỉ áp dụng cho ai gánh được trách nhiệm, và ông nằm trong nhóm \"not convinced that giving them human rights is the best way\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Redmond: áp dụng cho vượn hoang dã có thể tăng mức phạt; ít nhất cũng giảm nhu cầu bắt vượn đem bán.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "NOT GIVEN",
+     "quote": "applying GAP principles to wild populations might lead to increased penalties for killing apes or even give them land rights",
+     "how": "Bài chỉ nói có thể tăng hình phạt. Tỉ lệ sống sót, nhất là của các loài vượn to hơn, không được nhắc."
+    },
+    {
+     "q": 40,
+     "ans": "YES",
+     "quote": "an increased regard for the well-being of apes among people in western countries would lead to a decreased demand for animals being kidnapped from the wild",
+     "how": "\"learned to consider apes’ needs\" ↔ \"an increased regard for the well-being of apes\"; \"fewer apes would be captured for sale\" ↔ \"a decreased demand for animals being kidnapped from the wild and then exported\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q27: G (dolphins) có trong bài nên dễ chọn. Bài kể cả voi và cá heo rồi mở ra mọi động vật, nên cần từ chung là species.",
+  "Q34: phương án B nói bỏ hẳn nông nghiệp quy mô lớn. Bài chỉ nói cấm nhân giống động vật, trồng trọt không bị nhắc.",
+  "Q36 và Q38 cùng hỏi về de Waal. Hiểu đúng ông không ủng hộ \"rights\" thì làm được cả hai.",
+  "Q39: thấy phạt nặng hơn rồi tự suy ra vượn sống sót nhiều hơn là dùng suy luận ngoài bài."
+ ]
+}
