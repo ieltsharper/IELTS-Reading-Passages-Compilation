@@ -1,0 +1,36 @@
+{
+ "awl": [
+  {"word": "concept", "forms": ["concept"], "sublist": 1, "vi": "khái niệm", "context": "Their **concept** involved the hollowing out of a stick of juniper wood."},
+  {"word": "export", "forms": ["exporters"], "sublist": 1, "vi": "nhà xuất khẩu", "context": "…tonnes, of which the following major **exporters** are: China, India, Brazil, North Korea…"},
+  {"word": "involved", "forms": ["involved"], "sublist": 1, "vi": "bao gồm, đòi hỏi", "context": "Their concept **involved** the hollowing out of a stick of juniper wood."},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "Britain turns out to be **major** country where mines of graphite can be…"},
+  {"word": "method", "forms": ["method"], "sublist": 1, "vi": "phương pháp", "context": "…the halves then glued together-essentially the same **method** in use to this day."},
+  {"word": "required", "forms": ["requires"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "As graphite is soft, it **requires** some form of encasement."},
+  {"word": "survey", "forms": ["survey"], "sublist": 2, "vi": "khảo sát (Geological Survey: Cục Khảo sát Địa chất)", "context": "According to the United States Geological **Survey** (USGS), world production of natural graphite…"},
+  {"word": "contribution", "forms": ["contributing"], "sublist": 3, "vi": "góp phần, đóng góp", "context": "…balls that could be fired farther, **contributing** to the strength of the English navy."},
+  {"word": "core", "forms": ["core"], "sublist": 3, "vi": "cốt lõi, lõi", "context": "Although graphite **core** in pencils is still referred to as lead, modern pencils…"},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "In Italy, graphite sticks were **initially** wrapped in string or sheepskin for stability,…"},
+  {"word": "sequence", "forms": ["sequence"], "sublist": 3, "vi": "trình tự, chuỗi", "context": "…pencil's grade was described by a **sequence** or successive Hs or Bs such…"},
+  {"word": "techniques", "forms": ["technique"], "sublist": 3, "vi": "kỹ thuật", "context": "Shortly thereafter in 1662, a superior **technique** was discovered by German people: two…"},
+  {"word": "contrast", "forms": ["contrast"], "sublist": 4, "vi": "sự tương phản", "context": "However, much in **contrast** with its intellectual application in producing pencils, graphite was…"},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "But **despite** the fact that the Americans did invent zero gravity pencils later,…"},
+  {"word": "professional", "forms": ["professionals"], "sublist": 4, "vi": "người có chuyên môn", "context": "…to mark on order boards, make-up **professionals** to apply to faces, and architects…"},
+  {"word": "stability", "forms": ["stability"], "sublist": 5, "vi": "sự ổn định", "context": "…wrapped in string or sheepskin for **stability**, becoming perhaps the very first pencil…"},
+  {"word": "version", "forms": ["version"], "sublist": 5, "vi": "phiên bản", "context": "Their **version** was a flat, oval, more compact type of pencil."},
+  {"word": "couple", "forms": ["couple"], "sublist": 7, "vi": "cặp đôi, vợ chồng", "context": "Then around 1560, an Italian **couple** made what are likely the first blueprints…"},
+  {"word": "decades", "forms": ["decade"], "sublist": 7, "vi": "thập kỷ", "context": "…they are getting drastically more popular in many countries with each passing **decade**."},
+  {"word": "grade", "forms": ["graded", "grade"], "sublist": 7, "vi": "được phân loại, chấm điểm; cấp, loại (chất lượng)", "context": "…the world, and almost all in Europe, are **graded** on the European system."},
+  {"word": "insert", "forms": ["inserted"], "sublist": 7, "vi": "chèn vào, đưa vào", "context": "…halves were carved, a graphite stick **inserted**, and the halves then glued together-essentially…"},
+  {"word": "successive", "forms": ["successive", "successively"], "sublist": 7, "vi": "liên tiếp", "context": "…was described by a sequence or **successive** Hs or Bs such as BB…"},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "Because of its military importance, this **unique** mine and its production were strictly…"},
+  {"word": "detected", "forms": ["detected"], "sublist": 8, "vi": "phát hiện", "context": "…to be major country where mines of graphite can be **detected** and developed."},
+  {"word": "prospect", "forms": ["prospect"], "sublist": 8, "vi": "triển vọng, viễn cảnh", "context": "Against the backcloth of a digitalized world, the **prospect** of pencils seems bleak."},
+  {"word": "widespread", "forms": ["widespread"], "sublist": 8, "vi": "phổ biến rộng rãi", "context": "…pencils has by now become so **widespread** that they can be seen everywhere,…"},
+  {"word": "military", "forms": ["military"], "sublist": 9, "vi": "quân sự, quân đội", "context": "…intellectual application in producing pencils, graphite was also widely used in the **military**."}
+ ],
+ "collocations": [
+  {"collocation": "become widespread", "forms": ["become so widespread"], "vi": "trở nên phổ biến"},
+  {"collocation": "widely known", "forms": ["widely known"], "vi": "được nhiều người biết"},
+  {"collocation": "widely used", "forms": ["widely used"], "vi": "được dùng rộng rãi"}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "awl": [
+  {"word": "analysis", "forms": ["analysis"], "sublist": 1, "vi": "phép phân tích", "context": "…the bewildering complexity of the scientific **analysis** was a single line reading: conventional…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…originated from this expedition because no **evidence** of Mendana's ships has ever been…"},
+  {"word": "identified", "forms": ["identity"], "sublist": 1, "vi": "danh tính, bản sắc", "context": "…that might shed light on the **identity** of the Ruamahanga skull, or the…"},
+  {"word": "significant", "forms": ["significantly"], "sublist": 1, "vi": "quan trọng hơn cả", "context": "…death before living memory' and, most **significantly** as it would turn out, the…"},
+  {"word": "complex", "forms": ["complexity"], "sublist": 2, "vi": "sự phức tạp", "context": "Cutting through the bewildering **complexity** of the scientific analysis was a single line…"},
+  {"word": "evaluation", "forms": ["evaluation"], "sublist": 2, "vi": "sự đánh giá", "context": "…be the kind of concrete evidence that demands such a re-**evaluation** of history."},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "As a result, the **Institute** of Geological and Nuclear Sciences (GNS) in Lower…"},
+  {"word": "circumstances", "forms": ["circumstances"], "sublist": 3, "vi": "hoàn cảnh", "context": "…the identity of the Ruamahanga skull, or the **circumstances** of its sudden appearance."},
+  {"word": "considerable", "forms": ["considerable"], "sublist": 3, "vi": "đáng kể", "context": "…least 800 years and scientists frequently come across human remains of **considerable** age."},
+  {"word": "convention", "forms": ["conventional"], "sublist": 3, "vi": "thông thường, truyền thống", "context": "…scientific analysis was a single line reading: **conventional** radiocarbon age approximately 296 years."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "…sand, where he noticed what he **initially** took to be a whitish rock,…"},
+  {"word": "approximate", "forms": ["approximately"], "sublist": 4, "vi": "khoảng, xấp xỉ", "context": "…scientific analysis was a single line reading: conventional radiocarbon age **approximately** 296 years."},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "The police were immediately called, but **despite** a thorough search could find nothing…"},
+  {"word": "investigation", "forms": ["investigation"], "sublist": 4, "vi": "cuộc điều tra, nghiên cứu", "context": "…spectacular find, setting in motion an **investigation** by some of the country's most…"},
+  {"word": "challenge", "forms": ["challenged", "challenging"], "sublist": 5, "vi": "thách thức, nghi ngờ; thách thức, phản bác", "context": "A chance discovery in New Zealand has **challenged** the country's recorded history"},
+  {"word": "consultation", "forms": ["consulted"], "sublist": 5, "vi": "hỏi ý kiến, tham khảo", "context": "He then **consulted** with a colleague, Dr Koelmeyer, who believed that the deterioration…"},
+  {"word": "contact", "forms": ["contacted"], "sublist": 5, "vi": "liên hệ", "context": "…Sciences (GNS) in Lower Hutt was **contacted**, and provided with a sample of…"},
+  {"word": "gender", "forms": ["gender"], "sublist": 6, "vi": "giới tính", "context": "…of this race, let alone this **gender**, had reached these remote islands in…"},
+  {"word": "ultimately", "forms": ["ultimately"], "sublist": 7, "vi": "cuối cùng", "context": "…the country's most respected specialists, and **ultimately** challenging our most firmly held assertions…"},
+  {"word": "nuclear", "forms": ["nuclear"], "sublist": 8, "vi": "thuộc hạt nhân", "context": "…result, the Institute of Geological and **Nuclear** Sciences (GNS) in Lower Hutt was…"},
+  {"word": "portion", "forms": ["portion"], "sublist": 9, "vi": "phần", "context": "…incomplete condition-the jawbone and lower left **portion** of the cranium were missing-Dr Ferris…"},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "…found in New Zealand, while a **team** of archaeologists working in the Solomon…"},
+  {"word": "colleagues", "forms": ["colleague"], "sublist": 10, "vi": "đồng nghiệp", "context": "He then consulted with a **colleague**, Dr Koelmeyer, who believed that the deterioration…"}
+ ],
+ "collocations": [
+  {"collocation": "natural tendency", "forms": ["natural tendency"], "vi": "xu hướng tự nhiên"}
+ ]
+}
