@@ -1,0 +1,37 @@
+{
+ "awl": [
+  {"word": "assume", "forms": ["assume"], "sublist": 1, "vi": "cho rằng, giả định", "context": "…readers, so it is fair to **assume** that the drink was still something…"},
+  {"word": "create", "forms": ["created", "creating"], "sublist": 1, "vi": "tạo ra", "context": "…renowned herbalist, decided to try the infusion that his servant had accidentally **created**."},
+  {"word": "established", "forms": ["established"], "sublist": 1, "vi": "thành lập, thiết lập", "context": "But tea drinking certainly became **established** in China many centuries before it had…"},
+  {"word": "individual", "forms": ["individuals", "individual"], "sublist": 1, "vi": "cá nhân, người; cá nhân, từng cá thể", "context": "But although some of these **individuals** may have brought back samples of tea…"},
+  {"word": "legal", "forms": ["illegal", "legal"], "sublist": 1, "vi": "bất hợp pháp; thuộc pháp luật, hợp pháp", "context": "What began as a small-time **illegal** trade, selling a few pounds of tea…"},
+  {"word": "major", "forms": ["majority"], "sublist": 1, "vi": "phần lớn, đa số", "context": "…country of origin of the vast **majority** of the tea imported to Britain,…"},
+  {"word": "method", "forms": ["methods"], "sublist": 1, "vi": "phương pháp", "context": "…of tea was the growth of **methods** to avoid taxation – smuggling and adulteration."},
+  {"word": "percent", "forms": ["per cent"], "sublist": 1, "vi": "phần trăm", "context": "…Pitt the Younger, slashed the tax from 119 **per cent** to 12.5 per cent."},
+  {"word": "section", "forms": ["sections"], "sublist": 1, "vi": "tầng lớp, bộ phận", "context": "…from the royal court and monasteries to the other **sections** of Japanese society."},
+  {"word": "consequences", "forms": ["consequence"], "sublist": 2, "vi": "hậu quả, hệ quả", "context": "One unforeseen **consequence** of the taxation of tea was the growth of methods…"},
+  {"word": "location", "forms": ["locations"], "sublist": 3, "vi": "vị trí, địa điểm", "context": "…coffee houses, which were as much **locations** for the transaction of business as…"},
+  {"word": "annual", "forms": ["annually"], "sublist": 4, "vi": "hằng năm", "context": "…as much as 7 million lbs **annually**, compared to a legal import of…"},
+  {"word": "contact", "forms": ["contacts"], "sublist": 5, "vi": "mối quen biết", "context": "…few pounds of tea to personal **contacts**, developed by the late eighteenth century…"},
+  {"word": "network", "forms": ["network"], "sublist": 5, "vi": "mạng lưới", "context": "…century into an astonishing organised crime **network**, perhaps importing as much as 7…"},
+  {"word": "prime", "forms": ["prime"], "sublist": 5, "vi": "đứng đầu (Prime Minister: Thủ tướng)", "context": "The new **Prime** Minister, William Pitt the Younger, slashed the tax from 119…"},
+  {"word": "trend", "forms": ["trends"], "sublist": 5, "vi": "xu hướng", "context": "Britain, always a little suspicious of continental **trends**, had yet to become the nation…"},
+  {"word": "brief", "forms": ["brief"], "sublist": 6, "vi": "ngắn gọn, ngắn ngủi", "context": "…sixteenth century there are the first **brief** mentions of tea as a drink…"},
+  {"word": "ministry", "forms": ["minister"], "sublist": 6, "vi": "bộ trưởng", "context": "The new Prime **Minister**, William Pitt the Younger, slashed the tax from 119…"},
+  {"word": "classical", "forms": ["classic"], "sublist": 7, "vi": "kinh điển, điển hình", "context": "…wrote the first book entirely about tea, the Ch'a Ching, or Tea **Classic**."},
+  {"word": "somewhat", "forms": ["somewhat"], "sublist": 7, "vi": "phần nào, hơi", "context": "…in 1652, and tea was still **somewhat** unfamiliar to most readers, so it…"},
+  {"word": "dramatic", "forms": ["dramatic"], "sublist": 8, "vi": "đột ngột, đáng kể", "context": "…had another result, which was more **dramatic** though less important in the long…"},
+  {"word": "via", "forms": ["via"], "sublist": 8, "vi": "qua, thông qua", "context": "…island of Java, and it was **via** Java that in 1606 the first…"},
+  {"word": "virtually", "forms": ["virtually", "virtual"], "sublist": 8, "vi": "gần như; gần như là", "context": "Suddenly legal tea was affordable, and smuggling stopped **virtually** overnight."},
+  {"word": "widespread", "forms": ["widespread"], "sublist": 8, "vi": "phổ biến rộng rãi", "context": "…yet tea was still too expensive to be **widespread** among the working classes."},
+  {"word": "relaxed", "forms": ["relaxation"], "sublist": 9, "vi": "sự thư giãn", "context": "…locations for the transaction of business as they were for **relaxation** or pleasure."},
+  {"word": "route", "forms": ["routes"], "sublist": 9, "vi": "tuyến đường, lộ trình", "context": "…the sixteenth century began to encroach on Portuguese trading **routes** in the East."}
+ ],
+ "collocations": [
+  {"collocation": "become established", "forms": ["became established", "became firmly established"], "vi": "trở nên phổ biến, có chỗ đứng"},
+  {"collocation": "create problems", "forms": ["creating more problems"], "vi": "gây ra vấn đề"},
+  {"collocation": "firmly established", "forms": ["firmly established"], "vi": "được xác lập vững chắc"},
+  {"collocation": "personal contact", "forms": ["personal contacts"], "vi": "mối quen biết cá nhân"},
+  {"collocation": "vast majority", "forms": ["vast majority"], "vi": "đại đa số"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "khu vực", "context": "…some say it was in the **area** which is now Iran, Syria, Jordan…"},
+  {"word": "consistent", "forms": ["consisting"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "The liquid produced in this process, **consisting** of oil and water, was drained…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "Historical **evidence** still in existence in the form of wall paintings and ancient…"},
+  {"word": "involved", "forms": ["involved"], "sublist": 1, "vi": "bao gồm, đòi hỏi", "context": "Processing or milling the fruit **involved** several distinct stages to extract the liquid."},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "…Roman Empire, olive oil became a **major** commodity and its trade promoted commerce…"},
+  {"word": "occur", "forms": ["occurred"], "sublist": 1, "vi": "xảy ra", "context": "…the first domestication of the olive **occurred**: some say it was in the…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "However, in the Roman **period** it was regarded as a very useful substance."},
+  {"word": "process", "forms": ["process", "processing"], "sublist": 1, "vi": "quá trình; chế biến", "context": "Making olive oil in those early days was a laborious **process** accomplished without mechanisation."},
+  {"word": "required", "forms": ["require"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "The trees **require** some cold weather during the year, but also tolerate hot,…"},
+  {"word": "cultural", "forms": ["cultures"], "sublist": 2, "vi": "văn hóa", "context": "…an aid to beauty and health later became ingrained in many Mediterranean **cultures**."},
+  {"word": "distinction", "forms": ["distinct"], "sublist": 2, "vi": "riêng biệt, khác biệt", "context": "Processing or milling the fruit involved several **distinct** stages to extract the liquid."},
+  {"word": "site", "forms": ["sites"], "sublist": 2, "vi": "địa điểm", "context": "Artefacts found at various Mediterranean archaeological **sites** include olive oil storage vessels with…"},
+  {"word": "text", "forms": ["texts"], "sublist": 2, "vi": "văn bản", "context": "According to ancient **texts**, amurca was also utilised in moderate amounts by farmers…"},
+  {"word": "traditional", "forms": ["traditionally"], "sublist": 2, "vi": "theo truyền thống", "context": "…as a result, olive trees have **traditionally** been grown on land where little…"},
+  {"word": "philosophy", "forms": ["philosopher"], "sublist": 3, "vi": "nhà triết học", "context": "…back as the 5th century BC, as described by the Greek **philosopher** Plato."},
+  {"word": "techniques", "forms": ["techniques"], "sublist": 3, "vi": "kỹ thuật", "context": "…Pliny the Elder) all record production **techniques** and the various uses of olive oil."},
+  {"word": "domestic", "forms": ["domestication"], "sublist": 4, "vi": "sự thuần hóa", "context": "…divided over exactly where the first **domestication** of the olive occurred: some say…"},
+  {"word": "promote", "forms": ["promoted"], "sublist": 4, "vi": "thúc đẩy, quảng bá", "context": "…became a major commodity and its trade **promoted** commerce throughout the ancient world."},
+  {"word": "stress", "forms": ["stressful"], "sublist": 4, "vi": "gây căng thẳng", "context": "…produce better when subjected to these **stressful** conditions, and as a result, olive…"},
+  {"word": "utility", "forms": ["utilised"], "sublist": 6, "vi": "sử dụng, tận dụng", "context": "According to ancient texts, amurca was also **utilised** in moderate amounts by farmers as…"},
+  {"word": "aid", "forms": ["aid"], "sublist": 7, "vi": "sự hỗ trợ, công cụ hỗ trợ", "context": "Its use as an **aid** to beauty and health later became ingrained in…"},
+  {"word": "extract", "forms": ["extract"], "sublist": 7, "vi": "chiết xuất, lấy ra", "context": "Processing or milling the fruit involved several distinct stages to **extract** the liquid."},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "…olive trees have traditionally been grown on land where little else will **survive**."},
+  {"word": "commodity", "forms": ["commodity"], "sublist": 8, "vi": "hàng hóa", "context": "…Empire, olive oil became a major **commodity** and its trade promoted commerce throughout…"},
+  {"word": "refine", "forms": ["refine"], "sublist": 9, "vi": "tinh chế", "context": "…to settle in vats and then separated in order to **refine** the product."}
+ ],
+ "collocations": [
+  {"collocation": "historical evidence", "forms": ["historical evidence"], "vi": "bằng chứng lịch sử"}
+ ]
+}

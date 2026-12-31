@@ -1,0 +1,29 @@
+{
+ "awl": [
+  {"word": "concept", "forms": ["concepts"], "sublist": 1, "vi": "khái niệm", "context": "…complex, so there were more ideas and **concepts** that needed to be expressed."},
+  {"word": "consistent", "forms": ["consisted"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "The original cuneiform signs **consisted** of a series of lines - triangular, vertical,…"},
+  {"word": "indicate", "forms": ["indicate"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "They then stamped the outside to **indicate** the number and type of tokens inside."},
+  {"word": "percent", "forms": ["percent"], "sublist": 1, "vi": "phần trăm", "context": "…discovered, excavated and translated, about 75 **percent** contain this type of practical information,…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "This is **similar** to how the Latin alphabet is used today for writing…"},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "But cuneiform also became more **complex** because society itself was becoming more complex,…"},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "…the marks became ever more abstract, **finally** evolving into signs that looked nothing…"},
+  {"word": "primary", "forms": ["primarily"], "sublist": 2, "vi": "chủ yếu", "context": "…words, evolved from a way used **primarily** to track and store information into…"},
+  {"word": "code", "forms": ["decoded"], "sublist": 4, "vi": "giải mã", "context": "Eventually, he fully **decoded** the cuneiform marks and he discovered that they described…"},
+  {"word": "series", "forms": ["series"], "sublist": 4, "vi": "chuỗi, loạt", "context": "The original cuneiform signs consisted of a **series** of lines - triangular, vertical, diagonal…"},
+  {"word": "evolution", "forms": ["evolved", "evolving", "evolution"], "sublist": 5, "vi": "tiến hóa, phát triển dần; sự phát triển, biến đổi", "context": "Cuneiform, in other words, **evolved** from a way used primarily to track and…"},
+  {"word": "image", "forms": ["image"], "sublist": 5, "vi": "hình ảnh", "context": "For example, an **image** which resembled the drawing of a sheep meant just that."},
+  {"word": "symbolic", "forms": ["symbols", "symbol", "symbolically"], "sublist": 5, "vi": "biểu tượng, ký hiệu; một cách tượng trưng", "context": "Gradually, Sumerians developed **symbols** for words."},
+  {"word": "abstract", "forms": ["abstraction", "abstract"], "sublist": 6, "vi": "sự trừu tượng; trừu tượng", "context": "Then another level of **abstraction** was introduced when symbols were developed for intangible…"},
+  {"word": "adaptation", "forms": ["adapted"], "sublist": 7, "vi": "được điều chỉnh, cải biến", "context": "…4th century BCE, the Sumerians had **adapted** this system to a form of writing."},
+  {"word": "confirmed", "forms": ["confirm"], "sublist": 7, "vi": "xác nhận", "context": "…back a piece of paper with numbers on it to **confirm** the exchange."},
+  {"word": "somewhat", "forms": ["somewhat"], "sublist": 7, "vi": "phần nào, hơi", "context": "…stylus - a long, thin, pointed instrument which looked **somewhat** like a pen."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…for thousands of years, but it **eventually** ceased to be used in everyday life."},
+  {"word": "visual", "forms": ["visual"], "sublist": 8, "vi": "thuộc thị giác", "context": "…as the letters ’h-o-u-s-e’ have no **visual** connection to the place we live in."},
+  {"word": "ceases", "forms": ["ceased"], "sublist": 9, "vi": "chấm dứt", "context": "…thousands of years, but it eventually **ceased** to be used in everyday life."},
+  {"word": "medium", "forms": ["medium"], "sublist": 9, "vi": "chất liệu", "context": "Clay was an excellent **medium** for writing."}
+ ],
+ "collocations": [
+  {"collocation": "make (an) impression", "forms": ["made impressions"], "vi": "lấy bản in (của chữ khắc)"},
+  {"collocation": "store information", "forms": ["store information"], "vi": "lưu trữ thông tin"}
+ ]
+}

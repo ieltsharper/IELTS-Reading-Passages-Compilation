@@ -1,0 +1,28 @@
+{
+ "awl": [
+  {"word": "create", "forms": ["creation", "created"], "sublist": 1, "vi": "sự sáng tạo, tạo ra", "context": "…– is the basis of the **creation** of a huge range of plastics…"},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "The same bonding **principle** – polymerization – is the basis of the creation…"},
+  {"word": "structure", "forms": ["structure"], "sublist": 1, "vi": "cấu trúc", "context": "…made biodegradable by incorporating into their **structure** a material such as starch, which…"},
+  {"word": "items", "forms": ["items"], "sublist": 2, "vi": "món đồ, mục", "context": "…the manufacture of electrical switches as well as a variety of domestic **items**."},
+  {"word": "obtained", "forms": ["obtained"], "sublist": 2, "vi": "đạt được, thu được", "context": "…made by dissolving cellulose, a carbohydrate **obtained** from plants, in a solution of…"},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "phạm vi, nhiều loại", "context": "…of the creation of a huge **range** of plastics by the chemical industry."},
+  {"word": "ensure", "forms": ["ensure"], "sublist": 3, "vi": "đảm bảo", "context": "…be stored in the dark, to **ensure** they do not disintegrate before they…"},
+  {"word": "reaction", "forms": ["react"], "sublist": 3, "vi": "phản ứng", "context": "…a different kind of plastic, by causing phenol and formaldehyde to **react** together."},
+  {"word": "cycle", "forms": ["recycle"], "sublist": 4, "vi": "tái chế", "context": "Nor is it very easy to **recycle** plastics, as different types of plastic…"},
+  {"word": "despite", "forms": ["despite"], "sublist": 4, "vi": "mặc dù, bất chấp", "context": "**Despite** its enormous usefulness, plastic has its drawbacks."},
+  {"word": "domestic", "forms": ["domestic"], "sublist": 4, "vi": "trong nhà, gia đình", "context": "…the manufacture of electrical switches as well as a variety of **domestic** items."},
+  {"word": "compounds", "forms": ["compound"], "sublist": 5, "vi": "hợp chất", "context": "Chemically, rubber is a polymer – a **compound** containing large molecules that are formed…"},
+  {"word": "decline", "forms": ["declining"], "sublist": 5, "vi": "suy giảm", "context": "…ivory – supplies of which were **declining** – with something equally good as…"},
+  {"word": "expansion", "forms": ["expanded"], "sublist": 5, "vi": "mở rộng", "context": "**Expanded** polystyrene is rigid and is widely used in packaging and insulation."},
+  {"word": "substitution", "forms": ["substitute"], "sublist": 5, "vi": "thay thế", "context": "The first plastics were developed as a **substitute** for natural rubber."},
+  {"word": "bond", "forms": ["bonding"], "sublist": 6, "vi": "gắn kết, liên kết", "context": "…molecules that are formed by the **bonding** of many smaller, simpler units, repeated…"},
+  {"word": "incorporated", "forms": ["incorporating", "incorporated"], "sublist": 6, "vi": "kết hợp, đưa vào", "context": "Plastics can be made biodegradable by **incorporating** into their structure a material such…"},
+  {"word": "chemical", "forms": ["chemically", "chemical", "chemicals"], "sublist": 7, "vi": "về mặt hóa học; hóa học, hóa chất", "context": "**Chemically**, rubber is a polymer – a compound containing large molecules that are…"},
+  {"word": "rigid", "forms": ["rigid"], "sublist": 9, "vi": "cứng", "context": "…with a chlorine atom – produced **rigid** PVC (polyvinyl chloride), a fireproof plastic…"},
+  {"word": "enormous", "forms": ["enormous"], "sublist": 10, "vi": "khổng lồ, to lớn", "context": "Despite its **enormous** usefulness, plastic has its drawbacks."}
+ ],
+ "collocations": [
+  {"collocation": "closely related", "forms": ["closely related"], "vi": "có quan hệ gần, liên quan chặt"},
+  {"collocation": "widely used", "forms": ["widely used"], "vi": "được dùng rộng rãi"}
+ ]
+}
