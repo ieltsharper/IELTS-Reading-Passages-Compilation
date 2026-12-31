@@ -7893,174 +7893,407 @@
      ],
      "content": [
       {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Intelligence type Characteristics Examples of ways to develop the intelligence"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Linguistic Language ability -   Taking part in "
-        },
-        {
-         "gap": 5
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Reading"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Logical Numeracy / logic skills -   Number games mathematical",
-         "b": true
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Solving puzzles"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Musical Expression through music and dance -   Playing musical instruments"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Performing"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Listening to different "
-        },
-        {
-         "gap": 6
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Spatial Manipulation of mental images of objects in space -   Tasks requiring imagination"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Improving "
-        },
-        {
-         "gap": 7
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Bodily-kinesthetic Physical skills -   Working with "
-        },
-        {
-         "gap": 8
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Playing sports"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Interpersonal Communication skills -   Group work",
-         "b": true
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Drama"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Intrapersonal Understanding and controlling "
-        },
-        {
-         "gap": 9
-        },
-        {
-         "t": " -   Working alone"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Reflection"
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "Naturalist Understanding nature -   Exploration of nature",
-         "b": true
-        }
-       ]
-      },
-      {
-       "type": "p",
-       "runs": [
-        {
-         "t": "– Organizing "
-        },
-        {
-         "gap": 10
-        },
-        {
-         "t": " of items"
-        }
+       "type": "table",
+       "header": true,
+       "rows": [
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Intelligence type"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Characteristics"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Examples of ways to develop the intelligence"
+            }
+           ]
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Linguistic"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Language ability"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Taking part in "
+            },
+            {
+             "gap": 5
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Reading"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Logical mathematical"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Numeracy / logic skills"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Number games"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Solving puzzles"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Musical"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Expression through music and dance"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Playing musical instruments"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Performing"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Listening to different "
+            },
+            {
+             "gap": 6
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Spatial"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Manipulation of mental images of objects in space"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Tasks requiring imagination"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Improving "
+            },
+            {
+             "gap": 7
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Bodily-kinesthetic"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Physical skills"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Working with "
+            },
+            {
+             "gap": 8
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Playing sports"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Interpersonal"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Communication skills"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Group work"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Drama"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Intrapersonal"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Understanding and controlling "
+            },
+            {
+             "gap": 9
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Working alone"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Reflection"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Naturalist"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Understanding nature"
+            }
+           ]
+          }
+         ],
+         [
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Exploration of nature"
+            }
+           ],
+           "list": true
+          },
+          {
+           "type": "p",
+           "runs": [
+            {
+             "t": "Organizing "
+            },
+            {
+             "gap": 10
+            },
+            {
+             "t": " of items"
+            }
+           ],
+           "list": true
+          }
+         ]
+        ]
        ]
       }
      ],

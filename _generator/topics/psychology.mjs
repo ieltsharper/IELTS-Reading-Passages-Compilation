@@ -80,6 +80,8 @@ export default {
       unit: 5,
       group: LI,
       slug: 'unit-05-multiple-intelligences',
+      // Questions 5–10: the source file lost the table's columns. The three-column table exists only in
+      // data/psychology.json (2026-12-31); run build-html.mjs only, or it is flattened again.
       title: [174, 'Multiple Intelligences'],
       standfirst: [177, 'The Implications'],
       body: [[178, 'The first intelligence test'], [208, 'The fluid theory']],

@@ -62,10 +62,10 @@ function tableHtml(t, opts) {
   const width = Math.max(...t.rows.map((r) => r.length));
   const keep = [...Array(width).keys()].filter((c) => t.rows.some((r) => r[c] && r[c].length));
   const rows = t.rows.map((r, i) => `<tr>${keep.map((c) => {
-    const tag = i === 0 && opts.headerRow ? 'th' : 'td';
+    const tag = i === 0 && (opts.headerRow || t.header) ? 'th' : 'td';
     return `<${tag}>${blocksHtml(r[c] || [], opts)}</${tag}>`;
   }).join('')}</tr>`);
-  return `<div class="table-wrap"><table>${rows.join('')}</table></div>`;
+  return `<div class="table-wrap"><table${t.header ? ' class="q-table"' : ''}>${rows.join('')}</table></div>`;
 }
 
 function page({ title, depth, back, newTab, body, data, scripts }) {
