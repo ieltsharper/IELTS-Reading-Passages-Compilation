@@ -1,0 +1,42 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approach"], "sublist": 1, "vi": "cách tiếp cận", "context": "Oceanographer Greg Stone had a more hands-on **approach** to studying the productivity around icebergs."},
+  {"word": "area", "forms": ["area", "areas"], "sublist": 1, "vi": "diện tích, vùng", "context": "…a small iceberg with a surface **area** of 0.12 square kilometers, as well…"},
+  {"word": "create", "forms": ["creating"], "sublist": 1, "vi": "tạo ra", "context": "…play in fertilizing the Southern Ocean, thereby **creating** the largest biomass on Earth."},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "Their results revealed how important icebergs are to the marine **environment**."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…icebergs, other scientists say that the **evidence** suggests it may well be the case."},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "Recent **research** is beginning to shed light on what it is about icebergs…"},
+  {"word": "role", "forms": ["role"], "sublist": 1, "vi": "vai trò", "context": "…of iceberg ecology is the vital **role** they play in fertilizing the Southern…"},
+  {"word": "significant", "forms": ["significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "Perhaps their most **significant** finding was that as icebergs melt, accumulated dust, pulverized…"},
+  {"word": "structure", "forms": ["structures"], "sublist": 1, "vi": "cấu trúc", "context": "…and re-freezing of water throughout these mountainous **structures** ultimately lead to their destruction."},
+  {"word": "conclusion", "forms": ["conclusion"], "sublist": 2, "vi": "kết luận", "context": "Stone agrees with Smith's **conclusion** that the big picture of iceberg ecology is…"},
+  {"word": "conduct", "forms": ["conducted"], "sublist": 2, "vi": "tiến hành, thực hiện", "context": "But Stone and his colleagues still **conducted** about ninety dives around icebergs of…"},
+  {"word": "consequences", "forms": ["consequently"], "sublist": 2, "vi": "do đó, vì vậy", "context": "…including a range of fish and, **consequently**, the seals which prey on them."},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "…hide from predators or simply took advantage of natural **features** of the ice."},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "…at the Monterey Bay Aquarium Research **Institute**, explains that \"free-drifting icebergs are hot…"},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "phạm vi, nhiều loại", "context": "…icebergs teems with life including a **range** of fish and, consequently, the seals…"},
+  {"word": "region", "forms": ["region", "regions"], "sublist": 2, "vi": "vùng, khu vực", "context": "…icebergs on Earth, although they can also be found in the Arctic **region**."},
+  {"word": "shift", "forms": ["shifting"], "sublist": 3, "vi": "chuyển đổi, dịch chuyển", "context": "…arrived several months later, and the **shifting** pack ice made it impossible for…"},
+  {"word": "concentration", "forms": ["concentrations"], "sublist": 4, "vi": "nồng độ", "context": "…Weddell Sea off Antarctica confirmed high **concentrations** of chlorophyll, krill, and seabirds in…"},
+  {"word": "emerged", "forms": ["emerged"], "sublist": 4, "vi": "trở ra", "context": "Just hours after Stone's dive team **emerged** from exploring the cave within the…"},
+  {"word": "series", "forms": ["series"], "sublist": 4, "vi": "chuỗi, loạt", "context": "…and his research team deployed a **series** of oceanographic instruments, fishing nets, and…"},
+  {"word": "undertaken", "forms": ["undertook"], "sublist": 4, "vi": "thực hiện, đảm nhận", "context": "…water of Antarctica where his team **undertook** dives was several degrees below freezing."},
+  {"word": "attached", "forms": ["attached"], "sublist": 6, "vi": "gắn vào, gắn bó", "context": "…instruments, fishing nets, and video cameras **attached** to remotely operated vehicles around a…"},
+  {"word": "incorporated", "forms": ["incorporated"], "sublist": 6, "vi": "kết hợp, đưa vào", "context": "These were all **incorporated** into the ice millions of years ago when it…"},
+  {"word": "revealed", "forms": ["revealed"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "Their results **revealed** how important icebergs are to the marine environment."},
+  {"word": "chemical", "forms": ["chemical"], "sublist": 7, "vi": "hóa học, hóa chất", "context": "…Institute, explains that \"free-drifting icebergs are hot spots of **chemical** and biological enrichment.\""},
+  {"word": "confirmed", "forms": ["confirmed"], "sublist": 7, "vi": "xác nhận", "context": "…in the Weddell Sea off Antarctica **confirmed** high concentrations of chlorophyll, krill, and…"},
+  {"word": "ultimately", "forms": ["ultimately"], "sublist": 7, "vi": "cuối cùng", "context": "…marine organisms such as plankton, upon which the entire food chain **ultimately** depends."},
+  {"word": "accumulation", "forms": ["accumulated"], "sublist": 8, "vi": "tích lũy, tích tụ", "context": "…finding was that as icebergs melt, **accumulated** dust, pulverized rocks, and other terrestrial…"},
+  {"word": "thereby", "forms": ["thereby"], "sublist": 8, "vi": "nhờ đó, do đó", "context": "…play in fertilizing the Southern Ocean, **thereby** creating the largest biomass on Earth."},
+  {"word": "vehicle", "forms": ["vehicles"], "sublist": 8, "vi": "xe cộ, phương tiện", "context": "…video cameras attached to remotely operated **vehicles** around a small iceberg with a…"},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "…first expedition, Smith and his research **team** deployed a series of oceanographic instruments,…"},
+  {"word": "colleagues", "forms": ["colleagues"], "sublist": 10, "vi": "đồng nghiệp", "context": "But Stone and his **colleagues** still conducted about ninety dives around icebergs of…"}
+ ],
+ "collocations": [
+  {"collocation": "high concentration", "forms": ["high concentrations"], "vi": "nồng độ cao"},
+  {"collocation": "play (a) role", "forms": ["role they play"], "vi": "đóng vai trò"},
+  {"collocation": "recent research", "forms": ["recent research"], "vi": "nghiên cứu gần đây"},
+  {"collocation": "vital role", "forms": ["vital role"], "vi": "vai trò sống còn"}
+ ]
+}
