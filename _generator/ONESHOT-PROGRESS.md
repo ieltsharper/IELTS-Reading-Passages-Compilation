@@ -29,7 +29,7 @@ Guide mới nằm ở `_generator/strategy/<topic>/<slug>.json`, `study.mjs` đ�
 | education | 8/8 | xong |
 | environment-p1 | 15/15 | xong |
 | environment-p2 | 24/24 | xong |
-| focus-reading | 32/36 | what-makes-a-musical-expert, when-people-are-deaf-to-music, what-is-social-history, what-do-babies-know |
+| focus-reading | 36/36 | xong |
 | food-health-p3 | 6/6 | xong |
 | history-p1 | 9/9 | xong |
 | languages | 5/5 | xong |

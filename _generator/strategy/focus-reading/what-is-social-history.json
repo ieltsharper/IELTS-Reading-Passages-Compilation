@@ -1,0 +1,188 @@
+{
+ "step1": "Tiêu đề là câu hỏi định nghĩa: lịch sử xã hội là gì? Đoán được bài so nó với lịch sử truyền thống, kể nguồn gốc rồi nêu điểm yếu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Summary Completion (chọn từ A–H)",
+   "Được, hai đoạn đầu",
+   "academic discipline; careers; the public; traditional focus; teaching"
+  ],
+  [
+   "32–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "cultural revolution; later period; British cinema; respect for authority"
+  ],
+  [
+   "36–40",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "nostalgia industry; sixth paragraph; By the 1970s; use of detail; to be effective"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 11. Bài nhiều câu trừu tượng, nên ghi mỗi đoạn một ý ngắn bên lề.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Lịch sử truyền thống chạy theo việc tìm cái mới để thăng tiến.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "the need for the researcher to provide new insights in order to gain professional advancement often counts for more",
+     "how": "\"originality\" ↔ \"new insights\"; \"develop their careers\" ↔ \"gain professional advancement\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Lịch sử xã hội gắn với công chúng, tránh các \"vĩ nhân\" và chuyện hành chính, dạy theo hướng liên ngành.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "F",
+     "quote": "It mobilises popular enthusiasm and engages popular passions",
+     "how": "\"of the public\" ↔ \"popular\"; \"interests and feelings\" ↔ \"enthusiasm\" và \"passions\"."
+    },
+    {
+     "q": 29,
+     "ans": "D",
+     "quote": "is directed against the ‘Great Man’ theories that originally characterised history",
+     "how": "\"important people\" ↔ \"Great Man\"; \"traditional\" ↔ \"originally characterised history\"."
+    },
+    {
+     "q": 30,
+     "ans": "H",
+     "quote": "the tedious focus on bureaucratic issues that subsequently dominated the 1920s and 30s",
+     "how": "\"organisational matters\" ↔ \"bureaucratic issues\"; \"later\" ↔ \"subsequently\"."
+    },
+    {
+     "q": 31,
+     "ans": "A",
+     "quote": "the way it is taught, through the adoption of multi-disciplinary perspectives",
+     "how": "\"teaching methodology\" ↔ \"the way it is taught\"; \"different academic subjects\" ↔ \"multi-disciplinary\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Lịch sử xã hội ra đời từ cuộc cách mạng văn hóa thập niên 1960 và chọn thời kỳ gần hơn.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "NO",
+     "quote": "Social history emerged, both as a popular enthusiasm and as a scholarly practice, from the cultural revolution of the 1960s",
+     "how": "\"led to\" đảo ngược quan hệ: lịch sử xã hội \"emerged … from the cultural revolution\", nó là kết quả."
+    },
+    {
+     "q": 33,
+     "ans": "YES",
+     "quote": "Whereas traditional history had focused on the 12th to 17th centuries, social history was apt to make its historical homeland in the 19th century",
+     "how": "\"tend to\" ↔ \"was apt to\"; \"a later period\" ứng với thế kỷ 19 so với thế kỷ 12 đến 17."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Nó cùng tinh thần với điện ảnh, Pop art và sự hoài nghi quyền lực thời đó.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "NO",
+     "quote": "New Wave British cinema, with its working-class protagonists",
+     "how": "\"lacked any working-class characters\" trái với \"with its working-class protagonists\"."
+    },
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "a much more widespread collapse of social deference, and a questioning of authority figures of all kinds",
+     "how": "\"The loss of respect for authority\" có trong bài. Nó gây ra vấn đề xã hội hay không thì bài không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "\"Ngành công nghiệp hoài niệm\" đi ngược xu hướng hiện đại hóa.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "D",
+     "quote": "a kind of negative counterpart to the otherwise dominant modernisation of the decade",
+     "how": "\"opposed\" ↔ \"negative counterpart to\"; \"the dominant trend\" ↔ \"dominant modernisation\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Nhà máy cũ thành di tích, nhà công nhân thành nhà đẹp, dân ca lao động được tìm lại.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "B",
+     "quote": "elevated disused factories and mills to the status of national monuments",
+     "how": "\"traditional industrial buildings\" ↔ \"disused factories and mills\"; \"a new interest\" ↔ \"an invention of the 1960s\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Đến thập niên 1970, các nhà sử học lý tưởng hóa quá khứ.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "B",
+     "quote": "the sense of disenchantment had crystallised into an idealised view of the past",
+     "how": "\"not necessarily an improvement on the past\" suy ra từ hai ý: chán hiện tại (\"disenchantment\") và tiếc thời đã mất (\"the world we have lost\")."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Điểm yếu thứ nhất: gom nhiều chi tiết rồi coi đó là lời giải thích.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "C",
+     "quote": "The facts accumulated may leave no conceptual space for the great absences",
+     "how": "\"more important issues\" ↔ \"the great absences\"; \"may be ignored\" ↔ \"leave no conceptual space for\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Điểm yếu thứ hai: đồng cảm với quá khứ dễ thành tự khen mình.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Muốn có sức mạnh, lịch sử xã hội phải nói tới nỗi sợ và bất an.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "A",
+     "quote": "far more weight needs to be given to the effects of insecurities and emergencies",
+     "how": "\"negative emotions\" ↔ \"insecurities\" và \"the fears that shadow the growing up of children\"; \"to be effective\" ↔ \"if it is to fulfil its subversive potential\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "Cần xem lại chính cụm \"ordinary people\".",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q32: đủ mọi từ khóa đều có trong bài, chỉ có chiều nguyên nhân và kết quả bị đảo.",
+  "Q37: phương án D lấy chi tiết \"poverty, overcrowding, and ill-health\", nhưng đó là quá khứ của các căn nhà. Ý của đoạn là chúng được yêu thích trở lại.",
+  "Q39: phương án B dùng chữ \"categorise\" ở đoạn 10. Chỗ đó nói về trải nghiệm khó gọi tên, không phải dữ liệu của nhà sử học.",
+  "Q38: phương án C trái với cuối đoạn 7, nơi bài nói họ tôn vinh cả \"hardship and suffering\"."
+ ]
+}

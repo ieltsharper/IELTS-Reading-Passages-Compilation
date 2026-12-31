@@ -1,0 +1,163 @@
+{
+ "step1": "Tiêu đề hỏi trẻ sơ sinh biết những gì. Đoán được bài có hai phe: trẻ sinh ra đã biết sẵn, hoặc phải học từ đầu.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–32",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo tên người",
+   "left alone; Parents; 100; Piaget; Sirois; Baillargeon"
+  ],
+  [
+   "33–37",
+   "Matching Sentence Endings",
+   "Được một phần, theo tên Piaget và Sirois",
+   "younger than 9 months; knowledge; language; novel; attention level"
+  ],
+  [
+   "38–40",
+   "Multiple Choice",
+   "Được, đề chỉ sẵn đoạn ba, bốn, sáu",
+   "Daniel; fourth paragraph; sixth paragraph"
+  ]
+ ],
+ "typesNote": "Ghi hai tên bên lề: Piaget và Sirois cùng cho rằng trẻ phải học, còn Baillargeon và Spelke cho rằng trẻ có sẵn kiến thức.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Bé Daniel 9 tháng khóc khi không thấy mẹ rồi bình tĩnh lại để vào Babylab.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "TRUE",
+     "quote": "He sucks his fingers for comfort, but, finding no solace, his mouth crumples, his body stiffens",
+     "how": "Bé tìm \"the familiar reassurance of his mother's face\" mà không thấy, nên khóc là phản ứng dễ hiểu, \"not surprising\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Trẻ có sẵn kiến thức hay học từ trải nghiệm? Babylab mới thử 100 bé.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "NOT GIVEN",
+     "quote": "We can decode their signals of distress or read a million messages into their first smile",
+     "how": "Đoạn có nhắc cha mẹ, nhưng không nói họ đánh giá quá cao hiểu biết của trẻ."
+    },
+    {
+     "q": 29,
+     "ans": "FALSE",
+     "quote": "Though the facility is just 18 months old and has tested only 100 infants, it's already challenging current thinking",
+     "how": "\"prove the theories\" trái với \"challenging current thinking\". Con số 100 cũng là số bé, không phải số thí nghiệm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Daniel xem tàu hỏa đồ chơi: quen thì chán, có gì mới thì chú ý lại.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "B",
+     "quote": "As the child gets bored - or “habituated”, as psychologists call the process - his attention level steadily drops",
+     "how": "\"accustomed to\" ↔ \"habituated\"; \"attention fell\" ↔ \"attention level steadily drops\"."
+    },
+    {
+     "q": 37,
+     "ans": "C",
+     "quote": "As the child gets bored - or “habituated”, as psychologists call the process - his attention level steadily drops",
+     "how": "\"seen the same thing for a while\" ↔ \"gets bored\" và \"habituated\"; \"will drop\" ↔ \"steadily drops\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Piaget cho rằng trẻ phải tự xây kiến thức; phe sau cho rằng có sẵn; Sirois lại nghiêng về Piaget.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "B",
+     "quote": "infants younger than 9 months have no innate knowledge of how the world works or any sense of “object permanence”",
+     "how": "\"something exists\" ↔ \"object permanence\"; \"before they learn from experience\" ứng với câu sau: \"babies must gradually construct this knowledge from experience\"."
+    },
+    {
+     "q": 34,
+     "ans": "E",
+     "quote": "babies must gradually construct this knowledge from experience",
+     "how": "\"when the previous things appear again\" ứng với \"gradually … from experience\": gặp đi gặp lại thì mới thành kiến thức."
+    },
+    {
+     "q": 35,
+     "ans": "A",
+     "quote": "infants arrive already equipped with some knowledge of the physical world and even rudimentary programming for math and language",
+     "how": "\"before they are born\" ↔ \"arrive already equipped\"; \"the mechanism to learn a language\" ↔ \"programming for math and language\"."
+    },
+    {
+     "q": 30,
+     "ans": "NOT GIVEN",
+     "quote": "started experimenting on his children in the 1920s",
+     "how": "Thập niên 1920 là lúc Piaget bắt đầu thí nghiệm. Cha mẹ thời đó nghĩ gì thì bài không nói."
+    },
+    {
+     "q": 31,
+     "ans": "TRUE",
+     "quote": "His conclusions so far tend to be more Piagetian",
+     "how": "\"similar to Piaget's\" ↔ \"Piagetian\"."
+    },
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "over the past 20 years or so they have been largely set aside by a new generation of “nativist” psychologists",
+     "how": "\"changed over time\" ứng với chuỗi: Piaget, rồi phe \"nativist\", rồi Sirois quay lại gần Piaget."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Thí nghiệm của Baillargeon và Spelke: trẻ nhìn lâu hơn vào việc vô lý.",
+   "answers": [],
+   "note": "Không chốt câu nào. Cần đọc để hiểu Sirois phản đối điều gì ở đoạn sau."
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Sirois đồng ý cách làm nhưng không đồng ý cách giải thích: trẻ chỉ thích cái mới.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "FALSE",
+     "quote": "“The methods are correct and replicable,”",
+     "how": "\"serious flaws in the experimental designs\" trái với \"The methods are correct\". Ông chỉ chê phần \"interpretation\"."
+    },
+    {
+     "q": 36,
+     "ans": "D",
+     "quote": "a baby's fascination with physically impossible events merely reflects a response to stimuli that are novel",
+     "how": "\"impossible events\" xuất hiện cùng câu; câu sau so tiếp \"impossible events\" với \"possible events\"."
+    },
+    {
+     "q": 40,
+     "ans": "D",
+     "quote": "impossible events involving familiar objects are no more interesting than possible events involving novel objects",
+     "how": "\"novel things attract a baby's attention\" ↔ \"a response to stimuli that are novel\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Trẻ học bằng cách xử lý chỗ không khớp giữa điều đã thấy và điều đang thấy.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q32 và Q40: cùng một điểm. Sirois không chê phương pháp, nên phương án B của Q40 cũng sai.",
+  "Q39: phương án C là ý của riêng phe \"nativist\". Phương án D thay \"educators and psychologists\" bằng \"parents\".",
+  "Q38: phương án A sai vì bài viết \"The train might be blue\" như một khả năng, không tả phản ứng của Daniel. Phương án C sai vì máy đo mắt, không đo não."
+ ]
+}

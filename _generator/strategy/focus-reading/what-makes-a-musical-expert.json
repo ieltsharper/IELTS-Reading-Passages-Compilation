@@ -1,0 +1,169 @@
+{
+ "step1": "Tiêu đề hỏi điều gì làm nên một chuyên gia âm nhạc, dòng giới thiệu nghi ngờ khái niệm \"talent\". Đoán được bài cân giữa năng khiếu bẩm sinh và luyện tập.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "first paragraph; Gottfried Schlaug; violin players; amount of practice"
+  ],
+  [
+   "31–36",
+   "YES / NO / NOT GIVEN",
+   "Được, đoạn 6 và 7",
+   "Anders Ericsson; every day; world-class; 10,000 hours"
+  ],
+  [
+   "37–40",
+   "Summary Completion (chọn từ A–J)",
+   "Được, theo tên Mozart, đoạn cuối",
+   "his father; symphony; age"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 8. Năm câu Q31–35 đều dựa vào đoạn 6.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Chuyên gia giỏi nhờ luyện tập hay nhờ \"talent\"? Talent là thứ nằm trong gen và nhận ra được từ sớm.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "identifiable by trained people who can recognize its existence before a person has achieved exceptional levels of performance",
+     "how": "\"in early childhood\" ↔ \"early identification\" và \"the development of skills in children\". Talent theo định nghĩa này phải lộ ra từ sớm, nên người ta tìm nó ở trẻ nhỏ."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Trẻ học nhanh chậm khác nhau, do gen lẫn với môi trường như động lực và gia đình.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này nhắc rằng khó tách phần của gen ra khỏi phần của môi trường."
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Người có absolute pitch có một vùng não lớn hơn, nhưng chưa rõ cái nào có trước.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "C",
+     "quote": "it’s not clear if it starts out larger in people who eventually acquire AP, or if the acquisition of AP makes the planum increase in size",
+     "how": "\"a cause or an effect\" ứng với hai vế \"starts out larger\" (có trước) và \"makes the planum increase in size\" (có sau); \"a feature of the brain\" ↔ \"planum temporale\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Ở người chơi violin, vùng não điều khiển tay trái to ra do luyện tập.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "A",
+     "quote": "the region of the brain responsible for controlling the movement of the left hand … increases in size as a result of practice",
+     "how": "\"Changes may occur in the brain\" ↔ \"increases in size\"; \"following violin practice\" ↔ \"as a result of practice\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Bằng chứng chống lại talent: học sinh giỏi nhất là em tập nhiều nhất, dù thầy cô có xếp vào nhóm có năng khiếu hay không.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "A",
+     "quote": "the students who achieved the highest performance ratings had practiced the most, irrespective of which ‘talent’ group they had been assigned to",
+     "how": "\"talent may have little to do with expertise\" ↔ \"irrespective of which ‘talent’ group they had been assigned to\". Câu đầu đoạn cũng nói rõ \"The evidence against talent\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Ericsson: ngành nào cũng cần khoảng 10.000 giờ tập để đạt trình độ hàng đầu thế giới.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "NOT GIVEN",
+     "quote": "Anders Ericsson, at Florida State University, approaches the topic of musical expertise as a general problem in cognitive psychology",
+     "how": "Bài tả cách làm của Ericsson. Không nói ai chịu ảnh hưởng từ ông."
+    },
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "ten thousand hours of practice is required to achieve the level of mastery associated with being a world-class expert - in anything",
+     "how": "\"Different areas\" ứng với nhạc sĩ, vận động viên trượt băng, kỳ thủ, cả tội phạm; \"one specific thing in common\" ↔ \"this number comes up again and again\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "if they practiced, for example, roughly 20 hours a week for ten years",
+     "how": "Bài chỉ tính theo tuần làm ví dụ, không nói phải tập đều mỗi ngày mới có ích."
+    },
+    {
+     "q": 34,
+     "ans": "NO",
+     "quote": "this does not address why some people do not seem to get anywhere when they practice",
+     "how": "\"Anyone … can reach\" trái với \"some people do not seem to get anywhere when they practice\". Đủ giờ là điều kiện cần, chưa đủ cho mọi người."
+    },
+    {
+     "q": 35,
+     "ans": "NO",
+     "quote": "no-one has yet found a case in which true world-class expertise was accomplished in less time",
+     "how": "\"Occasionally, someone can\" trái với \"no-one has yet found a case\"; \"fewer than 10,000 hours\" ↔ \"in less time\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Thuyết 10.000 giờ khớp với hiểu biết về cách não học.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "YES",
+     "quote": "The ten-thousand-hour theory is consistent with what we know about how the brain learns",
+     "how": "\"Existing knowledge\" ↔ \"what we know\"; \"supports\" ↔ \"is consistent with\"; \"learning and cognitive skills\" ↔ \"how the brain learns\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Ví dụ Mozart không bác bỏ được thuyết này: ông được cha dạy từ rất sớm.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "E",
+     "quote": "Mozart had an expert teacher in his father, who was renowned as a teacher of musicians all over Europe",
+     "how": "\"tuition\" ↔ \"an expert teacher in his father\"."
+    },
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "Mozart did not write it until he was eight",
+     "how": "\"at the age of eight\" ↔ \"until he was eight\"."
+    },
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "this early work received little acclaim and was not performed very often",
+     "how": "\"not popular\" ↔ \"received little acclaim and was not performed very often\"."
+    },
+    {
+     "q": 40,
+     "ans": "G",
+     "quote": "inborn traits may not be the only cause",
+     "how": "\"inherited characteristics\" ↔ \"inborn traits\"; \"not solely\" ↔ \"not be the only cause\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q38: \"four\" nằm trong câu người ta hay kể sai. Câu sau có \"there is a factual error here\" rồi mới đưa số đúng là eight; \"two\" là tuổi giả định bắt đầu tập.",
+  "Q28: phương án D nghe giống câu cuối đoạn 4, nhưng câu đó nói về người chơi violin, không phải nghiên cứu của Schlaug.",
+  "Q34 và Q35: một câu hỏi tập đủ giờ thì ai cũng thành công không, câu kia hỏi có ai thành công mà tập ít hơn không. Hai chiều khác nhau, đừng dùng chung một bằng chứng."
+ ]
+}

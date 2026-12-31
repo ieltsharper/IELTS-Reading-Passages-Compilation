@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề đặt chữ \"deaf\" trong ngoặc, tức là không điếc thật mà là không cảm được nhạc. Đoán được bài giải thích hiện tượng này và hỏi đó có phải bệnh không.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Multiple Choice",
+   "Được, đề chỉ sẵn đoạn A đến D",
+   "first paragraph; second paragraph; language ability; third paragraph; fourth paragraph"
+  ],
+  [
+   "32–35",
+   "YES / NO / NOT GIVEN",
+   "Được, từ đoạn E trở đi",
+   "Peretz, disorder; happier; bad handwriting"
+  ],
+  [
+   "36–40",
+   "Matching Sentence Endings",
+   "Được một phần, bằng chứng nằm rải rác",
+   "born with; discrimination of meaning in speech; reactions in the brain; cultures"
+  ]
+ ],
+ "typesNote": "Q36–40 quay lại các đoạn đầu. Đọc trước năm nửa câu này thì khi qua đoạn A đến D có thể chốt luôn.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Amusia là gì: không hát đúng, không phân biệt được nốt, không nhận ra giai điệu; đang tìm nguyên nhân bẩm sinh.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "unable to sing in tune, they are also unable to discriminate between tones or recognize familiar melodies",
+     "how": "\"several inabilities in regard to music\" gom ba điều: không hát đúng, không phân biệt tông, không nhận ra giai điệu."
+    },
+    {
+     "q": 36,
+     "ans": "E",
+     "quote": "research has been undertaken in an attempt to discover the cause of congenital amusia",
+     "how": "\"The reason why\" ↔ \"the cause of\"; \"born with amusia\" ↔ \"congenital amusia\"; \"not yet well understood\" suy từ việc người ta vẫn đang \"attempt to discover\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Kết quả của Peretz: không nghe ra quãng nhỏ, không thấy nốt sai, gõ nhịp kém.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "B",
+     "quote": "According to the research of Dr. Isabelle Peretz of the University of Montreal",
+     "how": "\"findings\" là các kết quả nối tiếp nhau trong đoạn: quãng nhỏ, nốt lệch tông, hát và gõ nhịp."
+    },
+    {
+     "q": 37,
+     "ans": "C",
+     "quote": "amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics",
+     "how": "\"follow the beat of music\" ↔ \"tapping a rhythm along with a melody\"; \"an inability\" ứng với \"significantly worse\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Âm nhạc và ngôn ngữ độc lập: người amusia vẫn nghe hiểu lời nói, nhận ra giọng và tâm trạng bản nhạc.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "A",
+     "quote": "People with brain damage in areas critical to language are often still able to sing, despite being unable to communicate through speech",
+     "how": "\"unable to speak\" ↔ \"unable to communicate through speech\"; \"can sometimes sing\" ↔ \"often still able to sing\"."
+    },
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "The linguistic cues inherent in speech make discrimination of meaning much easier for amusics",
+     "how": "\"not a problem\" ↔ \"they show no difficulties recognising pitch differences in speech\"; cụm \"discrimination of meaning\" lặp nguyên."
+    },
+    {
+     "q": 30,
+     "ans": "C",
+     "quote": "Amusics are also successful most of the time at detecting the mood of a melody",
+     "how": "\"distinguish a sad tone from a happy tune\" ↔ \"detecting the mood of a melody\"; \"able to\" ↔ \"successful most of the time\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Quá trình tìm vùng não gây amusia: từ thùy thái dương sang ngoài vỏ não thính giác.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "B",
+     "quote": "Recent work has been focused on locating the part of the brain that is responsible for amusia",
+     "how": "\"progress\" thể hiện ở các bước \"have been considered\", \"moved on to\", \"New studies, however\". Đoạn kể nghiên cứu đi từ đâu đến đâu."
+    },
+    {
+     "q": 39,
+     "ans": "G",
+     "quote": "showing twice as much activity on the right side of the brain as a normal brain hearing the same thing",
+     "how": "\"more marked\" ↔ \"twice as much activity\"; \"other people\" ↔ \"a normal brain\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Tác giả hoài nghi: khác biệt là có thật, nhưng thiếu khả năng âm nhạc không phải là bất thường.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "NO",
+     "quote": "it would appear that amusia is some sort of disorder. As a student of neurobiology, however, I am skeptical",
+     "how": "\"convincing\" trái với \"I am skeptical\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Khả năng âm nhạc được coi trọng nhưng ngày nay không còn cần cho sinh tồn.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "B",
+     "quote": "Musical ability is culturally valued",
+     "how": "\"considered to be desirable\" ↔ \"valued\"; \"In most cultures\" ↔ \"culturally\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "What makes an amusia worse off than a musical prodigy?",
+     "how": "Tác giả hỏi người amusia có thiệt gì không, không so ai hạnh phúc hơn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Kết luận: amusia chỉ là một đầu của dải năng lực; chưa có hại gì thì chưa nên gọi là khuyết tật.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "YES",
+     "quote": "Comparing this ‘disorder’ to learning disorders like a specific language impairment seems to be going too far",
+     "how": "\"inappropriate\" ↔ \"going too far\"; \"a real disorder\" ↔ \"learning disorders\". Tác giả còn đặt chữ ‘disorder’ trong ngoặc."
+    },
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "it is no more a disability than having poor fashion sense or bad handwriting",
+     "how": "Chữ viết xấu là vật so sánh, để nói amusia cũng chỉ là chuyện nhỏ. Bài không nói người amusia viết xấu."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q32: tác giả công nhận số liệu của Peretz là \"legitimate\" nhưng không tin kết luận đó là bệnh. Đọc hết đoạn E rồi mới chốt.",
+  "Q31: phương án A và C ngược với kết quả mới: \"located outside the auditory cortex\".",
+  "Q38: phương án A (\"an inability to hear when spoken language rises and falls\") đúng chủ đề nhưng ngược nghĩa, vì người amusia vẫn nghe ra ngữ điệu lời nói.",
+  "Q36: chấn thương não là nguyên nhân của loại amusia mắc phải sau này, không phải loại bẩm sinh."
+ ]
+}
