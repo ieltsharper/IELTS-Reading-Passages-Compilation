@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decorate } from './decorate.mjs';
+import { withStudy } from './study.mjs';
 import { withMeanings } from './vocab.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -371,6 +372,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
     .readdirSync(path.join(root, 'data'))
     .filter((f) => f.endsWith('.json'))
     .map((f) => withMeanings(JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8')), path.join(root, '_generator', 'vocab-meanings', f)))
+    .map((t) => withStudy(t, root))
     .sort((a, b) => a.topic.localeCompare(b.topic));
   for (const t of topics) {
     const dir = path.join(root, t.slug);

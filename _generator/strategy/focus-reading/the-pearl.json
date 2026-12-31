@@ -1,0 +1,75 @@
+{
+  "step1": "Tiêu đề chỉ có hai chữ The Pearl, nên bài sẽ giới thiệu chung về ngọc trai: ngày xưa ai dùng, ngọc hình thành ra sao, có mấy loại, giá trị thế nào, vùng nào sản xuất. Bài có 7 đoạn A–G và nhiều tên nước (Rome, Persia, Japan, Australia, Bahrain, India). Gặp tên nước nào thì khoanh ngay, vì Q5–10 hỏi đúng những tên này.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa"],
+    ["1–4", "Matching Information (đoạn A–G, có thể lặp lại)", "Không, phải đọc xong đoạn mới chốt", "ancient stories, difficulties in cultivating, factors … value, different growth mechanisms"],
+    ["5–10", "Summary Completion (chọn trong khung A–K)", "Được, dò theo tên nước", "gem for women, medicine and a sex drug, imitation pearl industry, most glittery, larger pearls, world's best pearls"],
+    ["11–14", "True / False / Not Given", "Được, dò theo từ khóa", "centre larger, valued the same, Japan smaller than Australia, glow more deeply"]
+  ],
+  "typesNote": "Đọc xong đoạn nào thì hỏi ngay: đoạn này có khớp Q1–4 không, có tên nước nào cho Q5–10 không, có so sánh nào cho Q11–14 không.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Ngọc trai trong lịch sử: phụ nữ La Mã đeo đi ngủ, vùng phương Đông và Ba Tư nghiền làm thuốc, luật năm 1612 chỉ cho hoàng gia đeo, người da đỏ ở Mỹ dùng làm trang sức.",
+      "answers": [
+        { "q": 1, "ans": "A", "quote": "Throughout history, pearls have held a unique presence within the wealthy and powerful.", "how": "\"ancient stories\" ↔ \"Throughout history\", kèm các mốc Roman Empire, Persia Empire, năm 1612; \"customers\" ↔ \"the wealthy and powerful\", \"Roman women\", \"royalty\". Cả đoạn là chuỗi chuyện xưa về người dùng ngọc trai." },
+        { "q": 5, "ans": "B", "quote": "Roman women wore pearls to bed so they could be reminded of their wealth", "how": "\"a gem for women in …\" ↔ \"Roman women wore pearls\"; \"gem\" ↔ \"the favored gem of the wealthy during the Roman Empire\". Vậy chọn Ancient Rome." },
+        { "q": 6, "ans": "J", "quote": "In the Orient and Persia Empire, pearls were ground into powders to cure anything from heart disease to epilepsy, with possible aphrodisiac uses as well.", "how": "\"medicine\" ↔ \"to cure anything from heart disease to epilepsy\"; \"sex drug\" ↔ \"aphrodisiac uses\". Câu này nhắc cả the Orient và Persia, nhưng khung chỉ có Persia." }
+      ],
+      "note": "Đoạn A còn nhắc American Indians dùng ngọc nước ngọt. Đó là để trang trí (decorations and jewelry), không phải làm thuốc, nên không chọn America cho Q6."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Có ba loại ngọc: tự nhiên, nuôi cấy, giả. Ngọc tự nhiên hình thành khi một dị vật lọt vào trong con trai và được bọc dần từng lớp.",
+      "answers": [],
+      "note": "Đoạn này chưa chốt được câu nào. Nó mới nói cách ngọc tự nhiên hình thành, còn Q4 cần điểm khác nhau giữa ngọc nuôi và ngọc tự nhiên, nên đọc tiếp đoạn C."
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Ngọc nuôi khác ngọc tự nhiên ở chỗ dị vật do con người cấy vào, vì vậy lõi to hơn nhiều.",
+      "answers": [
+        { "q": 4, "ans": "C", "quote": "The only difference between natural pearls and cultured pearls is that the irritant is a surgically implanted bead or piece of shell called Mother of Pearl.", "how": "\"distinguish cultured pearls from natural ones\" ↔ \"The only difference between natural pearls and cultured pearls\"; \"growth mechanisms\" ↔ \"the irritant is a surgically implanted bead\" (dị vật được cấy bằng phẫu thuật chứ không tự lọt vào)." },
+        { "q": 11, "ans": "TRUE", "quote": "The resulting core is much larger than in a natural pearl.", "how": "\"centre\" ↔ \"core\"; \"significantly larger\" ↔ \"much larger\". Câu hỏi nói về ngọc nuôi, và cả đoạn C cũng đang tả lõi của ngọc nuôi, nên hai bên khớp nhau." }
+      ]
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Nguồn nước mặn và nước ngọt, chất lượng từng loại, cách cấy mô để tạo ngọc nuôi.",
+      "answers": [],
+      "note": "Đoạn D có câu \"determines value\" nên dễ nhầm với Q3. Ở đây bài chỉ nói giá trị do bản thân viên ngọc quyết định, chưa liệt kê yếu tố nào. Trung Quốc (phần lớn ngọc nuôi nước ngọt) đã được cho sẵn trong đề tóm tắt, không phải đáp án."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Nuôi ngọc mất nhiều năm và rủi ro cao: dị vật bị đào thải, ngọc méo, trai chết, chỉ khoảng 5% số ngọc đạt chuẩn cao.",
+      "answers": [
+        { "q": 2, "ans": "E", "quote": "Often, the irritant may be rejected, the pearl will be terrifically misshapen, or the oyster may simply die from disease or countless other complications.", "how": "\"difficulties\" ↔ \"rejected\", \"misshapen\", \"die from disease\", \"complications\"; \"cultivating process\" ↔ \"the process usually takes several years\". Đoạn D cũng nói về nuôi cấy nhưng chỉ tả cách làm, không nêu khó khăn." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Đoạn dài nhất: ngọc giả, các yếu tố định giá, cách phân biệt thật giả, rồi so ngọc Akoya của Nhật với ngọc biển Nam của Úc.",
+      "answers": [
+        { "q": 7, "ans": "K", "quote": "The Island of Mallorca (in Spain) is known for its imitation pearl industry.", "how": "\"is famous for\" ↔ \"is known for\"; \"imitation pearl industry\" giữ nguyên. Bài ghi rõ Mallorca nằm ở Spain." },
+        { "q": 3, "ans": "F", "quote": "The valuation factors include size, shape, color, quality of surface, orient and luster.", "how": "\"factors that decide the value\" ↔ \"valuation factors\"; \"natural pearls\" ↔ \"The actual value of a natural pearl is determined\" ở ngay câu trước." },
+        { "q": 12, "ans": "FALSE", "quote": "In general, cultured pearls are less valuable than natural pearls", "how": "\"generally\" ↔ \"In general\"; \"valued the same\" trái với \"less valuable than\". Bài nói ngược lại nên là FALSE, không phải NOT GIVEN." },
+        { "q": 8, "ans": "F", "quote": "Among cultured pearls, Akoya pearls from Japan are some of the most lustrous.", "how": "\"the most glittery cultured ones\" ↔ \"Among cultured pearls … the most lustrous\". Nước đi kèm là Japan." },
+        { "q": 9, "ans": "C", "quote": "The South Sea waters of Australia tend to produce the larger pearls; probably because the water along the coast line is supplied with rich nutrients from the ocean floor.", "how": "\"produce larger pearls\" ↔ \"tend to produce the larger pearls\"; \"favourable environment along the coastline\" ↔ \"the water along the coast line is supplied with rich nutrients\"." },
+        { "q": 13, "ans": "TRUE", "quote": "The South Sea waters of Australia tend to produce the larger pearls", "how": "\"usually smaller\" ↔ \"tend to produce the larger pearls\", chỉ đảo chiều so sánh: ngọc Úc thường to hơn nghĩa là ngọc Nhật thường nhỏ hơn. Ngay trước đó bài lấy ví dụ ngọc Akoya của Nhật cỡ 7mm, rồi mới chuyển sang nói về kích thước." },
+        { "q": 14, "ans": "NOT GIVEN", "quote": "Akoya pearls from Japan are some of the most lustrous", "how": "\"glow\" ↔ \"lustrous\", nên bài có nói Akoya rất bóng. Nhưng khi nhắc tới ngọc South Sea của Úc, bài chỉ nói về kích thước, không nói độ bóng. Thiếu một vế để so sánh nên là NOT GIVEN." }
+      ],
+      "note": "Đoạn này chốt 7 câu. Nên dừng lại sau mỗi ý (ngọc giả, định giá, Nhật, Úc) thay vì đọc hết đoạn rồi mới quay lại tìm."
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Vịnh Ba Tư, nhất là Bahrain, từng có ngọc tốt nhất thế giới; dầu mỏ và ô nhiễm làm nghề này tàn; ngày nay Ấn Độ giữ nhiều ngọc tự nhiên nhất.",
+      "answers": [
+        { "q": 10, "ans": "D", "quote": "Historically, the world's best pearls came from the Persian Gulf, especially around what is now Bahrain.", "how": "\"In the past\" ↔ \"Historically\"; \"one country in the Gulf\" ↔ \"the Persian Gulf, especially around what is now Bahrain\"; \"the world's best pearls\" giữ nguyên." }
+      ]
+    }
+  ],
+  "tips": [
+    "Q10: thấy \"Persian Gulf\" dễ chọn J (Persia). Đề hỏi một nước trong vùng Vịnh, và bài gọi tên nước đó là Bahrain.",
+    "Q14: hai vế của phép so sánh đều có trong bài (Akoya của Nhật, South Sea của Úc) nên dễ chọn TRUE. Phải kiểm tra xem bài có so đúng tiêu chí \"độ bóng\" không, hay chỉ so kích thước.",
+    "Q4: đoạn B nói ngọc hình thành thế nào nhưng chỉ nói một loại. Đề có chữ \"distinguish\" thì phải tìm đoạn đặt hai loại cạnh nhau."
+  ]
+}
