@@ -1,0 +1,152 @@
+{
+ "step1": "Tiêu đề: cuộc chiến chống sốt rét ở Ý. Đoán được bài đi theo thời gian, từ lúc chưa biết nguyên nhân tới khi bệnh hết.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–18",
+   "Summary Completion (tối đa hai từ)",
+   "Được, nằm trọn trong đoạn A",
+   "unclean air; rural people; south of Italy; 1880s"
+  ],
+  [
+   "19–21",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "volunteers; malarial zones; quinine"
+  ],
+  [
+   "22–26",
+   "Matching Information (tìm đoạn A–F)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "breakthrough; today's readers; expert; setback; human body"
+  ]
+ ],
+ "typesNote": "Bài điểm một cuốn sách của Snowden. Tên \"Snowden\" xuất hiện ở đâu thì đó là ý của tác giả cuốn sách.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Thế kỷ 19 người ta đổ cho không khí xấu; bệnh lan rộng; thập niên 1880 mới biết là muỗi.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "mosquitoes",
+     "quote": "Everybody now knows that malaria is carried by mosquitoes",
+     "how": "\"the link between malaria and\" ↔ \"malaria is carried by\"; \"Before … was established\" ứng với thế kỷ 19 khi chưa ai biết."
+    },
+    {
+     "q": 15,
+     "ans": "miasma",
+     "quote": "most experts believed that the disease was produced by “miasma” or “poisoning of the air”",
+     "how": "\"the unclean air\" ↔ \"poisoning of the air\"; \"popular theories\" ↔ \"most experts believed\"."
+    },
+    {
+     "q": 16,
+     "ans": "life expectancy",
+     "quote": "the life expectancy of land workers was a terrifying 22.5 years",
+     "how": "\"extremely short\" ↔ \"a terrifying 22.5 years\"; \"rural people\" ↔ \"land workers\"."
+    },
+    {
+     "q": 17,
+     "ans": "hereditary",
+     "quote": "given the widespread belief that malaria was hereditary",
+     "how": "\"giving rise to the idea\" ↔ \"the widespread belief\"; \"the south of Italy\" ↔ \"southern Italians\"."
+    },
+    {
+     "q": 18,
+     "ans": "real culprit",
+     "quote": "the dreaded mosquito was identified as the real culprit",
+     "how": "\"was found to be\" ↔ \"was identified as\"."
+    },
+    {
+     "q": 26,
+     "ans": "A",
+     "quote": "suffered from splenomegaly-a “painful enlargement of the spleen” and “a lifeless stare”",
+     "how": "\"affects the human body\" ứng với lách to đau và ánh mắt vô hồn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Grassi chứng minh muỗi truyền bệnh bằng thí nghiệm trên người tình nguyện.",
+   "answers": [
+    {
+     "q": 22,
+     "ans": "B",
+     "quote": "Grassi was able to make the direct link between the insects (all females of a certain kind) and the disease",
+     "how": "\"A breakthrough\" ↔ \"key discoveries\" và \"startling discovery\"; \"the cause of malaria\" ứng với loài muỗi cái."
+    },
+    {
+     "q": 19,
+     "ans": "NOT GIVEN",
+     "quote": "healthy people were introduced into malarial zones but kept free of mosquito bites",
+     "how": "Bài nói họ khỏe mạnh và thí nghiệm ở Ý. Họ từ vùng nào tới thì không nói."
+    },
+    {
+     "q": 20,
+     "ans": "TRUE",
+     "quote": "healthy people were introduced into malarial zones but kept free of mosquito bites—and remained well",
+     "how": "\"come out … alive\" ↔ \"remained well\". Đoạn A cũng nhắc \"Those who escaped death\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Ý phát quinine, lập trạm y tế, dạy dân; nhiều nông dân nghi ngờ và từ chối.",
+   "answers": [
+    {
+     "q": 21,
+     "ans": "FALSE",
+     "quote": "Doctors were sometimes met with hostility and refusal",
+     "how": "\"successfully managed to give all people\" trái với \"refusal\". Kế hoạch cũng chỉ nhắm tới \"all those in certain regions\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Ca tử vong giảm 80%, rồi chiến tranh và chính sách thời Mussolini làm hỏng kết quả.",
+   "answers": [
+    {
+     "q": 25,
+     "ans": "D",
+     "quote": "As war swept through the drained lands in the 40s, the disease returned with a vengeance",
+     "how": "\"A setback\" ↔ \"returned with a vengeance\"; \"due to government policies\" ứng với tiền chuyển sang chiến trường và cách diệt bệnh \"top-down\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Quân Nazi cố ý gây dịch; chuyên gia Missiroli biết mà không phát thuốc.",
+   "answers": [
+    {
+     "q": 24,
+     "ans": "E",
+     "quote": "he did not distribute quinine, despite being well aware of the epidemic to come",
+     "how": "\"an expert\" ↔ \"the Italian malaria expert Alberto Missiroli\"; \"didn't do anything to restrict\" ↔ \"allowed the epidemic to spread\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Đến 1962 bệnh gần như hết; cuốn sách vẫn có ý nghĩa cho hôm nay.",
+   "answers": [
+    {
+     "q": 23,
+     "ans": "F",
+     "quote": "Snowden's book also has contemporary relevance",
+     "how": "\"today's readers\" ↔ \"contemporary relevance\"; \"A story\" là chuyện nước Ý, đem lại \"a message of hope\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q18: tối đa hai từ, \"real culprit\" vừa đủ. Chỉ ghi \"culprit\" cũng được tính.",
+  "Q21: \"large numbers of rural workers\" có nhận thuốc. Từ gây sai là \"all people\".",
+  "Q24: đoạn E kể cả quân Nazi lẫn quỹ Rockefeller. Người được gọi là \"expert\" chỉ có Missiroli.",
+  "Q14: đoạn A còn nói về đầm lầy và nước, nhưng đó là liên hệ sai của thời trước."
+ ]
+}

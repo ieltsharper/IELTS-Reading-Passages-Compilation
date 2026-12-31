@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề: tiếng mẹ đẻ trong giáo dục. Đoán được bài bàn việc trẻ nhập cư có nên giữ tiếng mẹ đẻ khi đi học hay không.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–4",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "second paragraph; Goethe; firm grasp; suspicious"
+  ],
+  [
+   "5–9",
+   "Summary Completion (chọn từ A–J)",
+   "Được, nằm trọn trong đoạn G",
+   "converse; disappear; same linguistic background; teenage"
+  ],
+  [
+   "10–14",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo tên riêng và ví dụ",
+   "Toronto; Foyer; tell the time; reading comprehension"
+  ]
+ ],
+ "typesNote": "Q5–9 tóm tắt riêng đoạn cuối. Q10 lại quay về đoạn đầu, nên đọc hết câu hỏi trước khi vào bài.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Trường học ngày càng nhiều trẻ nói tiếng khác, một số nhóm coi đó là vấn đề.",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "TRUE",
+     "quote": "58% of kindergarten pupils come from homes where English is not the usual language of communication",
+     "how": "58% không dùng tiếng Anh ở nhà, còn 42%. \"Less than half\" đúng với con số còn lại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Bỏ phí tiếng mẹ đẻ là bỏ phí nguồn lực quốc gia; nghiên cứu ủng hộ việc học hai ngôn ngữ.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "C",
+     "quote": "to waste the resources of the nation by discouraging children from developing their mother tongues is quite simply unintelligent",
+     "how": "\"the wealth of a country\" ↔ \"the resources of the nation\"; nếu bỏ tiếng mẹ đẻ là lãng phí thì trẻ song ngữ là phần đóng góp có giá trị."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Hơn 150 nghiên cứu ủng hộ câu nói của Goethe; trẻ song ngữ nghĩ linh hoạt hơn.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "A",
+     "quote": "More than 150 research studies conducted during the past 25 years strongly support what Goethe, the famous eighteenth-century German philosopher, once said",
+     "how": "\"to lend weight to his argument\": tác giả dẫn lời một triết gia nổi tiếng cùng chiều với các nghiên cứu, để ý mình chắc hơn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Tiếng mẹ đẻ vững thì học tiếng ở trường tốt hơn.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "B",
+     "quote": "children come to school well-prepared to learn the school language and succeed educationally",
+     "how": "\"do much better throughout their time at school\" ↔ \"succeed educationally\"; \"a firm grasp\" ↔ \"a solid foundation\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Hai ngôn ngữ hỗ trợ nhau; lo ngại mất thời gian là không có cơ sở; ví dụ chương trình Foyer ở Bỉ.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "D",
+     "quote": "they worry that they take time away from the majority language",
+     "how": "\"fear\" ↔ \"worry\"; \"use up valuable time\" ↔ \"take time away\"."
+    },
+    {
+     "q": 11,
+     "ans": "FALSE",
+     "quote": "both languages nurture each other for the fact that the educational environment permits children access to both languages",
+     "how": "\"adverse effect\" trái với \"nurture each other\": nghiên cứu cho thấy hai ngôn ngữ giúp nhau nếu trường cho trẻ dùng cả hai."
+    },
+    {
+     "q": 12,
+     "ans": "NOT GIVEN",
+     "quote": "the Foyer program in Belgium, which develops children's speaking and literacy abilities in three languages",
+     "how": "Chương trình ở Bỉ. \"French\" trong bài là ngôn ngữ được dạy, còn hệ thống giáo dục Pháp không được nhắc."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Khái niệm và kỹ năng học bằng tiếng này chuyển được sang tiếng kia.",
+   "answers": [
+    {
+     "q": 13,
+     "ans": "NOT GIVEN",
+     "quote": "Pupils who know how to tell the time in their mother tongue understand the concept of telling time",
+     "how": "Xem giờ chỉ là ví dụ về chuyển khái niệm. Bài không so ai học sớm hơn."
+    },
+    {
+     "q": 14,
+     "ans": "TRUE",
+     "quote": "there is transfer across languages in other skills such as knowing how to distinguish the main idea from the supporting details of a written passage or story",
+     "how": "\"reading comprehension strategies\" ↔ \"distinguish the main idea from the supporting details\"; \"apply … in the other\" ↔ \"transfer across languages\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Trẻ học nói rất nhanh nhưng cũng mất tiếng mẹ đẻ rất nhanh nếu cộng đồng ít người dùng.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "I",
+     "quote": "how quickly bilingual children seem to “pick up” conversational skills in the majority language",
+     "how": "\"ability … to converse\" ↔ \"conversational skills\"; \"acquire\" ↔ \"pick up\"."
+    },
+    {
+     "q": 6,
+     "ans": "D",
+     "quote": "educators are often much less aware of how quickly children can lose their ability to use their mother tongue",
+     "how": "\"at a similar rate\" ↔ \"how quickly\"; \"less well understood\" ↔ \"much less aware\"."
+    },
+    {
+     "q": 7,
+     "ans": "J",
+     "quote": "the concentration of families from a particular linguistic group in the neighborhood",
+     "how": "\"area\" ↔ \"neighborhood\"; \"proportion of people\" ↔ \"concentration of families\"."
+    },
+    {
+     "q": 8,
+     "ans": "F",
+     "quote": "they will use the majority language, in speaking with their peers and siblings and in responding to their parents",
+     "how": "\"family\" ↔ \"siblings\" và \"parents\"; \"may still understand it\" ↔ \"may retain receptive skills\"."
+    },
+    {
+     "q": 9,
+     "ans": "C",
+     "quote": "Pupils frequently become alienated from the cultures of both home and school",
+     "how": "\"a sense of dislocation\" ↔ \"alienated from\"; \"teenage children\" ↔ \"adolescents\"; \"all aspects of their lives\" ↔ \"both home and school\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q11: đoạn G có nói trẻ mất tiếng mẹ đẻ sau khi đi học 2 đến 3 năm. Lý do bài nêu là cộng đồng ít người dùng, không phải bản thân việc học tiếng ở trường.",
+  "Q8: \"teachers\" và \"schools\" dễ được chọn vì đoạn nói về trường học. Bằng chứng chỉ nhắc bạn bè, anh chị em và cha mẹ.",
+  "Q4: câu hỏi tu từ ở đoạn E (\"surely children won't progress as far in the latter?\") là ý của người lo ngại, không phải của tác giả.",
+  "Q1: đoạn B nhắc \"rights of all citizens\" nhưng không đòi sửa luật, nên phương án D không có cơ sở."
+ ]
+}

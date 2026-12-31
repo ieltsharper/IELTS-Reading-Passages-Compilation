@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề: kiến cắt lá và nấm. Đoán được bài kể kiến trồng nấm thế nào và có gì đe dọa vườn nấm.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–19",
+   "Matching Features (nối với loại kiến)",
+   "Không hẳn, phải theo dõi hai nhóm kiến trong cả bài",
+   "toxic leaves; small nests; dead vegetation; single fungus; parasite; Escovopsis"
+  ],
+  [
+   "20–24",
+   "Matching Information (tìm đoạn A–H)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "dangerous outcome; risk; two different nests; earlier than humans; new breed"
+  ],
+  [
+   "25–26",
+   "Multiple Choice",
+   "Được, theo cụm riêng",
+   "keep their gardens free of parasites; under the microscope"
+  ]
+ ],
+ "typesNote": "Lập hai cột bên lề: \"leaf-cutters\" và \"lower attines\". Gặp đặc điểm nào thì ghi vào cột đó, Q14–19 sẽ xong rất nhanh.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Phát hiện mới: vườn nấm của kiến có thể bị một loại mốc tàn phá.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Kiến cắt lá dùng được cả lá có độc nhờ nấm tiêu hóa giúp.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "A",
+     "quote": "the otherwise poisoned harvest of tropical forests whose leaves are laden with terpenoids, alkaloids and other chemicals designed to sicken browsers",
+     "how": "\"toxic leaves\" ↔ \"poisoned harvest\". Chủ ngữ của đoạn là \"Leaf-cutting ants\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "So hai nhóm: kiến cắt lá dùng lá tươi; \"lower attines\" tổ nhỏ hơn, dùng lá chết, xác côn trùng.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "B",
+     "quote": "feed their gardens with detritus like dead leaves, insects and feces",
+     "how": "\"dead vegetation\" ↔ \"dead leaves\"; chủ ngữ là \"the lower attines\"."
+    },
+    {
+     "q": 22,
+     "ans": "C",
+     "quote": "The leaf-cutters use fresh vegetation; the other groups, known as the lower attines because their nests are smaller",
+     "how": "\"Comparison\" thể hiện ở hai vế nối bằng dấu chấm phẩy; \"feeding gardens\" ↔ \"feed their gardens\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Kiến cắt lá chỉ trồng một dòng nấm nên dễ gặp họa; Currie đi tìm ký sinh, ai cũng bảo không có.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "A",
+     "quote": "The leaf-cutters' fungus was indeed descended from a single strain",
+     "how": "\"a single fungus\" ↔ \"a single strain\"; đoạn G nói thêm vườn của chúng có \"fewer alien molds\"."
+    },
+    {
+     "q": 21,
+     "ans": "D",
+     "quote": "Monocultures, which lack the genetic diversity to respond to changing environmental threats, are sitting ducks for parasites",
+     "how": "\"growing a single fungus\" ↔ \"Monocultures\"; \"Risk\" ↔ \"sitting ducks for parasites\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Currie tìm ra Escovopsis, loại mốc diệt cả vườn trong vài ngày.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "E",
+     "quote": "a highly virulent pathogen that can devastate a fungus garden in a couple of days",
+     "how": "\"Dangerous outcome\" ↔ \"devastate a fungus garden\"; kiến trong vườn đó \"just starve to death\"."
+    },
+    {
+     "q": 25,
+     "ans": "A",
+     "quote": "after three years of sifting through attine ant gardens, Mr. Currie discovered they are far from free of infections",
+     "how": "\"verified later\" ứng với \"after three years\": ông nghi ngờ từ đầu và sau đó tìm được bằng chứng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Kiến thường kiểm soát được Escovopsis; nhóm \"lower attines\" đổi giống nấm để đi trước loại mốc này.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "C",
+     "quote": "Evidently the ants usually manage to keep Escovopsis and other parasites under control",
+     "how": "\"normally\" ↔ \"usually\"; \"a highly dangerous parasite\" ↔ \"Escovopsis\". Câu dùng \"the ants\" chung, nên là cả hai nhóm."
+    },
+    {
+     "q": 24,
+     "ans": "F",
+     "quote": "keep changing the variety of fungus in their mushroom gardens, and occasionally domesticating new ones-to stay one step ahead of the relentless Escovopsis",
+     "how": "\"a new breed\" ↔ \"domesticating new ones\"; \"Advantages\" ↔ \"to stay one step ahead of\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Vườn kiến cắt lá ít mốc lạ hơn nhưng nhiễm Escovopsis nhiều hơn.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "B",
+     "quote": "the leaf-cutters had in general fewer alien molds in their gardens than the lower attines",
+     "how": "Kiến cắt lá có ít mốc lạ hơn, nên nhóm sống chung với nhiều loại lạ là \"lower attines\"; ý \"small nests\" đã có ở đoạn C."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Trên da kiến có vi khuẩn tạo kháng sinh, diệt Escovopsis; kiến dùng kháng sinh trước con người hàng triệu năm.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "C",
+     "quote": "Because both the leaf-cutters and the lower attines use Streptomyces",
+     "how": "\"special strategies\" là dùng vi khuẩn làm thuốc; chữ \"both\" chốt đáp án."
+    },
+    {
+     "q": 23,
+     "ans": "H",
+     "quote": "discovered antibiotics millions of years before people did",
+     "how": "\"earlier than by humans\" ↔ \"millions of years before people did\"; \"significant achievements\" ↔ \"two feats beyond the powers of human technology\"."
+    },
+    {
+     "q": 26,
+     "ans": "C",
+     "quote": "it is the source of half the antibiotics used in medicine",
+     "how": "\"useful to humans\" ↔ \"used in medicine\"; \"on the skin\" ↔ \"on the ants' cuticle\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q26: phương án B là điều người ta từng tin. Currie soi kính hiển vi và thấy \"it was not inert wax. It is alive\".",
+  "Q26: phương án D sai ở chữ \"all\": chất này gần như không tác động lên nấm thường, chỉ độc với Escovopsis.",
+  "Q21: đoạn G cũng nhắc nguy cơ khi trồng một giống thuần, nhưng đoạn D giải thích đầy đủ vì sao độc canh dễ gặp họa.",
+  "Q24: đoạn F nói về giống mới. Đầu mút giàu dinh dưỡng ở đoạn G là của giống nấm kiến cắt lá vẫn trồng lâu nay."
+ ]
+}

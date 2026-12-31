@@ -1,0 +1,175 @@
+{
+ "step1": "Tiêu đề ghép hai thứ: công nghệ di động và ngôn ngữ. Đoán được bài hỏi điện thoại đang làm thay đổi cách ta viết và nghĩ ra sao.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Multiple Choice",
+   "Được, theo tên người và số đoạn",
+   "Sherry Turkle; second paragraph; Homo mobilis; Richard Ling; tattoos"
+  ],
+  [
+   "32–36",
+   "Summary Completion (chọn từ A–G)",
+   "Được, theo tên riêng và thế kỷ",
+   "Naomi Baron; 14th century; hand-written; coherent"
+  ],
+  [
+   "37–40",
+   "YES / NO / NOT GIVEN",
+   "Được, dò phần cuối bài",
+   "Older people; social arrangements; television; new technologies"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 9. Phần tóm tắt Q32–36 trải từ đoạn 4 đến đoạn 7.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Sherry Turkle: ngày xưa có cảm xúc rồi mới gọi, giờ gọi để có cảm xúc.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "Young people today seem to be thinking instead: ‘I want to have a feeling, so I need to make a call.’",
+     "how": "\"motivation\" thể hiện ở phần đổi thứ tự: trước là \"I have a feeling so I want to make a call\", nay là gọi để tìm cảm xúc. Lý do gọi điện đã khác."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Từ Homo habilis đến Homo sapiens, công cụ luôn góp phần định nghĩa con người; giờ có thể là Homo mobilis.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "D",
+     "quote": "tools have always played a big part in defining human nature",
+     "how": "\"the stages in our evolution\" ứng với ba tên Homo habilis, Homo erectus, Homo sapiens; mỗi loài gắn với một công cụ (đá và xương, lửa, bánh xe và ngôn ngữ)."
+    },
+    {
+     "q": 29,
+     "ans": "D",
+     "quote": "It does seem to be the way we are going",
+     "how": "\"an appropriate description of modern people\" ↔ \"the way we are going\". Tác giả còn nói ý định của các nhà nghiên cứu là \"serious\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Richard Ling: thiếu niên Na Uy tự đổi cách viết, chỉ dùng trong tin nhắn và email.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "A",
+     "quote": "Both the ‘z’ endings and the pidgin Swedish showed up only in electronic media, never in spoken language",
+     "how": "\"its own language\" ↔ \"showed up only in electronic media, never in spoken language\". Đó là cách viết riêng của môi trường nhắn tin."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Kiểu viết ấy là dấu hiệu nhận nhau như hình xăm. Naomi Baron lo rằng quy tắc ngôn ngữ đang bị bỏ.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "C",
+     "quote": "a new kind of marker, such as tattoos, that identify people as members of a group",
+     "how": "\"the same social function\" ↔ \"identify people as members of a group\"."
+    },
+    {
+     "q": 32,
+     "ans": "C",
+     "quote": "when typed on the small screens of mobile handsets, absolutely anything, linguistically speaking, seems to go",
+     "how": "\"critical of\" ↔ \"sees more worrying trends\"; \"texting\" ↔ \"typed on the small screens of mobile handsets\"; \"errors\" ứng với chuyện ‘its’ và ‘it’s’ lẫn lộn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Một số học giả lại hoan nghênh: thời Chaucer cũng không có chính tả cố định mà văn vẫn hay.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "D",
+     "quote": "there were no set spelling conventions, but he managed to compose interesting texts nonetheless",
+     "how": "\"lacked certain rules\" ↔ \"no set spelling conventions\"; \"remained engaging\" ↔ \"interesting texts nonetheless\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Baron phản đối: người ta viết nhiều hơn, nhanh hơn và dở hơn; thời bút lông viết ít nhưng cẩn thận.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "F",
+     "quote": "people today are writing vastly larger amounts of text than ever before",
+     "how": "\"quantity\" ↔ \"vastly larger amounts of text\"; \"hand-written texts of the past\" ↔ \"the eras of quills, pens\"."
+    },
+    {
+     "q": 36,
+     "ans": "E",
+     "quote": "they don’t have that time, so they concentrate on speed alone",
+     "how": "\"haste\" ↔ \"concentrate on speed alone\". Hậu quả của việc vội là bài viết rời rạc, nói ở đoạn 7."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Ngôn ngữ là phương tiện của suy nghĩ, nên viết ẩu dẫn đến nghĩ lộn xộn.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "stumble through without a thought for what they actually want to say",
+     "how": "\"fail to give enough thought\" ↔ \"without a thought\"; \"the content of their writing\" ↔ \"what they actually want to say\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Người lớn tuổi dùng điện thoại để sắp xếp việc; người trẻ dùng để khỏi phải hứa hẹn chắc chắn.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "NOT GIVEN",
+     "quote": "Older people use their mobile phones to ‘micro-coordinate’ with partners during the day",
+     "how": "Bài so mục đích dùng, không so ai dùng nhiều hơn."
+    },
+    {
+     "q": 38,
+     "ans": "YES",
+     "quote": "micro-coordinate in order to avoid committing themselves to any fixed meeting time, location, or person at all",
+     "how": "\"avoid making firm\" ↔ \"avoid committing themselves\"; \"social arrangements\" ↔ \"fixed meeting time, location, or person\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Tác giả: lo lắng này có lẽ quá mức, như từng lo về tivi; rồi con người sẽ tự điều chỉnh.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "NO",
+     "quote": "That description is quite the opposite of what youth culture has in fact become",
+     "how": "\"have proved correct\" trái với \"quite the opposite of what youth culture has in fact become\"."
+    },
+    {
+     "q": 40,
+     "ans": "NOT GIVEN",
+     "quote": "Every technology has created new excess and silliness",
+     "how": "Bài nói mọi công nghệ đều gây quá đà rồi được chỉnh lại. Không có so sánh công nghệ nào được ưa chuộng lâu hơn."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q31: phương án A nghe hợp vì hình xăm là ký hiệu. Bài nêu thẳng điểm chung là đánh dấu người cùng nhóm, nên chọn chức năng xã hội.",
+  "Q37: đoạn 8 có cả \"Older people\" và \"younger people\" nên dễ tưởng có so sánh số lượng. Chỉ có mục đích là khác nhau.",
+  "Q35 và Q36: hai chỗ trống đứng cạnh nhau. \"give enough … to the content\" cần thứ mình bỏ vào nội dung (thought), còn \"As a result of their …\" cần nguyên nhân (haste)."
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề hỏi graffiti là nghệ thuật hay tội phạm. Nhìn câu hỏi thì hầu hết nói về cách xóa và phòng ngừa, nên trọng tâm của bài là xử lý graffiti.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–19",
+   "Matching Information (tìm đoạn A–G)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "chemically cleaning; gentle removal; community; preventive measures; owner; as soon as possible"
+  ],
+  [
+   "20–23",
+   "Multiple Choice (chọn hai)",
+   "Được, đoạn D và đoạn E",
+   "removal of graffiti; preventive measures"
+  ],
+  [
+   "24–27",
+   "Summary Completion (tối đa hai từ)",
+   "Được, trải từ đầu tới cuối bài",
+   "Ancient graffiti; police, signature; Operatives; coated surface"
+  ]
+ ],
+ "typesNote": "Đoạn B được dùng hai lần. Đọc tới đoạn D và E thì chốt luôn hai câu chọn đáp án đôi.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Graffiti là gì, có từ thời cổ và có giá trị lịch sử.",
+   "answers": [
+    {
+     "q": 24,
+     "ans": "social history",
+     "quote": "providing a social history of life and events at that time",
+     "how": "\"records\" ↔ \"providing\"; \"details of life in that period\" ↔ \"life and events at that time\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Vì sao phải xóa nhanh: tránh bắt chước, tránh xúc phạm, mực khô khó tẩy, khu vực xuống cấp.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "B",
+     "quote": "It is usually considered a priority to remove graffiti as quickly as possible after it appears. This is for several reasons",
+     "how": "\"as soon as possible\" ↔ \"as quickly as possible\"; \"reasons\" lặp lại."
+    },
+    {
+     "q": 16,
+     "ans": "B",
+     "quote": "Graffiti can also lead to more serious forms of vandalism and, ultimately, the deterioration of an area, contributing to social decline",
+     "how": "\"accumulative\" ứng với chuỗi từ \"lead to\" tới \"ultimately\"; \"community\" ↔ \"an area\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Chủ nhà cần biết cách xử lý: báo cảnh sát, chụp ảnh làm bằng chứng.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "C",
+     "quote": "it is important that the owners of buildings or other structures and their consultants are aware of the approach they should take",
+     "how": "\"the owner of the building\" ↔ \"the owners of buildings\"; \"legal\" ứng với việc báo cảnh sát để \"bringing a prosecution\"."
+    },
+    {
+     "q": 25,
+     "ans": "tag",
+     "quote": "stylised signatures or nicknames, known as 'tags', which may already be familiar to local police",
+     "how": "\"called\" ↔ \"known as\". Trước chỗ trống có \"a\" nên ghi số ít."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Hai cách xóa: hóa chất và cơ học; cả hai đều cần an toàn và nên thử trước.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "D",
+     "quote": "these solvents can range from water to potentially hazardous chemical 'cocktails'",
+     "how": "\"chemically cleaning\" ↔ \"Chemical preparations\"; \"may cause damage\" ↔ \"potentially hazardous\"."
+    },
+    {
+     "q": 26,
+     "ans": "protective equipment",
+     "quote": "wear the appropriate protective equipment",
+     "how": "\"put on\" ↔ \"wear\"; \"suitable\" ↔ \"appropriate\"."
+    },
+    {
+     "q": 20,
+     "ans": "B",
+     "quote": "small trial areas should be undertaken to assess the impact of more extensive treatment",
+     "how": "\"A small patch trial\" ↔ \"small trial areas\"; \"large-scale\" ↔ \"more extensive\"."
+    },
+    {
+     "q": 21,
+     "ans": "D",
+     "quote": "Care should be taken to comply with health and safety legislation with regard to the protection of both passers-by and any person carrying out the cleaning",
+     "how": "\"risks in both\" ứng với hóa chất \"potentially hazardous\" và cách cơ học \"abrade or chip\" bề mặt."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Phòng ngừa: camera, tuần tra, rào chắn; mỗi nơi cần cách riêng.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "E",
+     "quote": "As no two sites are the same, no one set of protection measures will be suitable for all situations",
+     "how": "\"different preventive measures\" ↔ \"A variety of preventive strategies\"; \"cope with\" ↔ \"combat\"."
+    },
+    {
+     "q": 22,
+     "ans": "B",
+     "quote": "Security patrols will also act as a deterrent to prevent recurring attacks",
+     "how": "\"effective\" ↔ \"act as a deterrent\"; \"patrols\" lặp lại."
+    },
+    {
+     "q": 23,
+     "ans": "D",
+     "quote": "prominently placed cameras have been shown to reduce anti-social behavior of all types including graffiti",
+     "how": "\"more visible\" ↔ \"prominently placed\"; \"effective\" ↔ \"have been shown to reduce\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Nơi bị vẽ nhiều lần nên phủ một lớp chống graffiti.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này chuẩn bị ý cho Q15 và Q27 ở đoạn sau."
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Bề mặt đã phủ thì xóa dễ, chỉ cần nước áp lực thấp.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "G",
+     "quote": "usually using low-pressure water which reduces the possibility of damage",
+     "how": "\"gentle removal\" ↔ \"low-pressure water\"; \"a precautionary strategy\" ↔ \"a surface that has been treated in this way\"."
+    },
+    {
+     "q": 27,
+     "ans": "water",
+     "quote": "Removal of graffiti from a surface that has been treated in this way is much easier, usually using low-pressure water",
+     "how": "\"more convenient\" ↔ \"easier\"; \"coated surface\" ứng với bề mặt đã phủ lớp chống graffiti."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q22–23: phương án B viết \"police patrols\", bài viết \"Security patrols\". Vẫn chọn B vì các phương án còn lại không được bài nêu là có hiệu quả.",
+  "Q22–23: phương án E nói \"a whole new surface\". Lớp phủ ở đoạn F chỉ là \"a thin veneer\" trên bề mặt cũ.",
+  "Q20–21: phương án C và E so hóa chất với cơ học về giá và mức áp dụng, bài không so như vậy.",
+  "Q15: đoạn F có chữ \"gentle methods\" nhưng nói xóa nhiều lần vẫn gây hại. Lợi ích của lớp phủ nằm ở đoạn G."
+ ]
+}

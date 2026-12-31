@@ -1,0 +1,176 @@
+{
+ "step1": "Tiêu đề gồm tên một người và \"The Discovery of Slowness\". Đọc lướt sẽ thấy đây còn là tên một tiểu thuyết, nên phải tách Franklin thật với Franklin trong truyện.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–6",
+   "Matching Information (tìm đoạn A–I)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "occupation; bullied; popularity; not much based on facts; career after expedition; central scheme"
+  ],
+  [
+   "7–10",
+   "Summary Completion (chọn từ A–K)",
+   "Được, theo thứ tự bài",
+   "memoirs; childhood; Arctic; sustainable development"
+  ],
+  [
+   "11–14",
+   "Multiple Choice",
+   "Được, theo cụm riêng",
+   "ice is a slow mover; sailors; maritime life; a million copies"
+  ]
+ ],
+ "typesNote": "Bài có vài chỗ mất chữ, trang ghi […] ở đoạn A, G và H. Đoạn A, B kể người thật; từ đoạn C là nhân vật trong tiểu thuyết.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Franklin vào Hải quân năm 14 tuổi, đánh trận rồi chuyển sang thám hiểm Bắc Cực.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "A",
+     "quote": "He joined the Navy as a midshipman at the age of 14 and fought in the battles of Copenhagen and Trafalgar",
+     "how": "\"occupation\" ↔ \"joined the Navy\"; \"before he began\" suy từ việc hòa bình lập lại thì ông mới \"turned his attention\" sang việc khác."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Sau chuyến đi thành công, ông viết sách du ký, làm thống đốc, rồi mất tích trong chuyến năm 1845.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "B",
+     "quote": "There followed a career as a travel writer and salon-goer",
+     "how": "\"career\" lặp lại; \"after his unmatched expedition\" ↔ \"There followed\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Tiểu thuyết gia Nadolny gán cho Franklin tính \"chậm rãi\", không có bằng chứng lịch sử.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "C",
+     "quote": "he has endowed his John Franklin with a defining character trait for which there is no historical evidence",
+     "how": "\"not much based on facts\" ↔ \"no historical evidence\"."
+    },
+    {
+     "q": 7,
+     "ans": "C",
+     "quote": "a defining character trait for which there is no historical evidence: 'slowness', or 'calmness'",
+     "how": "\"personality\" ↔ \"character trait\"; \"define\" ↔ \"defining\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Cậu bé Franklin chậm, bị bắt nạt nhưng không chịu làm theo người khác.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "D",
+     "quote": "Despite the bullying of his peers, Franklin resolves not to fall into step with 'their way of doing things'",
+     "how": "\"reacting strangely\" ứng với việc bị bắt nạt mà vẫn không đổi theo các bạn; \"other children\" ↔ \"his peers\"."
+    },
+    {
+     "q": 8,
+     "ans": "J",
+     "quote": "Despite the bullying of his peers, Franklin resolves not to fall into step with 'their way of doing things'",
+     "how": "\"determination\" ↔ \"resolves\"; \"not to copy\" ↔ \"not to fall into step with\". Trong bảng chỉ có \"bully\" ứng với \"the bullying of his peers\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Cậu mơ tới Bắc Cực; băng chậm nên người thám hiểm phải kiên nhẫn.",
+   "answers": [
+    {
+     "q": 9,
+     "ans": "H",
+     "quote": "a boy dreaming of the 'open water and the time without hours and days'",
+     "how": "\"timelessness\" ↔ \"time without hours and days\"."
+    },
+    {
+     "q": 11,
+     "ans": "D",
+     "quote": "Ice demands corresponding patience from those who venture onto it",
+     "how": "\"the quality of being patient\" ↔ \"patience\"; \"an explorer\" ↔ \"those who venture onto it\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Trong Hải quân, ông học thuộc sẵn câu chữ, giữ nhịp riêng và dần được kính trọng.",
+   "answers": [
+    {
+     "q": 12,
+     "ans": "C",
+     "quote": "he memorizes 'entire fleets of words and batteries of response'",
+     "how": "\"words and phrases\" ↔ \"entire fleets of words and batteries of response\"; \"previously memorized\" ↔ \"memorizes\"."
+    },
+    {
+     "q": 13,
+     "ans": "C",
+     "quote": "Franklin persists in doing things his way, and gradually earns the respect of those around him",
+     "how": "\"insisted on doing things his own way\" ↔ \"persists in doing things his way\"; \"finally won him respect\" ↔ \"gradually earns the respect\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Tiểu thuyết bán hơn một triệu bản, được nhiều nhóm ở châu Âu dùng.",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "F",
+     "quote": "as a manual […] and by European pressure groups and institutions representing causes as diverse as sustainable development",
+     "how": "\"guidebook\" ↔ \"manual\"; \"movements\" ↔ \"causes\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Các nhóm này chung một điều: không thích nhịp sống quá nhanh; ví dụ nhà thờ, nhóm quản lý, giới hạn tốc độ.",
+   "answers": [
+    {
+     "q": 3,
+     "ans": "H",
+     "quote": "The various groups that have taken the novel up have one thing in common: a dislike of the high-speed culture of Postmodernity",
+     "how": "\"The reason for the popularity\" ứng với việc các nhóm tìm đến cuốn sách vì cùng \"a dislike of the high-speed culture\"."
+    },
+    {
+     "q": 6,
+     "ans": "H",
+     "quote": "he is immune to 'the compulsion to be constantly occupied', and to the idea that 'someone was better if he could do the same thing fast.'",
+     "how": "\"The central scheme\" là chống lại sự vội vã, thể hiện qua chính lời trích từ truyện trong đoạn này."
+    },
+    {
+     "q": 14,
+     "ans": "A",
+     "quote": "Nadolny's Franklin appeals to them because he is immune to 'the compulsion to be constantly occupied'",
+     "how": "\"aspects of the life people would like to enjoy\" ứng với lối sống không vội; \"appeals to them because\" chỉ ra lý do người ta thích."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn I",
+   "idea": "Giới quản lý cũng thích vì truyện có nhiều câu về thời gian và hiệu quả.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  }
+ ],
+ "tips": [
+  "Q4 và Q7: cùng một câu ở đoạn C trả lời cho cả hai, đừng ngại dùng lại bằng chứng.",
+  "Q12: phương án B lấy chữ \"bric-a-brac language\" nhưng gán mục đích sai. Ông nói vậy vì chậm, không phải để tỏ thái độ.",
+  "Q14: tranh luận tốc độ và nhà thờ Đức đều có trong đoạn H, nhưng đó là hệ quả khi sách đã nổi tiếng.",
+  "Q3: đoạn G có số bản bán ra, đó là bằng chứng sách được ưa chuộng. Lý do thì nằm ở đoạn H."
+ ]
+}

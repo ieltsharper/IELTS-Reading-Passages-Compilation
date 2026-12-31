@@ -1,0 +1,212 @@
+{
+ "step1": "Tiêu đề nói về việc làm mới hình ảnh bảo tàng nghệ thuật, dòng phụ cho biết ví dụ là National Gallery of Victoria (NGV). Bài sẽ so tòa nhà cũ với tòa nhà mới, và tác giả có khen có chê.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Multiple Choice",
+   "Được, theo thứ tự bài",
+   "paragraph 1; old NGV; new NGV; rental \"blockbuster\""
+  ],
+  [
+   "31–35",
+   "YES / NO / NOT GIVEN",
+   "Được, theo tên người và cụm riêng",
+   "Roy Grounds; Mario Bellini; first-time visitors; too much change"
+  ],
+  [
+   "36–40",
+   "Matching Sentence Endings",
+   "Được, theo nửa câu đầu",
+   "large space; children move freely; museum building itself; blockbuster; continue to be successful"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 16. Đoạn 2 đến 5 nói về tòa nhà năm 1968, từ đoạn 6 là tòa nhà năm 2003.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Bảo tàng đang thay đổi; liệu không gian mới có đổi cách ta đến với nghệ thuật không? Vừa có vừa không.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "Do any of these newly developed spaces indicate a fundamental shift in the ways we engage with art",
+     "how": "\"gallery design\" ↔ \"newly developed spaces\"; \"art appreciation\" ↔ \"the ways we engage with art\". Tác giả đặt câu hỏi để cân nhắc, đúng với chữ \"Considering\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Tòa nhà năm 1968 của Roy Grounds có nhiều điểm sáng tạo.",
+   "answers": [],
+   "note": "Chưa chốt câu nào. Đây là phần khen, đáp án phần chê của Q28 nằm ở đoạn 5."
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Thiết kế 1968 giúp khách đi lại nhanh, có phòng triển lãm tạm và Great Hall rất rộng.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "NO",
+     "quote": "represented an unprecedented emphasis on the ancillary roles of corporate functions and public performances in the contemporary museum",
+     "how": "\"failed to recognise the importance\" trái hẳn với \"an unprecedented emphasis\"; \"functions and performances\" ↔ \"corporate functions and public performances\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Great Hall tỏ ra là lựa chọn khôn ngoan: cho thuê kiếm tiền và cho trẻ em chạy chơi.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "F",
+     "quote": "the need to generate additional funds via room hire",
+     "how": "\"increasing revenue\" ↔ \"generate additional funds\"; \"a large space\" là Great Hall, được cho thuê (\"room hire\")."
+    },
+    {
+     "q": 37,
+     "ans": "E",
+     "quote": "As an unintimidating introduction to the lifelong rigors of visiting art museums, its impact on attendance cannot be overestimated",
+     "how": "\"children are allowed to move freely\" ↔ \"children to roam at large\"; \"encourage museum visitors in the future\" ↔ \"its impact on attendance\", vì thói quen đi bảo tàng này kéo dài cả đời (\"lifelong\")."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Điểm chưa ổn của tòa nhà cũ: bức tường không cửa sổ và hào nước bao quanh.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "B",
+     "quote": "the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the institution",
+     "how": "\"the building\" ↔ \"windowless wall and the surrounding moat\"; \"make art seem remote\" ↔ \"a rather unwelcoming expression\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Tòa nhà mới năm 2003 của Mario Bellini tập trung vào hình ảnh bảo tàng thân thiện, hiệu quả.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "NO",
+     "quote": "his design reflects what the new, improved, twenty-first-century global museum feels it should be emphasizing to its visitors",
+     "how": "\"rejects\" trái với \"reflects\"; \"international museum design trends\" ↔ \"twenty-first-century global museum\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "Mario Bellini’s redeveloped NGV opened in 2003",
+     "how": "Bellini chỉ được nhắc cùng NGV. Bài không nói ông làm bảo tàng nào sau đó."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Bước vào chỉ thấy phòng gửi đồ, quầy thông tin, quầy vé, quán cà phê, cửa hàng; không thấy nghệ thuật.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "C",
+     "quote": "All of this is certainly impressive, but where has the art gone?",
+     "how": "\"the art is obscured by the entrance\" ↔ \"screening off our vision to the right\"; \"frustrated\" thể hiện qua câu hỏi \"where has the art gone?\" và \"We are not allowed to see the exhibitions until\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Phòng trưng bày mới rất đẹp, nhưng bộ sưu tập thường trực dễ bị lu mờ.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "NOT GIVEN",
+     "quote": "in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement",
+     "how": "Có nhắc \"first-time visitors\" nhưng chỉ để nói họ sẽ thích. Không có chi tiết nào về việc NGV đếm hay theo dõi số khách."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Trường hợp cực đoan: tòa nhà thay luôn tác phẩm làm điểm thu hút.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "C",
+     "quote": "the construction of new buildings that supplant the artworks inside them, becoming the major attractions themselves",
+     "how": "\"The art loses its importance\" ↔ \"supplant the artworks inside them\"; \"the museum building itself\" ↔ \"new buildings\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Vào xem bộ sưu tập thường trực miễn phí, nên NGV cần triển lãm lớn có bán vé.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "B",
+     "quote": "the NGV needs something to keep the paying public coming back",
+     "how": "\"financial necessity\" ↔ \"needs something to keep the paying public coming back\". Câu sau cho biết thứ đó chính là \"blockbuster\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 11",
+   "idea": "The Impressionists đông khách, nhưng triển lãm đi thuê tạo cảm giác hàng may sẵn.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "the prevalence of these ‘rental’ blockbusters cannot help but introduce a certain ‘off-the-rack’ feeling to the institution’s exhibition program",
+     "how": "\"over-reliance\" ↔ \"prevalence\"; \"lose its individuality\" ↔ \"a certain ‘off-the-rack’ feeling\" (như quần áo may sẵn, nơi nào cũng giống nhau)."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 12",
+   "idea": "Triển lãm lớn còn lấn chỗ dự án khác và lấy bớt sức của người phụ trách.",
+   "answers": [],
+   "note": "Không chốt câu nào, chỉ củng cố ý chê ở đoạn 11."
+  },
+  {
+   "para": "Đoạn 13",
+   "idea": "Bảo tàng giỏi đến mấy cũng phải cân nhiều ưu tiên trái ngược.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "D",
+     "quote": "needs to be able to juggle numerous, often conflicting priorities",
+     "how": "\"balance\" ↔ \"juggle\"; \"opposing demands\" ↔ \"conflicting priorities\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 14 và 15",
+   "idea": "Hai ví dụ về ưu tiên trái ngược.",
+   "answers": [],
+   "note": "Hai gạch đầu dòng này là ví dụ cho Q40, đọc lướt để xác nhận."
+  },
+  {
+   "para": "Đoạn 16",
+   "idea": "Kết: không dễ, và đổi mới quá tay có thể thành thảm họa.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "YES",
+     "quote": "the effect of too much innovation in museums can be disastrous",
+     "how": "\"Too much change\" ↔ \"too much innovation\"; \"negative impacts\" ↔ \"can be disastrous\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q30: phương án D (\"original programme\") ngược với đoạn 11, nơi tác giả nói triển lãm đi thuê làm chương trình mất nét riêng.",
+  "Q29: tác giả có nhắc quầy vé nhưng để than là phải đi qua nhiều thứ, không khen vị trí quầy vé như phương án A.",
+  "Q34: thấy đúng cụm \"first-time visitors\" chưa đủ. Phải tìm xem bài có nói NGV theo dõi con số hay không.",
+  "Q28: đoạn 2 đến 4 toàn khen tòa nhà cũ. Phải chờ cụm \"have not withstood the test of time\" ở đoạn 5 mới tới phần chê."
+ ]
+}

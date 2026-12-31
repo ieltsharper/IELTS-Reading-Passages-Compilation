@@ -1,0 +1,158 @@
+{
+ "step1": "Tiêu đề và dòng giới thiệu cho biết đây là lời nói đầu của một cuốn sử, tác giả giải thích phạm vi nghiên cứu. Đoán được bài sẽ lần lượt giới hạn thời gian, địa điểm và nhóm người.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Multiple Choice",
+   "Được, theo cụm riêng",
+   "second paragraph; Ostia; Fortune has favoured; urban and rural"
+  ],
+  [
+   "31–36",
+   "YES / NO / NOT GIVEN",
+   "Được, theo tên riêng",
+   "Arabia; Latin literature; Herculaneum, Pompeii; peasants; Entertainment"
+  ],
+  [
+   "37–40",
+   "Summary Completion (chọn từ A–I)",
+   "Được một phần, ý trải nhiều đoạn",
+   "limit; focus on; the people that ruled; strength, weaknesses"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 6. Q37–40 tóm tắt cả bài, nên điền dần khi đọc tới.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Phong tục đổi rất nhanh, nên phải nghiên cứu trong một khoảng thời gian xác định.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "I",
+     "quote": "we must study it within a strictly defined time",
+     "how": "\"limit\" ↔ \"strictly defined\"; \"investigation\" ↔ \"study\", sau này còn gọi là \"our study of Roman life\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Chọn thế hệ sinh khoảng giữa thế kỷ 1: lúc đế chế mạnh và giàu nhất.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "H",
+     "quote": "Since a choice of time must necessarily be made, this history will confine itself to studying the generation which was born about the middle of the first century AD",
+     "how": "\"period\" ↔ \"a choice of time\"; \"focus on a limited\" ↔ \"confine itself to\"."
+    },
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "In the material domain, this generation attained the pinnacle of ancient civilization",
+     "how": "\"The Roman standard of living\" ↔ \"In the material domain\"; \"reached its highest level\" ↔ \"attained the pinnacle\"."
+    },
+    {
+     "q": 31,
+     "ans": "NOT GIVEN",
+     "quote": "the conquest of Arabia, which helped to bring the riches of India and East Asia flooding into Rome",
+     "how": "Thứ đổ về Rome là của cải. Bài không nói gì về người di cư từ phương Đông."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Thời kỳ này có rất nhiều nguồn: văn học, di tích ở Rome, Herculaneum, Pompeii, Ostia.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "YES",
+     "quote": "all the more fortunate in that Latin literature was soon to run nearly dry - this generation is the one whose records combine to offer us the most complete picture of Roman life",
+     "how": "\"later Latin literature\" ít thông tin vì \"soon to run nearly dry\"; \"More can be learned\" ↔ \"the most complete picture of Roman life\"."
+    },
+    {
+     "q": 33,
+     "ans": "NOT GIVEN",
+     "quote": "supply an immense fund of archaeological evidence",
+     "how": "Hai thành phố cho nhiều bằng chứng. Bài không nói bằng chứng đó sửa lại một hiểu lầm nào."
+    },
+    {
+     "q": 28,
+     "ans": "B",
+     "quote": "Later excavations have also restored to us the ruins of the city of Ostia",
+     "how": "\"archaeological research\" ↔ \"excavations\"; Ostia được kể tiếp sau câu về \"archaeological evidence\"."
+    },
+    {
+     "q": 29,
+     "ans": "C",
+     "quote": "We have a profusion of vivid and picturesque descriptions, precise and colourful",
+     "how": "\"a wide range of sources\" gồm sách của Martial, Juvenal, Pliny và di tích khảo cổ. Câu \"Fortune has favoured the historian of this time\" khép lại đoạn liệt kê nguồn này."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Phải giới hạn cả không gian: nông thôn và thành thị thời đó cách nhau rất xa.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "B",
+     "quote": "a much greater gulf separated the peasant from the townsman of antiquity",
+     "how": "\"had little in common\" ↔ \"a much greater gulf separated\"; \"rural life and urban life\" ↔ \"the peasant from the townsman\"."
+    },
+    {
+     "q": 34,
+     "ans": "NO",
+     "quote": "When the barbarian forces began to invade Roman territory, the peasants decided to fight alongside them",
+     "how": "\"provided assistance to the Empire\" trái với việc nông dân \"fight alongside them\", trong đó \"them\" là quân xâm lược."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Nông dân khổ cực, không có trò vui như dân thành thị; tác giả chọn viết về người sống trong thành Rome.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "YES",
+     "quote": "The peasant knew nothing but unending labour without profit",
+     "how": "\"a difficult life\" ↔ \"unending labour without profit\"."
+    },
+    {
+     "q": 36,
+     "ans": "NO",
+     "quote": "was unable to enjoy the activities available in even the poorest of cities",
+     "how": "\"limited to the city of Rome itself\" trái với \"available in even the poorest of cities\": thành phố nghèo nhất cũng có sân thể thao, nhà tắm, biểu diễn."
+    },
+    {
+     "q": 39,
+     "ans": "E",
+     "quote": "those Roman subjects who spent their time exclusively in the town",
+     "how": "\"city-dwellers\" ↔ \"spent their time exclusively in the town\"; \"concentrate on the section of the population\" ↔ \"The time which we have chosen to describe\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Muốn hiểu đời sống phải dựng lại khung cảnh vật chất, các tầng lớp và nền tảng tư tưởng.",
+   "answers": [
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "We must also investigate the moral background of thought and sentiment which can help explain both its strength and its weaknesses",
+     "how": "\"values\" ↔ \"the moral background of thought and sentiment\"; \"strength\" và \"weaknesses\" lặp lại nguyên."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q34: chữ \"them\" ở cuối câu chỉ \"the barbarian forces\". Đọc nhầm sang người La Mã là chọn sai.",
+  "Q40: \"social classes\" cũng ở đoạn 6 nhưng ứng với cụm \"the people that ruled the country\" đã có sẵn trong đề. Phần giải thích điểm mạnh yếu là \"the moral background\".",
+  "Q31: thấy \"flooding into Rome\" dễ nghĩ đến dòng người. Chủ ngữ của cụm này là \"the riches\".",
+  "Q28: phương án D bẫy ở chữ \"town planning\". Bài nói Hadrian xây Ostia theo ý ông, không so bố cục với Rome."
+ ]
+}

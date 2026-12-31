@@ -1,0 +1,152 @@
+{
+ "step1": "Tiêu đề gọi âm nhạc là ngôn ngữ ai cũng nói. Đoán được bài so âm nhạc với ngôn ngữ và hỏi vì sao con người thích nhạc.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Matching Headings",
+   "Không, đọc hết từng phần mới chốt",
+   "ý chính mỗi phần A–E"
+  ],
+  [
+   "32–38",
+   "Matching Features (nối người với ý kiến)",
+   "Được, dò tên người",
+   "Pinker; Musicologists; Pythagoras; Schwartz; Hauser; Rosen; Trehub"
+  ],
+  [
+   "39–40",
+   "Multiple Choice",
+   "Q39 được, Q40 để cuối",
+   "animal music; main theme"
+  ]
+ ],
+ "typesNote": "Bộ tiêu đề của đề này không khớp thật chặt với từng phần, nên trang chấp nhận hai đáp án cho mỗi câu Q27–31. Đáp án thứ hai ghi ở phần bẫy bên dưới.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Âm nhạc và ngôn ngữ đều phổ quát, nhưng ngôn ngữ được giới khoa học coi trọng hơn nhiều.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "iii",
+     "quote": "words and melody have acquired a vastly different status in the lab and the seminar room",
+     "how": "\"contrasted\" ↔ \"vastly different status\"; đoạn đặt âm nhạc cạnh ngôn ngữ bằng chữ \"by contrast\"."
+    },
+    {
+     "q": 32,
+     "ans": "F",
+     "quote": "music is generally treated as an evolutionary frippery-mere “auditory cheesecake”, as the Harvard cognitive scientist Steven Pinker puts it",
+     "how": "\"doesn't enjoy the same status\" ↔ \"a vastly different status\"; ngôn ngữ thì \"considered essential\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Nghiên cứu mới nối âm nhạc với ngôn ngữ; nhắc lại cách hiểu truyền thống và Pythagoras.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "iv",
+     "quote": "A flurry of recent publications suggests that language and music may equally be able to tell us who we are",
+     "how": "\"Current research\" ↔ \"recent publications\"."
+    },
+    {
+     "q": 33,
+     "ans": "B",
+     "quote": "while each culture stamps a special identity onto its music, music itself has some universal qualities",
+     "how": "\"a universal character\" ↔ \"some universal qualities\"; \"cultural influences\" ↔ \"each culture stamps a special identity\"."
+    },
+    {
+     "q": 34,
+     "ans": "E",
+     "quote": "Pythagoras was the first to note a direct relationship between the harmoniousness of a tone combination and the physical dimensions of the object that produced it",
+     "how": "\"discovered\" ↔ \"was the first to note\"; \"mathematical basis\" ↔ \"simple ratios\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Ý \"nhạc là toán\" bị bác bỏ; nhóm Schwartz cho rằng sở thích âm nhạc đến từ âm thanh lời nói.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "vii",
+     "quote": "This music-is-math idea is often accompanied by the notion that music, formally speaking at least, exists apart from the world",
+     "how": "\"historical theories\" ứng với quan niệm cũ này và \"the long-standing notion\" của Rosen."
+    },
+    {
+     "q": 37,
+     "ans": "A",
+     "quote": "music is entirely abstracted from the world in which we live",
+     "how": "\"exists outside of the world\" ↔ \"abstracted from the world\". Đây là ý Charles Rosen bàn tới."
+    },
+    {
+     "q": 35,
+     "ans": "D",
+     "quote": "Human musical preferences are fundamentally shaped not by elegant algorithms or ratios but by the messy sounds of real life",
+     "how": "\"Music preference\" ↔ \"Human musical preferences\"; \"surrounding influences\" ↔ \"the messy sounds of real life\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Động vật có cảm nhạc không: thí nghiệm trước chỉ cho chúng nghe nhạc của người.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "ii",
+     "quote": "Schwartz's study also casts light on the long-running question of whether animals understand or appreciate music",
+     "how": "\"New discoveries\" ↔ \"casts light on\"; \"animal music\" ứng với câu hỏi động vật có hiểu nhạc không."
+    },
+    {
+     "q": 36,
+     "ans": "G",
+     "quote": "laboratory monkeys can show recognition of human tunes is evidence, they say, of shared general features of the auditory system",
+     "how": "\"similar traits\" ↔ \"shared general features\"; \"perceiving sound\" ↔ \"the auditory system\"."
+    },
+    {
+     "q": 39,
+     "ans": "B",
+     "quote": "But what's been played to animals, Schwartz notes, is human music",
+     "how": "\"Tests … are limited\" ứng với việc chỉ thử bằng nhạc của người. Muốn kết luận thì phải thử âm thanh từ môi trường của chính chúng."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Tình yêu âm nhạc ăn sâu trong sinh học, rõ nhất ở trẻ sơ sinh.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "viii",
+     "quote": "our sense of music, even our love for it, is as deeply rooted in our biology and in our brains as language is",
+     "how": "\"genetically designed\" ↔ \"deeply rooted in our biology\"."
+    },
+    {
+     "q": 38,
+     "ans": "C",
+     "quote": "music may be even more of a necessity than we realise",
+     "how": "\"a necessity\" lặp lại nguyên. Người nói là Trehub."
+    },
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "it is this that shapes our preferences",
+     "how": "Cả bài trả lời câu hỏi vì sao con người cần và thích âm nhạc: gắn với lời nói, với sinh học, với việc mẹ dỗ con. Phương án C bao được các ý này."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q27–31: đáp án thứ hai được chấp nhận lần lượt là vi, vii, iv, i, v. Khi hai tiêu đề đều có lý, chọn cái ứng với nhiều câu trong đoạn hơn.",
+  "Q36: bài nói động vật không cảm nhạc giống người. Điểm giống nhau chỉ nằm ở hệ thính giác, và phương án G nói đúng phần đó.",
+  "Q39: phương án C đúng với chim (\"don't generate novel melodies\") nhưng không phải lý do kết quả chưa chắc chắn.",
+  "Q40: phương án D chỉ ứng với phần D của bài, phương án B quá hẹp vì chuyện cái nào có trước chỉ được nhắc cuối phần C."
+ ]
+}

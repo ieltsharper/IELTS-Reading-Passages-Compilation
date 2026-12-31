@@ -1,0 +1,182 @@
+{
+ "step1": "Tiêu đề cho biết bài kể sự nghiệp của một nhiếp ảnh gia ở Úc. Bài tiểu sử thường nhiều tên người và năm, nên gạch chân hai loại này khi đọc.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–32",
+   "Matching Features (nối với người)",
+   "Được một phần, theo tên người và tên sách",
+   "book about Melbourne; Involvement; cover; photochromes"
+  ],
+  [
+   "33–37",
+   "YES / NO / NOT GIVEN",
+   "Được, theo tên tác phẩm",
+   "2000 Weeks; National Gallery of Victoria; Sculptron; Ciba-Geigy; nostalgic"
+  ],
+  [
+   "38–40",
+   "Matching Features (nối với năm)",
+   "Được, dò năm trong bài",
+   "Book of the Year; Robin Boyd; early photographic material"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 10. Năm 1968 không ứng với câu nào ở Q38–40.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Strizic thuộc lớp nhiếp ảnh gia châu Âu sang Úc sau Thế chiến 2, sự nghiệp đa dạng khác thường.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Cuốn Melbourne: A Portrait (1960) làm cùng David Saunders, được giải năm 1961.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "A",
+     "quote": "his partnership with the critic and historian David Saunders, with whom he produced Melbourne: A Portrait in 1960",
+     "how": "\"worked with him\" ↔ \"his partnership with\"; \"produce a book\" ↔ \"produced\"."
+    },
+    {
+     "q": 29,
+     "ans": "B",
+     "quote": "The book's bright and cheerful cover, designed by Leonard French",
+     "how": "\"designed the cover\" ↔ \"cover, designed by Leonard French\"."
+    },
+    {
+     "q": 38,
+     "ans": "A",
+     "quote": "In 1961 it was awarded Book of the Year",
+     "how": "\"received\" ↔ \"was awarded\"; \"it\" chỉ cuốn sách về Melbourne."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Ý tưởng cuốn sách đến từ cha ông, tác giả một cuốn sách về thành phố theo kiểu châu Âu.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "C",
+     "quote": "the idea for Melbourne: A Portrait had been shaped by his father's earlier work",
+     "how": "\"inspired\" ↔ \"had been shaped by\"; \"approach to portraying a city\" ↔ \"a reflective \"city book\" in the European style\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Ảnh Melbourne những năm 1960 và 1970: ngược sáng, tương phản cũ mới, về sau tối và ảo hơn.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Cuốn sách ảnh đi kèm phim 2000 Weeks thất bại nhưng cho thấy ông dám thử.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "NO",
+     "quote": "it failed at the box office, and Strizic's book met a similar fate",
+     "how": "\"successful with the public\" trái với \"failed at the box office\"; \"a similar fate\" nghĩa là cuốn sách cũng thất bại."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Cuốn Involvement (1968): thiết kế bị chê nhưng ảnh chân dung được chú ý và đem triển lãm.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "D",
+     "quote": "Involvement (1968), a limited-edition art book edited by Andrew Grimwade",
+     "how": "\"edited\" lặp lại nguyên."
+    },
+    {
+     "q": 32,
+     "ans": "E",
+     "quote": "The accompanying text, written by Geoffrey Dutton, sought to place the collaboration in a grand cultural framework",
+     "how": "\"written material\" ↔ \"The accompanying text\"; \"aimed to\" ↔ \"sought to\"; \"a broader cultural significance\" ↔ \"a grand cultural framework\"."
+    },
+    {
+     "q": 34,
+     "ans": "YES",
+     "quote": "These images were exhibited in 1968 at the National Gallery of Victoria",
+     "how": "\"portraits\" ↔ \"These images\"; tên bảo tàng và năm giữ nguyên."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Ông chụp tác phẩm của nhiều nghệ sĩ khác, trong đó có Sculptron của Asher Bilu.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "NOT GIVEN",
+     "quote": "producing the only surviving photographic record of Bilu's interactive electronic work Sculptron (1967)",
+     "how": "\"only surviving\" nghĩa là bộ ảnh duy nhất còn lại. Ông có chụp sớm nhất hay không thì bài không nói."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Tranh tường khổ lớn, trong đó có bức ở tòa nhà Ciba-Geigy làm cùng Ostoja-Kotkowski.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "F",
+     "quote": "his collaboration with Stanislav Ostoja-Kotkowski in 1970 on a twelve-metre mural",
+     "how": "\"combine\" ↔ \"merged infrared photography with Strizic's experimental prints\"; \"photochromes\" xuất hiện ngay câu trước."
+    },
+    {
+     "q": 36,
+     "ans": "NO",
+     "quote": "which merged infrared photography with Strizic's experimental prints",
+     "how": "\"entirely\" trái với \"merged … with\": có cả ảnh hồng ngoại lẫn bản in thử nghiệm."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Sách làm cùng Robin Boyd, việc dạy học và triển lãm năm 1988.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "C",
+     "quote": "That same year, Strizic worked with the influential architect Robin Boyd on Living in Australia",
+     "how": "\"That same year\" trỏ về năm vừa nêu ở đoạn 8 là 1970."
+    },
+    {
+     "q": 40,
+     "ans": "D",
+     "quote": "In 1988 he returned to his earliest negatives of Melbourne, staging an exhibition",
+     "how": "\"revisited\" ↔ \"returned to\"; \"early photographic material\" ↔ \"earliest negatives\"; \"public exhibition\" ↔ \"staging an exhibition\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Gọi ông là người hoài niệm Melbourne cũ thì quá đơn giản.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "NO",
+     "quote": "such a label oversimplifies his contribution",
+     "how": "\"solely\" trái với \"oversimplifies\": tác giả cho rằng còn nhiều điều khác, như thử nghiệm và hợp tác."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q39: đoạn 9 mở đầu bằng \"That same year\", không ghi số. Phải lùi lại một đoạn mới thấy 1970.",
+  "Q37: bài có viết \"he has often been remembered as a nostalgic chronicler\", nhưng ngay sau là \"Yet\". Ý kiến của tác giả nằm sau chữ này.",
+  "Q35: \"only surviving\" và \"one of the first\" là hai ý khác nhau. Bộ ảnh còn sót lại chưa chắc là bộ ảnh đầu tiên.",
+  "Q28 và Q32: cùng một cuốn sách có người biên tập, người viết lời, người vẽ và người trình bày. Đọc đúng động từ đứng trước mỗi tên."
+ ]
+}
