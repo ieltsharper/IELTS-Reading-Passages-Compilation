@@ -65,7 +65,8 @@ function tableHtml(t, opts) {
     const tag = i === 0 && (opts.headerRow || t.header) ? 'th' : 'td';
     return `<${tag}>${blocksHtml(r[c] || [], opts)}</${tag}>`;
   }).join('')}</tr>`);
-  return `<div class="table-wrap"><table${t.header ? ' class="q-table"' : ''}>${rows.join('')}</table></div>`;
+  // boxed: a question table the source printed as one box, without a header row.
+  return `<div class="table-wrap"><table${t.header || t.boxed ? ' class="q-table"' : ''}>${rows.join('')}</table></div>`;
 }
 
 function page({ title, depth, back, newTab, body, data, scripts }) {

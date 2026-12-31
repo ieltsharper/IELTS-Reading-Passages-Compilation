@@ -77,6 +77,8 @@ export default {
       unit: 3,
       group: PLANTS_BOTANY,
       slug: 'unit-03-seaweed',
+      // Questions 6–13: the source is one box with three sections. The table is typed into
+      // data/environment-p1.json (2026-12-31); building the data again would flatten it.
       title: [85, "Seaweed"],
       body: [[88, "since prehistoric ti"], [94, "A 2016 report from t"]],
       groups: [
@@ -156,6 +158,8 @@ export default {
       unit: 10,
       group: ANIMALS_WILDLIFE,
       slug: 'unit-10-new-understanding-of-giraffes-in-the-wild',
+      // Questions 8–13: the source file lost the table's two columns. The table is typed into
+      // data/environment-p1.json (2026-12-31); building the data again would flatten it.
       title: [370, "New Understanding of G"],
       body: [[373, "Even as the tallest "], [374, "Physical features of"]],
       groups: [
