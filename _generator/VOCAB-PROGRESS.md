@@ -17,7 +17,7 @@ Nguồn: `_generator/vocab/<topic>/<slug>.json`, `study.mjs` đưa vào trang kh
 | psychology | 9/9 | xong |
 | recent-actual-test-7 | 18/18 | xong |
 | socio-cultural | 15/15 | xong |
-| space-planets | 3/5 | unit-04-theories-of-planet-formation-questioned, unit-05-william-gilbert-and-magnetism |
-| tourism-p1 | 0/5 | unit-01-bondi-beach, unit-02-museum-blockbuster, unit-03-eco-resort-management-practices, unit-04-world-ecotourism-in-the-developing-countries, unit-05-the-final-frontier-for-tourism |
-| tourism-p2 | 0/1 | unit-01-space-flight-tourism |
-| tourism-p3 | 0/2 | unit-01-world-heritage-designation, unit-02-mystery-in-easter-island |
+| space-planets | 5/5 | xong |
+| tourism-p1 | 5/5 | xong |
+| tourism-p2 | 1/1 | xong |
+| tourism-p3 | 2/2 | xong |

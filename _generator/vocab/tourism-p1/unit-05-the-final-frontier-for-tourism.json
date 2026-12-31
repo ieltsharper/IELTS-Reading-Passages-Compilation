@@ -1,0 +1,20 @@
+{
+ "awl": [
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "…his crew of Russian cosmonauts, and fulfilling a lifelong ambition in the **process**."},
+  {"word": "sought", "forms": ["seeking"], "sublist": 2, "vi": "tìm kiếm, cố gắng", "context": "This is certainly food for thought for adventure-**seeking** holiday planners."},
+  {"word": "considerable", "forms": ["considerable"], "sublist": 3, "vi": "đáng kể", "context": "…2020, $25,000 will still remain a **considerable** sum of money to have to…"},
+  {"word": "predicted", "forms": ["predicts"], "sublist": 4, "vi": "dự đoán", "context": "Gene Meyers, the company's president, **predicts** that in 2020 a five-day holiday at…"},
+  {"word": "project", "forms": ["project"], "sublist": 4, "vi": "dự án", "context": "…close to $500 million on a **project** to build a 700-metre spaceship to…"},
+  {"word": "sum", "forms": ["sum"], "sublist": 4, "vi": "số tiền, tổng", "context": "…$25,000 will still remain a considerable **sum** of money to have to part…"},
+  {"word": "challenge", "forms": ["challenge"], "sublist": 5, "vi": "thách thức", "context": "…is our innate curiosity, perhaps the **challenge** presented by the seemingly impossible; whatever…"},
+  {"word": "styles", "forms": ["style"], "sublist": 5, "vi": "phong cách, kiểu", "context": "It may not be Hollywood razzle-dazzle-**style** progress; it may even be painstakingly slow,…"},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "…each with a private room offering truly **unique** views of the Earth's sunset."},
+  {"word": "prospect", "forms": ["prospect"], "sublist": 8, "vi": "triển vọng, viễn cảnh", "context": "That said, it is the **prospect** of space tourism for the masses that…"},
+  {"word": "schedule", "forms": ["scheduled"], "sublist": 8, "vi": "được lên lịch", "context": "A return to the moon has been **scheduled** sooner - perhaps 2018 if NASA's…"},
+  {"word": "vehicle", "forms": ["vehicle"], "sublist": 8, "vi": "tàu (vũ trụ)", "context": "…2018 if NASA's new Crew Exploration **Vehicle** (CEV) is rolled out on time."},
+  {"word": "assurance", "forms": ["assured"], "sublist": 9, "vi": "yên tâm (rest assured)", "context": "…even be painstakingly slow, but rest **assured** that plans are afoot for something…"}
+ ],
+ "collocations": [
+  {"collocation": "present (a) challenge", "forms": ["challenge presented"], "vi": "đặt ra thách thức"}
+ ]
+}
