@@ -1,0 +1,42 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area"], "sublist": 1, "vi": "khu vực", "context": "Surveying the **area**, palaeoanthropologist Donald Johanson spotted a small piece of bone."},
+  {"word": "definition", "forms": ["defining"], "sublist": 1, "vi": "mang tính quyết định", "context": "Early humans did not need bigger brains to take **defining** steps away from apes."},
+  {"word": "derived", "forms": ["derived"], "sublist": 1, "vi": "bắt nguồn từ, thu được", "context": "…an incredible combination of primitive and **derived** features, which had not been seen before."},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "…range more widely, and to travel around more efficiently in a changing **environment**."},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "Later studies of feet offer even more **evidence**."},
+  {"word": "indicate", "forms": ["indicate"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "…food trapped on preserved human teeth **indicate** that several species, including Lucy’s, were…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "xử lý", "context": "How did early humans **process** all these new foods?"},
+  {"word": "significant", "forms": ["significant"], "sublist": 1, "vi": "đáng kể, quan trọng", "context": "…obvious that the skeleton was a **significant** find, because the sediments at the…"},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "…incredible combination of primitive and derived **features**, which had not been seen before."},
+  {"word": "institute", "forms": ["institute"], "sublist": 2, "vi": "viện, học viện", "context": "…Fred Spoor of the Max Planck **Institute** for Evolutionary Anthropology in Leipzig, Germany."},
+  {"word": "range", "forms": ["range"], "sublist": 2, "vi": "đi lại, di chuyển", "context": "…diet may have allowed them to **range** more widely, and to travel around…"},
+  {"word": "region", "forms": ["region"], "sublist": 2, "vi": "vùng, khu vực", "context": "…scientists were digging in an isolated spot in the Afar **region** of Ethiopia."},
+  {"word": "select", "forms": ["selective"], "sublist": 2, "vi": "chọn lọc (tự nhiên)", "context": "…idea that walking was one of the **selective** pressures driving human evolution forwards."},
+  {"word": "site", "forms": ["site"], "sublist": 2, "vi": "địa điểm", "context": "…find, because the sediments at the **site** were known to be 3.5 million…"},
+  {"word": "survey", "forms": ["surveying"], "sublist": 2, "vi": "khảo sát", "context": "**Surveying** the area, palaeoanthropologist Donald Johanson spotted a small piece of bone."},
+  {"word": "dominant", "forms": ["dominated"], "sublist": 3, "vi": "chi phối, thống trị", "context": "But the morning after the discovery, the discussion was **dominated** by questions."},
+  {"word": "apparent", "forms": ["apparent"], "sublist": 4, "vi": "rõ ràng, dễ thấy", "context": "Later it became **apparent** that it was also the most complete - 40%…"},
+  {"word": "debate", "forms": ["debates"], "sublist": 4, "vi": "cuộc tranh luận", "context": "There have since been heated **debates** over whether or not the marks were…"},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "It was immediately **obvious** that the skeleton was a significant find, because the…"},
+  {"word": "evolution", "forms": ["evolution", "evolved", "evolutionary"], "sublist": 5, "vi": "sự tiến hóa; tiến hóa, phát triển dần; thuộc tiến hóa", "context": "…idea that walking was one of the selective pressures driving human **evolution** forwards."},
+  {"word": "expansion", "forms": ["expanding"], "sublist": 5, "vi": "mở rộng", "context": "…that several species, including Lucy’s, were **expanding** their diet around 3.5 million years ago."},
+  {"word": "brief", "forms": ["briefer"], "sublist": 6, "vi": "ngắn gọn, ngắn ngủi", "context": "…seems that Lucy’s childhood was much **briefer** than ours and that she had…"},
+  {"word": "flexibility", "forms": ["flexible"], "sublist": 6, "vi": "linh hoạt", "context": "…as a way to walk along branches that would otherwise be too **flexible**."},
+  {"word": "adults", "forms": ["adult"], "sublist": 7, "vi": "người lớn, trưởng thành", "context": "We know that Lucy was a full-grown **adult** because she had wisdom teeth and…"},
+  {"word": "couple", "forms": ["couple"], "sublist": 7, "vi": "một vài (a couple of)", "context": "…of the skull, a chunk of jaw, a **couple** of vertebrae,” says Johanson."},
+  {"word": "isolated", "forms": ["isolated"], "sublist": 7, "vi": "bị cô lập, tách biệt", "context": "…of scientists were digging in an **isolated** spot in the Afar region of Ethiopia."},
+  {"word": "unique", "forms": ["uniquely"], "sublist": 7, "vi": "một cách độc đáo", "context": "…important later, walking remains one of the traits that makes us **uniquely** human."},
+  {"word": "mature", "forms": ["matured"], "sublist": 9, "vi": "trưởng thành", "context": "…3-year-old early human suggested that their brains **matured** much earlier than ours do."},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "…morning in late November 1974, a **team** of scientists were digging in an…"}
+ ],
+ "collocations": [
+  {"collocation": "become apparent", "forms": ["became apparent"], "vi": "trở nên rõ ràng"},
+  {"collocation": "clearly important", "forms": ["clearly be important"], "vi": "rõ ràng là quan trọng"},
+  {"collocation": "heated debate", "forms": ["heated debates"], "vi": "cuộc tranh luận gay gắt"},
+  {"collocation": "immediately apparent", "forms": ["immediately apparent"], "vi": "thấy rõ ngay"},
+  {"collocation": "immediately obvious", "forms": ["immediately obvious"], "vi": "thấy rõ ngay"},
+  {"collocation": "recent evidence", "forms": ["recent evidence"], "vi": "bằng chứng gần đây"},
+  {"collocation": "recent study", "forms": ["recent study"], "vi": "nghiên cứu gần đây"}
+ ]
+}
