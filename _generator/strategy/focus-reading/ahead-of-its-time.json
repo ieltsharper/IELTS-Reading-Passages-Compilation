@@ -1,0 +1,158 @@
+{
+ "step1": "Tiêu đề và dòng giới thiệu: một phát hiện tình cờ ở New Zealand thách thức lịch sử đã ghi. Đoán được bài kể tìm thấy gì, giám định ra sao và vì sao gây bất ngờ.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–4",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, ba đoạn đầu",
+   "Ruamahanga River; mistook; part of the body; Tobin's mother"
+  ],
+  [
+   "5–9",
+   "Flow-chart Completion (tối đa hai từ và/hoặc một số)",
+   "Được, theo thứ tự và tên bác sĩ",
+   "Dr Ferris; Dr Koelmeyer; Dr Watt; GNS"
+  ],
+  [
+   "10–13",
+   "Note Completion (một từ)",
+   "Được, hai đoạn cuối",
+   "age, gender; Mendana; Hagerty and Edgar; 17th century"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 7. Cả 13 câu đi đúng thứ tự bài, đọc một lượt là chốt được hết.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Sau trận nước lớn, Sam Tobin ra bờ sông xem có gì thay đổi.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "TRUE",
+     "quote": "a four-metre-high flood bank testifies to its natural tendency to flood",
+     "how": "\"often floods\" ↔ \"its natural tendency to flood\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Cậu tưởng là hòn đá, rồi biết là xương người, cụ thể là hộp sọ.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "TRUE",
+     "quote": "he noticed what he initially took to be a whitish rock",
+     "how": "\"mistook it for something else\" ↔ \"took to be a whitish rock\"; \"first\" ↔ \"initially\"."
+    },
+    {
+     "q": 3,
+     "ans": "FALSE",
+     "quote": "As he picked it up, he saw it was a skull, discoloured with age",
+     "how": "\"could not decide what part of the body\" trái với \"he saw it was a skull\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Cậu kể với mẹ; phát hiện này khiến nhiều chuyên gia vào cuộc.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "NOT GIVEN",
+     "quote": "hurried home to tell his mother what the river had delivered to their doorstep",
+     "how": "Bài chỉ nói cậu về kể cho mẹ. Mẹ cậu nghĩ gì thì không nhắc tới."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Cảnh sát không tìm ra gì; Dr Ferris xác định là nữ, Dr Koelmeyer cho là người gốc châu Âu.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "police",
+     "quote": "The police were immediately called",
+     "how": "\"initially involved\" ↔ \"immediately called\"; \"explain the presence\" ↔ \"the circumstances of its sudden appearance\"."
+    },
+    {
+     "q": 6,
+     "ans": "European",
+     "quote": "the skull appeared to be European in origin",
+     "how": "Chỗ trống đứng trước \"skull\" nên cần tính từ. Ý này là của Dr Koelmeyer."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Dr Watt đề nghị đo tuổi bằng carbon phóng xạ; kết quả khoảng 296 năm.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "radiocarbon dating",
+     "quote": "proposed the use of radiocarbon dating to make sure it wasn't a recent death",
+     "how": "\"recommended\" ↔ \"proposed the use of\"; \"establish the skull's age\" ↔ \"dating\"."
+    },
+    {
+     "q": 8,
+     "ans": "sample",
+     "quote": "provided with a sample of bone that had originated in the top of the skull",
+     "how": "\"was sent\" ↔ \"provided with\". \"a bone sample\" viết lại từ \"a sample of bone\"."
+    },
+    {
+     "q": 9,
+     "ans": "296",
+     "quote": "conventional radiocarbon age approximately 296 years",
+     "how": "\"about\" ↔ \"approximately\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Điều lạ là một phụ nữ châu Âu có mặt ở đây sớm như vậy; giả thuyết về đoàn Mendana bị loại.",
+   "answers": [
+    {
+     "q": 10,
+     "ans": "race",
+     "quote": "how a skull of this race, let alone this gender, had reached these remote islands in the South Pacific at such a time",
+     "how": "Ba yếu tố gây ngạc nhiên là tuổi (\"at such a time\"), chủng tộc và giới tính (\"this gender\")."
+    },
+    {
+     "q": 11,
+     "ans": "archaeologists",
+     "quote": "a team of archaeologists working in the Solomon Islands in 1970 did discover the remains of European vessels",
+     "how": "\"found elsewhere\" ↔ \"in the Solomon Islands\"; \"Evidence of this expedition\" ↔ \"the remains of European vessels\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Hai phụ nữ châu Âu đầu tiên được ghi lại đến năm 1806; có thể hộp sọ đến từ một vụ đắm tàu.",
+   "answers": [
+    {
+     "q": 12,
+     "ans": "Australia",
+     "quote": "both having escaped from prison in Australia",
+     "how": "\"imprisoned\" ↔ \"prison\"."
+    },
+    {
+     "q": 13,
+     "ans": "shipwreck",
+     "quote": "was washed onto these wild shores as a result of a shipwreck",
+     "how": "\"after\" ↔ \"as a result of\"; \"Possible solution\" ↔ \"the most likely explanation\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q9: \"200 years older\" nằm ngay sau đó, nhưng đó là chênh lệch với dự đoán của Dr Koelmeyer. Tuổi hộp sọ là 296.",
+  "Q7: giới hạn hai từ nên ghi \"radiocarbon dating\", không chép \"the use of\".",
+  "Q11: chỉ một từ, nên bỏ \"a team of\" và giữ dạng số nhiều.",
+  "Q4: các chuyên gia có nhắc tới ở đoạn 3, còn thái độ của người mẹ thì không."
+ ]
+}

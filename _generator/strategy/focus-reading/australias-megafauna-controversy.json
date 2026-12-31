@@ -1,0 +1,164 @@
+{
+ "step1": "Tiêu đề báo có tranh cãi về động vật khổng lồ ở Úc. Dòng giới thiệu cho biết ba tác giả phản bác ý kiến cho rằng người và thú lớn sống cùng nhau lâu dài. Bên bị phản bác là Field và Wroe.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, dò phần đầu bài",
+   "Cuddie Springs; last Ice Age; 1.7m; artefacts … function"
+  ],
+  [
+   "31–35",
+   "Summary Completion (chọn từ A–I)",
+   "Được, đoạn 4 và 5",
+   "large quantity of charcoal; 36,000 years old; a short distance away"
+  ],
+  [
+   "36–40",
+   "Multiple Choice",
+   "Được, câu tổng quát Q40 để cuối",
+   "inconsistencies; natural phenomenon; 1876; final paragraph; criticism"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 7. Mỗi khi gặp một nhận định, hỏi ngay: của Field và Wroe hay của ba tác giả?",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Hai giả thuyết: sống chung lâu thì do khí hậu; tuyệt chủng sớm sau khi người đến thì do người.",
+   "answers": [],
+   "note": "Chưa chốt câu nào. Hai vế \"if\" ở đây là chìa khóa để hiểu cả bài."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Field và Wroe: di chỉ Cuddie Springs còn nguyên, chứng tỏ người và thú lớn sống chung lâu, khí hậu khô làm thú chết.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "TRUE",
+     "quote": "claim that it provides unequivocal evidence of a long overlap of humans and megafauna",
+     "how": "\"argue\" ↔ \"claim\"; \"at the same time as\" ↔ \"a long overlap of\"."
+    },
+    {
+     "q": 28,
+     "ans": "NOT GIVEN",
+     "quote": "conclude that aridity leading up to the last Ice Age brought about their eventual demise",
+     "how": "Field và Wroe nói thú lớn chết do khô hạn trước kỷ băng hà. Không có chỗ nào tách riêng loài nhỏ hơn hay nói loài nào sống sót."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Điều ba tác giả đồng ý: xương và đá nằm cạnh nhau, tuổi các lớp đất đo đúng, một số công cụ còn dấu vết sử dụng.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "FALSE",
+     "quote": "The dating of these layers is accurate",
+     "how": "\"unreliable\" trái với \"accurate\"; \"up to 1.7m below the present surface\" ↔ \"1 to 1.7 metres below the modern surface\"."
+    },
+    {
+     "q": 30,
+     "ans": "TRUE",
+     "quote": "a few even have well-preserved blood and hair residues suggesting they were used in butchering animals",
+     "how": "\"preserved well enough\" ↔ \"well-preserved\"; \"reveal their function\" ↔ \"suggesting they were used in butchering animals\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Điểm đáng ngờ: quá nhiều than, đá, công cụ so với một nơi chỉ ở được khi hồ cạn; không có lò nấu.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "B",
+     "quote": "more than 3 tonnes of charcoal and more than 300 tonnes of stone buried there",
+     "how": "Bộ ba \"charcoal, … and artefacts\" ứng với \"3 tonnes of charcoal\", \"300 tonnes of stone\" và \"20 million artefacts\"."
+    },
+    {
+     "q": 32,
+     "ans": "F",
+     "quote": "hard to reconcile with a site that was only available for occupation when the lake was dry",
+     "how": "\"impossible\" ↔ \"hard to reconcile with\"; \"covered with water\" suy từ \"only available for occupation when the lake was dry\"."
+    },
+    {
+     "q": 33,
+     "ans": "D",
+     "quote": "no cultural features such as oven pits have been discovered",
+     "how": "\"man-made structures\" ↔ \"cultural features\"; \"used for cooking\" ↔ \"oven pits\"; \"a complete lack of\" ↔ \"no … have been discovered\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Các mâu thuẫn: cát trẻ hơn than cùng lớp, công cụ giống đồ vài nghìn năm trước, khoan cách 60 mét không thấy gì.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "C",
+     "quote": "sand in the two upper levels is considerably younger than charcoal from the same levels",
+     "how": "\"much more recent\" ↔ \"considerably younger\"; \"the highest levels\" ↔ \"the two upper levels\". Thứ 36,000 tuổi là than."
+    },
+    {
+     "q": 35,
+     "ans": "G",
+     "quote": "a deep drill core made a mere 60 metres from the site recovered no stone artefact or fossil bones whatsoever",
+     "how": "\"a short distance away\" ↔ \"a mere 60 metres from the site\"; \"the absence of\" ↔ \"recovered no\"; \"tools\" ↔ \"stone artefact\"."
+    },
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "These points strongly suggest that the sediments have been moved about and some of the old charcoal has been re-deposited in younger layers",
+     "how": "\"mixed over time\" ↔ \"moved about\", rồi \"re-deposited in younger layers\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Giải thích của ba tác giả: lũ trộn lẫn các lớp; người chăn gia súc năm 1876 mang đá từ nơi khác tới.",
+   "answers": [
+    {
+     "q": 37,
+     "ans": "B",
+     "quote": "could have mixed old bones with fresh deposits",
+     "how": "\"Floods\" ↔ \"Flood events\"; \"disturbed the archaeological evidence\" ↔ \"mixed old bones with fresh deposits\"."
+    },
+    {
+     "q": 38,
+     "ans": "D",
+     "quote": "lining the surface with small stones collected from further afield, including prehistoric quarries",
+     "how": "\"brought stones there\" ↔ \"lining the surface with small stones\"; \"from another area\" ↔ \"from further afield\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Chưa đủ bằng chứng để đổ cho khí hậu; chỉ cần mỗi năm giết một con non cũng đủ làm loài tuyệt chủng.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "B",
+     "quote": "killing only one juvenile Diprotodon each year would be sufficient to bring about the extinction of that species within 1,000 years",
+     "how": "\"small numbers\" ↔ \"only one juvenile Diprotodon\"; \"year after year\" ↔ \"each year\"; \"died out\" ↔ \"extinction\"."
+    },
+    {
+     "q": 40,
+     "ans": "D",
+     "quote": "However, our analysis revealed a number of inconsistencies.",
+     "how": "\"inconsistent data\" ↔ \"a number of inconsistencies\". Đoạn 4 đến 6 đều chỉ ra dữ liệu không khớp nhau, và đoạn 7 kết luận vì thế ý kiến của Field và Wroe đáng ngờ."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q29: ba tác giả phản bác kết luận chứ không phản bác phép đo tuổi. Đừng thấy bài mang giọng phê bình rồi chọn TRUE.",
+  "Q37: lũ trong bài giải thích vì sao xương dồn lại, không phải vì sao thú chết, nên phương án A sai.",
+  "Q35: \"deep drill core\" có trong danh sách và trong đúng câu đó. Đó là mẫu khoan, không phải thứ bị thiếu.",
+  "Q38: phương án A gần đúng vì có xương gia súc lẫn vào đất, nhưng bài không nói xương ấy bị nhầm với megafauna. Điều \"speculate\" là chuyện mang đá tới."
+ ]
+}

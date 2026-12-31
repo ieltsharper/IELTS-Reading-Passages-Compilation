@@ -1,0 +1,158 @@
+{
+ "step1": "Tiêu đề là câu hỏi: ta có ngăn được lũ không? Đoán được bài chê cách chống lũ cũ và giới thiệu cách mới.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "1–6",
+   "Matching Information (tìm đoạn A–G)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "UK; twisty path, dykes; LA; traditional; Netherlands and Germany; three nations"
+  ],
+  [
+   "7–11",
+   "Summary Completion (tối đa hai từ)",
+   "Được, theo tên nơi",
+   "US; UK’s Environment Agency; 1995; porous; storms"
+  ],
+  [
+   "12–13",
+   "Multiple Choice (chọn hai)",
+   "Để làm sau, cần gộp ý của Anh và Áo",
+   "benefits; UK and Austria"
+  ]
+ ],
+ "typesNote": "Bài có vài chỗ bị mất chữ, trang ghi dấu […] ở đoạn D và F. Các câu hỏi vẫn làm được bằng phần còn lại.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Cách cũ là tống nước ra biển thật nhanh, nhưng lũ vẫn quay lại và tệ hơn.",
+   "answers": [
+    {
+     "q": 4,
+     "ans": "A",
+     "quote": "Traditionally, river engineers have gone for Plan A: get rid of the water fast",
+     "how": "\"The traditional way\" ↔ \"Traditionally\"; \"tackling floods\" ↔ \"get rid of the water fast\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Kế hoạch B: cho nước tản ra đồng, hồ, vùng ngập; giải thích vì sao sông thẳng và đê không chặn được lũ.",
+   "answers": [
+    {
+     "q": 2,
+     "ans": "B",
+     "quote": "Dykes are only as good as their weakest link—and the water will unerringly find it",
+     "how": "\"twisty path\" ↔ \"a more tortuous path\"; \"dykes failed\" ↔ \"only as good as their weakest link\". Lý do nữa là vùng ngập bị lấp nên dòng chảy dữ hơn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Sông Rhine bị rút ngắn, chảy nhanh hơn, lũ nhiều hơn; sông Mississippi ở Mỹ cũng vậy.",
+   "answers": [
+    {
+     "q": 7,
+     "ans": "Mississippi",
+     "quote": "Much the same has happened in the US on the mighty Mississippi",
+     "how": "\"powerful\" ↔ \"mighty\"; \"the same thing happens\" ↔ \"Much the same has happened\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Nước Anh chuyển sang làm việc cùng thiên nhiên: tạo vùng đất ngập nước thay cho tường bê tông.",
+   "answers": [
+    {
+     "q": 1,
+     "ans": "D",
+     "quote": "“The focus is now on working with the forces of nature. Towering concrete walls are out, and new wetlands are in.”",
+     "how": "\"A new approach\" ↔ \"a new approach to engineering\"; \"the UK\" ứng với London và Oxford ở cuối đoạn."
+    },
+    {
+     "q": 8,
+     "ans": "London",
+     "quote": "Nearer to London it has spent £100 million creating new wetlands",
+     "how": "\"a wetland … is generated\" ↔ \"creating new wetlands\"; \"not far from\" ↔ \"Nearer to\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Áo khôi phục vùng ngập dọc sông Drave, trữ nước và bảo vệ cả Slovenia, Croatia.",
+   "answers": [
+    {
+     "q": 6,
+     "ans": "E",
+     "quote": "protecting towns as far downstream as Slovenia and Croatia",
+     "how": "\"three nations\" là Áo, nơi làm dự án, cùng Slovenia và Croatia ở hạ lưu."
+    },
+    {
+     "q": 12,
+     "ans": "B",
+     "quote": "slow storm surges coming out of the Alps by more than an hour",
+     "how": "\"stop the flood involving the whole area\" ứng với việc làm chậm dòng lũ, nhờ vậy lũ không lan tới các vùng phía dưới."
+    },
+    {
+     "q": 13,
+     "ans": "D",
+     "quote": "the restored flood plain can now store up to 10 million cubic metres of floodwaters",
+     "how": "\"Reserve water\" ↔ \"store up to 10 million cubic metres of floodwaters\"; \"downstream towns\" ↔ \"towns as far downstream\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Hà Lan và Đức: cho sông thêm chỗ, làm thành phố thấm nước.",
+   "answers": [
+    {
+     "q": 5,
+     "ans": "F",
+     "quote": "And the Dutch, for whom preventing floods is a matter of survival, have gone furthest",
+     "how": "\"the Netherlands\" ↔ \"the Dutch\"; \"Germany\" ứng với Berlin ở nửa sau đoạn."
+    },
+    {
+     "q": 9,
+     "ans": "the Netherlands",
+     "quote": "The same happened again in 1995 when a quarter of a million people were evacuated from the Netherlands",
+     "how": "\"thousands of people left\" ↔ \"a quarter of a million people were evacuated\"; \"flooded again\" ↔ \"happened again\"."
+    },
+    {
+     "q": 10,
+     "ans": "Berlin",
+     "quote": "wants our cities to become porous, and Berlin is their",
+     "how": "\"A league of engineers\" ↔ \"a new breed of\"soft engineers\"\"; ngay sau \"cities to become porous\" là tên Berlin."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Los Angeles tốn hàng tỉ đô để thoát nước, nay thử mô hình thành phố thấm nước.",
+   "answers": [
+    {
+     "q": 11,
+     "ans": "Los Angeles",
+     "quote": "Los Angeles has spent billions of dollars digging huge drains and concreting river beds",
+     "how": "\"pours billions of dollars\" ↔ \"has spent billions of dollars\"; \"heavy storms\" ↔ \"intense storms\"."
+    },
+    {
+     "q": 3,
+     "ans": "G",
+     "quote": "It sounds expensive and utopian",
+     "how": "\"very unrealistic\" ↔ \"utopian\"; \"an alternative plan\" ↔ \"Plan B\". Chữ \"seems\" ứng với \"sounds\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q3: bài có câu \"it's not just a pipe dream\", tức tác giả tin là làm được. Đề chỉ hỏi đoạn nào tả một kế hoạch \"seems\" phi thực tế.",
+  "Q12–13: phương án A là việc của EU (\"improve rain forecasts\") ở đoạn D, không phải lợi ích của cách làm mới. Phương án E sai vì nước được trữ ở thượng nguồn.",
+  "Q2: đoạn C cũng kể sông bị ngắn lại, nhưng chỉ đoạn B nói cả đường sông quanh co lẫn đê.",
+  "Q8: Oxford cũng ở đoạn D, nhưng đó là nơi cho ngập lại đất. Thành phố cần bảo vệ là London."
+ ]
+}

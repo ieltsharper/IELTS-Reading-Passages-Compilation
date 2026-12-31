@@ -1,0 +1,170 @@
+{
+ "step1": "Tiêu đề: khảo cổ học ven biển nước Anh. Đoán được bài nói tìm thấy gì ở bờ biển, còn thiếu hiểu biết gì và điều gì đang đe dọa di tích.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–16",
+   "Multiple Choice",
+   "Được, theo cụm riêng",
+   "public interest; evidence of boats; from the air"
+  ],
+  [
+   "17–23",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "Ice Age; coastline; sea water; design of boats; mineral; passenger boats"
+  ],
+  [
+   "24–26",
+   "Multiple Choice (chọn ba)",
+   "Để làm cuối cùng, ý nằm rải cả bài",
+   "people lived close; boat evidence; human development"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 9. Bài dài, đa số câu hỏi rơi vào đoạn 2 đến 6 và 8, 9.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Khảo cổ ven biển được quan tâm nghiêm túc từ đầu thập niên 1980.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Vì sao được chú ý: lo ngại biến đổi khí hậu và sự phá hủy bờ biển.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "B",
+     "quote": "scientific researches into climate change and its environmental impact spilled over into a much broader public debate as awareness of these issues grew",
+     "how": "\"rising awareness\" ↔ \"awareness of these issues grew\"; \"public interest\" ↔ \"a much broader public debate\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Sau kỷ băng hà, nước biển dâng làm Anh mất nhiều đất; bờ biển thay đổi liên tục nhưng ít được nghiên cứu.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "TRUE",
+     "quote": "the loss of huge areas of land now under the North Sea and the English Channel",
+     "how": "\"after the Ice Age\" ↔ \"in the post-glacial period\"; \"lost much of its land\" ↔ \"the loss of huge areas of land\"."
+    },
+    {
+     "q": 18,
+     "ans": "FALSE",
+     "quote": "we know little about the constant reconfiguration of the coastline",
+     "how": "\"periodically\" (theo từng đợt) trái với \"constant\" (liên tục)."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Nhiều di tích nay ở bờ biển vốn nằm trên đất liền, và được giữ khá tốt.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "TRUE",
+     "quote": "its physical environment means that preservation is often excellent",
+     "how": "\"well protected\" ↔ \"preservation is often excellent\"; \"its physical environment\" là môi trường ven biển, nơi di tích bị nước biển phủ."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Chưa trả lời được các câu hỏi cơ bản về người xưa sống gần biển.",
+   "answers": [
+    {
+     "q": 24,
+     "ans": "B",
+     "quote": "what percentage of the population at any time lived within reach of the sea",
+     "how": "\"difficult to understand\" ↔ \"not yet in a position to make even preliminary estimates\"; \"close to the sea\" ↔ \"within reach of the sea\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Thuyền: còn biết rất ít; có khoảng trống một nghìn năm; thuyền là vật phức tạp.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "C",
+     "quote": "after this there is a gap in the record of a millennium",
+     "how": "\"for a thousand years\" ↔ \"a millennium\"; \"had not been recorded\" ↔ \"a gap in the record\"."
+    },
+    {
+     "q": 25,
+     "ans": "D",
+     "quote": "Boatbuilding must have been an extremely important activity around much of our coast, yet we know almost nothing about it",
+     "how": "\"limited\" ↔ \"almost nothing\"; đầu đoạn còn có \"we still have much to learn\"."
+    },
+    {
+     "q": 20,
+     "ans": "FALSE",
+     "quote": "Boats were some of the most complex artefacts produced by premodern societies",
+     "how": "\"very simple\" trái với \"the most complex\"."
+    },
+    {
+     "q": 21,
+     "ans": "NOT GIVEN",
+     "quote": "The prehistoric sewn-plank boats such as those from the Humber estuary and Dover",
+     "how": "Hai nơi này đều ở Anh. Bài không nhắc tới thuyền ở nước châu Âu nào khác."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Bến bãi: các bến nhỏ hầu như chưa được khảo sát.",
+   "answers": [],
+   "note": "Không chốt câu nào."
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Công nghiệp ven biển: đánh cá, làm muối, khai khoáng.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "D",
+     "quote": "Elaborate wooden fish weirs, often of considerable extent and responsive to aerial photography in shallow water",
+     "how": "\"from the air\" ↔ \"aerial photography\"; \"Fisheries\" ↔ \"fish weirs\"."
+    },
+    {
+     "q": 22,
+     "ans": "TRUE",
+     "quote": "These industries are poorly documented, but their remains are sometimes extensive and striking",
+     "how": "\"few documents\" ↔ \"poorly documented\"; \"mineral exploitation\" ↔ \"mineral resources such as sand, gravel, stone, coal\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Đe dọa từ con người và thiên nhiên; việc quản lý di tích sẽ rất khó.",
+   "answers": [
+    {
+     "q": 26,
+     "ans": "F",
+     "quote": "Human threats include the redevelopment of historic towns and old dockland areas",
+     "how": "\"Human development\" ↔ \"redevelopment\"; \"threatens\" ↔ \"threats\"."
+    },
+    {
+     "q": 23,
+     "ans": "TRUE",
+     "quote": "The larger size of ferries has also caused an increase in the damage caused by their wash",
+     "how": "\"Large passenger boats\" ↔ \"The larger size of ferries\"; \"increasing damage\" ↔ \"an increase in the damage\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q14: phương án C (khu rừng dưới nước) có ở đoạn 1 nhưng đã được biết từ thế kỷ 18, không phải lý do gần đây.",
+  "Q18: chủ đề giống hệt bài, chỉ khác trạng từ. \"Periodically\" và \"constant\" là hai kiểu thay đổi khác nhau.",
+  "Q24–26: phương án G nghe hợp lý, nhưng bài chỉ nói việc quản lý sẽ là \"a serious challenge\".",
+  "Q15: \"a gap in the record\" là thiếu bằng chứng. Bài không nói người ta ngừng dùng thuyền."
+ ]
+}

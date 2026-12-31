@@ -1,0 +1,187 @@
+{
+ "step1": "Tiêu đề nói về ngành nghiên cứu văn học thiếu nhi hiện nay. Đoán được bài sẽ nêu những cái khó của ngành này và hướng đi tiếp.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–29",
+   "Multiple Choice",
+   "Được, đề chỉ sẵn đoạn 2, 3 và 5",
+   "second paragraph; third paragraph; fifth paragraph"
+  ],
+  [
+   "30–34",
+   "YES / NO / NOT GIVEN",
+   "Được, dò theo thứ tự bài",
+   "print literature, electronic media; higher education; parents, suitable books; illustrated stories; digital games"
+  ],
+  [
+   "35–39",
+   "Matching Sentence Endings",
+   "Được, dò theo cụm trong nửa câu đầu",
+   "how they read; solipsism; visualisers; Children’s insights; digital game"
+  ],
+  [
+   "40",
+   "Multiple Choice (mục đích bài viết)",
+   "Không, để làm cuối cùng",
+   "main purpose"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 10 trước khi đọc.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Câu hỏi mở đầu: ai nghiên cứu văn học thiếu nhi và họ nghiên cứu gì. Trả lời rất rối.",
+   "answers": [],
+   "note": "Chưa chốt câu nào. Cụm \"complex and messy\" báo trước bài sẽ liệt kê khó khăn, giữ lại cho Q40."
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Cái khó thứ nhất: người lớn viết sách cho trẻ nên sách mang cách nhìn của người lớn về trẻ.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "A",
+     "quote": "adult perceptions of what children are and of what they could and should be become woven into the literature",
+     "how": "\"as adults see them\" ↔ \"adult perceptions of what children are\"; \"portrayed\" ↔ \"become woven into the literature\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Cái khó thứ hai: nhiều người quan tâm đến bài học trong sách hơn giá trị văn chương.",
+   "answers": [
+    {
+     "q": 28,
+     "ans": "C",
+     "quote": "less interested in literary values than in the kinds of lessons it can teach",
+     "how": "\"the instructive nature\" ↔ \"the kinds of lessons it can teach\", nhắc lại bằng chữ \"didactic\" cuối đoạn."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Cái khó thứ ba: sách thiếu nhi bị cuốn vào tiếp thị cùng phim, trò chơi, đồ chơi.",
+   "answers": [],
+   "note": "Không có câu hỏi riêng cho đoạn này. Phương án B của Q40 lấy ý từ đây nhưng chỉ là một phần của bài."
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Phương tiện mới cạnh tranh với sách in và làm khó việc định nghĩa thế nào là văn học.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "B",
+     "quote": "create definitional issues for scholars",
+     "how": "\"the boundaries of children’s literature\" ↔ \"where are the limits\"; \"computers\" ↔ \"a literary computer game\". Cả đoạn là một chuỗi câu hỏi về ranh giới của chữ \"literature\"."
+    },
+    {
+     "q": 30,
+     "ans": "NO",
+     "quote": "children themselves undoubtedly perceive their print literature as part of a broader continuum",
+     "how": "Câu hỏi nói trẻ phân biệt rõ sách in với phương tiện điện tử. Bài nói trẻ coi sách in là một phần của \"a broader continuum\" (một dải liền mạch), tức là không tách ra."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Ở đại học, ngành này bị chia cho ba khoa khác nhau.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "NO",
+     "quote": "at least three disciplinary frameworks (English, education, and librarianship) fragment the focus of scholarly study",
+     "how": "\"one subject area\" trái với \"at least three disciplinary frameworks\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Lối ra: hỏi chính các em đọc sách, vì trẻ nhìn khác người lớn.",
+   "answers": [],
+   "note": "Đoạn này bắt đầu phần đề xuất (\"One route through this maze\"), là nửa sau của đáp án Q40."
+  },
+  {
+   "para": "Đoạn 8",
+   "idea": "Tìm hiểu cách trẻ cảm nhận giúp ích cho dạy học và giúp hiểu vì sao sách tranh cuốn hút trẻ.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "NOT GIVEN",
+     "quote": "exploring children’s perceptions is usually justified for educational reasons",
+     "how": "Bài nêu hai lợi ích: dạy đọc tốt hơn và hiểu sức hút của sách tranh. Không câu nào nói đến phụ huynh chọn sách."
+    },
+    {
+     "q": 33,
+     "ans": "YES",
+     "quote": "when children’s responses to literature are accessed and interpreted, they frequently lead to an understanding of how picture books appeal to children",
+     "how": "\"illustrated stories\" ↔ \"picture books\"; \"appreciate the appeal\" ↔ \"an understanding of how picture books appeal to children\"; \"information on how children read\" ↔ \"children’s responses to literature are accessed and interpreted\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 9",
+   "idea": "Nghe nhiều người kể cách họ đọc sẽ tránh được việc lấy mình làm chuẩn.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "F",
+     "quote": "Young people’s accounts of what and how they read also enable a more sophisticated description of many of the complex processes involved in reading",
+     "how": "\"a deeper knowledge\" ↔ \"a more sophisticated description\"; \"the intricacies of reading\" ↔ \"the complex processes involved in reading\"."
+    },
+    {
+     "q": 36,
+     "ans": "C",
+     "quote": "Asking other readers how they read, however, reduces that risk",
+     "how": "\"discovering the reading techniques used by others\" ↔ \"Asking other readers how they read\"; \"is reduced\" ↔ \"reduces that risk\"."
+    },
+    {
+     "q": 37,
+     "ans": "H",
+     "quote": "I may judge books by their capacity to evoke a vivid visual response",
+     "how": "\"creating a variety of images in their minds\" ↔ \"evoke a vivid visual response\"; \"judge books on the basis\" ↔ \"judge books by their capacity\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 10",
+   "idea": "Trò chơi điện tử cũng là một phần của văn hóa văn học; người lớn không nên coi sách là hơn hẳn.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "A",
+     "quote": "Children’s insights are even more important when it comes to understanding the significance of print literature as one aspect of literary culture",
+     "how": "\"literature exists in a variety of forms\" ↔ \"print literature as one aspect of literary culture\". Sách in chỉ là một dạng trong nhiều dạng."
+    },
+    {
+     "q": 39,
+     "ans": "E",
+     "quote": "This does not indicate that a book is better, but that a particular set of skills is absent",
+     "how": "\"the lack of\" ↔ \"is absent\"; \"some specific abilities\" ↔ \"a particular set of skills\"."
+    },
+    {
+     "q": 34,
+     "ans": "NOT GIVEN",
+     "quote": "A humbler approach would include asking why the game appeals to the player",
+     "how": "Bài khuyên hỏi vì sao trò chơi hấp dẫn người chơi. Hỏi trẻ muốn trò chơi có thêm tính năng gì là chuyện khác, bài không nhắc."
+    },
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "One route through this maze is to ask the child readers for help",
+     "how": "Đoạn 1 đến 6 nêu khó khăn (\"complex and messy\"), đoạn 7 đến 10 đề xuất cách làm. \"suggest how to proceed\" ↔ \"One route through this maze\". Chỉ phương án C có đủ hai nửa."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q37: đoạn 9 có hai kiểu người đọc. Phương án B (đọc thầm từng chữ) thuộc kiểu nghe chữ trong đầu, không phải kiểu hình dung.",
+  "Q34: có đủ chữ \"digital game\" và \"asking\" nên dễ chọn YES. Đọc lại xem hỏi điều gì: lý do yêu thích, hay tính năng mong muốn.",
+  "Q40: A, B và D đều có trong bài nhưng mỗi ý chỉ chiếm một hai đoạn. Câu hỏi mục đích phải chọn ý phủ cả bài."
+ ]
+}

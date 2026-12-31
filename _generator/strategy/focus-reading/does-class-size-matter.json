@@ -1,0 +1,151 @@
+{
+ "step1": "Tiêu đề là câu hỏi: sĩ số lớp có quan trọng không? Nhìn câu hỏi thấy ba dự án (STAR, California, SAGE), nên đoán bài so kết quả của ba dự án này.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "Matching Information (tìm đoạn A–F)",
+   "Không, phải đọc xong từng phần mới chốt",
+   "detailed criticism; comparison; public interest; protect the validity; class composition changed"
+  ],
+  [
+   "32–40",
+   "Matching Features (nối với dự án)",
+   "Được một phần, theo tên dự án",
+   "left to chance; long-term; all social groups; preliminary; Classroom assistants; aggravating"
+  ]
+ ],
+ "typesNote": "Mỗi chữ cái ở đây là một phần gồm một đến ba đoạn. STAR nằm ở C và D, California ở E, SAGE ở F, nên khi đọc phần nào thì chốt hết câu của dự án đó.",
+ "walk": [
+  {
+   "para": "Phần A",
+   "idea": "Giảm sĩ số là ý tưởng được nhiều người ưa, đã thành chính sách ở hơn hai mươi bang.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "A",
+     "quote": "gone from being a subject of primary academic interest to a policy juggernaut with over twenty states aiming at decreasing class sizes",
+     "how": "\"the level of public interest\" thể hiện ở \"its uncomplicated appeal\" và việc hơn hai mươi bang cùng làm."
+    }
+   ]
+  },
+  {
+   "para": "Phần B",
+   "idea": "Số liệu cũ không cho thấy điểm tăng, nhưng tác giả giải thích vì sao số liệu đó chưa đủ tin.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đây là phê bình dữ liệu có sẵn, không phải phê bình một dự án."
+  },
+  {
+   "para": "Phần C",
+   "idea": "Dự án STAR ở Tennessee: chia học sinh và giáo viên ngẫu nhiên vào ba kiểu lớp.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "C",
+     "quote": "To ensure that teaching quality did not differ, teachers were randomly assigned to small and regular-size classrooms",
+     "how": "\"action taken to protect the validity\" ↔ \"To ensure that teaching quality did not differ\"; chi tiết đi kèm là phân ngẫu nhiên, không đổi giáo trình."
+    },
+    {
+     "q": 32,
+     "ans": "A",
+     "quote": "Students entering kindergarten were randomly assigned to one of three kinds of classes",
+     "how": "\"left to chance\" ↔ \"randomly assigned\"; \"student composition of each class\" ứng với việc xếp học sinh vào lớp."
+    },
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "a small class of 13 to 17 students, a regular-size class of 22 to 26 or a regular-size class with both a teacher and a full-time teacher’s aide",
+     "how": "\"Several different class types\" ↔ \"one of three kinds of classes\"."
+    },
+    {
+     "q": 38,
+     "ans": "A",
+     "quote": "a regular-size class with both a teacher and a full-time teacher’s aide",
+     "how": "\"Classroom assistants\" ↔ \"teacher’s aide\"."
+    }
+   ]
+  },
+  {
+   "para": "Phần D",
+   "idea": "Kết quả của STAR: lớp nhỏ học tốt hơn, lợi ích kéo dài. Hanushek chê cách làm.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "A",
+     "quote": "this advantage persisted even after students returned to larger classes",
+     "how": "\"long-term improvement\" ↔ \"this advantage persisted\"; \"was claimed\" vì đây là kết luận của Finn và Achilles, Hanushek không đồng ý."
+    },
+    {
+     "q": 40,
+     "ans": "A",
+     "quote": "the effect was stronger for black and Hispanic minority groups",
+     "how": "\"Certain groups of pupils\" ↔ \"black and Hispanic minority groups\"; \"having benefited\" ↔ \"the effect was stronger\"."
+    },
+    {
+     "q": 31,
+     "ans": "D",
+     "quote": "too many children moved from regular to small classes, probably because school personnel caved in to parent demands",
+     "how": "\"reasons why\" ↔ \"probably because\"; \"class composition changed\" ↔ \"moved from regular to small classes\"."
+    },
+    {
+     "q": 27,
+     "ans": "D",
+     "quote": "Hanushek also asserts that STAR failed to ensure good randomisation of teacher and student assignments",
+     "how": "\"detailed criticism\" là chuỗi ý của Hanushek; \"methodology\" ↔ \"randomisation of teacher and student assignments\"."
+    }
+   ]
+  },
+  {
+   "para": "Phần E",
+   "idea": "California làm trên toàn bang khi thiếu giáo viên, làm khoảng cách giàu nghèo rộng thêm.",
+   "answers": [
+    {
+     "q": 39,
+     "ans": "B",
+     "quote": "This is exacerbating the disparity in resources available to rich and poor schools in California",
+     "how": "\"aggravating\" ↔ \"exacerbating\"; \"existing problems\" ↔ \"the disparity in resources\"."
+    },
+    {
+     "q": 34,
+     "ans": "B",
+     "quote": "the effect did not vary for students of different backgrounds",
+     "how": "\"Similar results\" ↔ \"did not vary\"; \"all social groups\" ↔ \"students of different backgrounds\"."
+    }
+   ]
+  },
+  {
+   "para": "Phần F",
+   "idea": "SAGE ở Wisconsin là bước thử, chọn trường nghèo; kết quả khớp với STAR.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "C",
+     "quote": "a five-year pilot study to do some of the groundwork for a major project",
+     "how": "\"preliminary\" ↔ \"pilot study\"; \"a more comprehensive study\" ↔ \"a major project\"."
+    },
+    {
+     "q": 37,
+     "ans": "C",
+     "quote": "it was noteworthy for targeting schools at which 30% of the students were below poverty level",
+     "how": "\"A special group of schools was selected\" ↔ \"targeting schools at which 30% of the students were below poverty level\"."
+    },
+    {
+     "q": 28,
+     "ans": "F",
+     "quote": "found the results accord with those from STAR",
+     "how": "\"comparison\" ↔ \"accord with those from STAR\". Cuối phần này bài còn đặt STAR, SAGE cạnh California."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q27: phần B có câu nói dữ liệu cũ đáng nghi, và phần C chê các nghiên cứu cũ \"poorly designed\". Đề hỏi phê bình chi tiết phương pháp của một dự án, chỉ D có.",
+  "Q34 và Q40: hai câu trái nhau. California cho kết quả như nhau ở mọi nhóm, STAR có nhóm được lợi nhiều hơn.",
+  "Q33: chữ \"was claimed\" quan trọng. Dù Hanushek phản đối, STAR vẫn là dự án có người khẳng định lợi ích lâu dài."
+ ]
+}

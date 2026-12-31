@@ -1,0 +1,157 @@
+{
+ "step1": "Tiêu đề: sự di cư của chim. Đoán được bài hỏi vì sao chim di cư, tìm đường thế nào và khi nào thì bay.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–20",
+   "Matching Headings",
+   "Không, đọc hết từng đoạn mới chốt",
+   "ý chính mỗi đoạn A–G"
+  ],
+  [
+   "21–22",
+   "Multiple Choice (chọn hai)",
+   "Để làm sau, ý nằm rải ở đoạn C và E",
+   "further; night; eyesight"
+  ],
+  [
+   "23–26",
+   "Sentence Completion (tối đa hai từ)",
+   "Được, theo thứ tự bài",
+   "cuckoos; sun and stars; at night; Laboratory tests"
+  ]
+ ],
+ "typesNote": "Có 10 tiêu đề cho 7 đoạn, ba tiêu đề thừa là iii, vi và ix. Câu đầu hoặc câu hai của mỗi đoạn thường nêu ý chính.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Cơ thể chim có nhiều đặc điểm giúp bay xa: xương rỗng, lông, hệ hô hấp, lớp mỡ.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "iv",
+     "quote": "Birds have many unique design features that enable them to perform such amazing feats of endurance",
+     "how": "\"Physical characteristics\" ↔ \"design features\"; \"allow\" ↔ \"enable\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Lý do cơ bản là tìm thức ăn vào mùa đông.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "v",
+     "quote": "The fundamental reason that birds migrate is to find adequate food during the winter months",
+     "how": "\"The main reason\" ↔ \"The fundamental reason\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Nhiều loài bay xa hơn mức cần thiết, bỏ qua những nơi phù hợp trên đường đi.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "ii",
+     "quote": "all these individuals overfly other areas of seemingly suitable habitat spanning two hemispheres",
+     "how": "\"rejection\" ↔ \"overfly\"; \"feeding grounds\" ↔ \"suitable habitat\"; \"unexplained\" ↔ \"Another mystery\"."
+    },
+    {
+     "q": 21,
+     "ans": "A",
+     "quote": "many birds journey much further than would be necessary just to find food and good weather",
+     "how": "\"fly further than they need to\" ↔ \"journey much further than would be necessary\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Chim non tự tìm được nơi trú đông dù không có cha mẹ dẫn đường.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "x",
+     "quote": "how young birds know how to find the traditional wintering areas without parental guidance",
+     "how": "\"Mysterious\" ↔ \"One of the greatest mysteries\"; \"lack of teaching\" ↔ \"without parental guidance\"."
+    },
+    {
+     "q": 23,
+     "ans": "parental guidance",
+     "quote": "how young birds know how to find the traditional wintering areas without parental guidance",
+     "how": "\"wintering grounds\" ↔ \"wintering areas\"; \"without\" lặp lại ngay trước chỗ trống."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Bằng chứng: chim dùng mặt trời, sao và từ trường để định hướng; lợi ích khi bay đêm.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "vii",
+     "quote": "Mounting evidence has confirmed that birds use the positions of the sun and stars to obtain compass directions",
+     "how": "\"Research findings\" ↔ \"Mounting evidence\" và \"Experiments have shown\"; \"how birds migrate\" ứng với cách chúng định hướng."
+    },
+    {
+     "q": 24,
+     "ans": "compass",
+     "quote": "birds use the positions of the sun and stars to obtain compass directions",
+     "how": "\"tell directions\" ↔ \"obtain compass directions\"; \"observing the sun and the stars\" ↔ \"the positions of the sun and stars\"."
+    },
+    {
+     "q": 25,
+     "ans": "predators",
+     "quote": "Daytime predators are avoided",
+     "how": "\"avoid contact with\" ↔ \"are avoided\"; \"One advantage\" ↔ \"other benefits\"."
+    },
+    {
+     "q": 22,
+     "ans": "C",
+     "quote": "the danger of dehydration due to flying for long periods in warm, sunlit skies is reduced",
+     "how": "\"need less water\" ứng với việc bớt nguy cơ mất nước; \"flying at night\" ↔ \"Traveling at night\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Phải chọn đúng lúc để đi: chim đoán thời tiết qua áp suất.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "i",
+     "quote": "part of the skill in arriving safely is setting off at the right time",
+     "how": "\"The best moment\" ↔ \"the right time\"; \"migrate\" ↔ \"setting off\"."
+    },
+    {
+     "q": 26,
+     "ans": "visible",
+     "quote": "Often birds react to weather changes before there is any visible sign of them",
+     "how": "\"without … signs\" ↔ \"before there is any visible sign\". Chỗ trống đứng trước danh từ nên cần tính từ."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Có con bị gió thổi dạt qua Đại Tây Dương mà vẫn quay về được.",
+   "answers": [
+    {
+     "q": 20,
+     "ans": "viii",
+     "quote": "a small number of North American birds are blown across the Atlantic by fast-moving westerly tail winds",
+     "how": "\"trouble with wind\" ↔ \"blown across the Atlantic\"; \"Successful\" ↔ \"arrive safely in Europe\" và \"some make it back\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q19: tiêu đề iii (thời tiết ảnh hưởng tuyến đường) dễ nhầm vì đoạn F nói nhiều về thời tiết. Câu chủ đề nói \"at the right time\", tức là thời điểm.",
+  "Q21–22: phương án D bẫy ở chữ \"eyesight\". Bài nói \"a superior sensory perception\", tức giác quan nói chung.",
+  "Q16: tiêu đề vi (nơi trú đông tốt nhất) không đúng, vì đoạn C không xếp hạng nơi nào tốt nhất."
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "step1": "Tiêu đề là câu hỏi về nguồn gốc âm nhạc. Đọc vài dòng sẽ thấy đây là bài điểm sách The Singing Neanderthals của Mithen, nên phải tách ý của Mithen với ý của người viết bài.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–30",
+   "Multiple Choice",
+   "Được, theo tên riêng",
+   "first paragraph; same time; proto-music language; common ancestor"
+  ],
+  [
+   "31–35",
+   "Matching Sentence Endings",
+   "Được, theo nửa câu đầu",
+   "certain musical features; contribution; previous researchers; emotional impact; reviewer disagrees"
+  ],
+  [
+   "36–40",
+   "YES / NO / NOT GIVEN",
+   "Được, theo cụm riêng",
+   "physical movement; small communities; babies; Steven Pinker; electronically"
+  ]
+ ],
+ "typesNote": "Bài không đánh chữ cái, nên đánh số đoạn từ 1 đến 7. \"Reviewer\" trong Q35 là người viết bài này.",
+ "walk": [
+  {
+   "para": "Đoạn 1",
+   "idea": "Âm nhạc gồm nhiều khả năng nhỏ; mỗi người, mỗi nền văn hóa coi trọng một phần khác nhau.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "C",
+     "quote": "it is not one identifiable cognitive capacity but is composed of multiple separate components",
+     "how": "\"made up of\" ↔ \"composed of\"; \"many different elements\" ↔ \"multiple separate components\"."
+    },
+    {
+     "q": 31,
+     "ans": "D",
+     "quote": "individual cultures vary in the importance they give to a particular musical feature",
+     "how": "\"not the same\" ↔ \"vary\"; \"in all traditions\" ↔ \"individual cultures\"; \"importance given to certain musical features\" lặp gần nguyên."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 2",
+   "idea": "Sách của Mithen là kho thông tin; ai nghiên cứu sau cũng không thể bỏ qua.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "C",
+     "quote": "Anyone who subsequently proposes another hypothesis will not be able to neglect the knowledge and questions set forth by Mithen",
+     "how": "\"must be acknowledged\" ↔ \"will not be able to neglect\"; \"an alternative explanation\" ↔ \"another hypothesis\"; \"putting forward\" ↔ \"proposes\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 3",
+   "idea": "Người đi trước đóng góp nhưng thiếu tư liệu; hai chủ đề lớn của Mithen, gồm ngôn ngữ âm nhạc \"Hmmmmm\" của người Neanderthal.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "A",
+     "quote": "Although both contributed important insights and were themselves musically trained, they did not (and at the time could not) command the resources Mithen brings to bear",
+     "how": "\"useful\" ↔ \"important insights\"; \"narrow scope\" thể hiện ở chỗ Blacking \"lacked evidence from archeology and neurology\", Wallin \"neglected paleontology and ethnomusicology\"."
+    },
+    {
+     "q": 28,
+     "ans": "D",
+     "quote": "proposed in a preliminary form by Steven Brown (2000), is the co-evolution of what we today call music and language",
+     "how": "\"originally suggested\" ↔ \"proposed in a preliminary form\"; \"developed at the same time\" ↔ \"co-evolution\"."
+    },
+    {
+     "q": 29,
+     "ans": "C",
+     "quote": "manipulative (influencing emotional states and hence responses of oneself and others)",
+     "how": "\"affect the behaviour of others\" ↔ \"influencing emotional states and hence responses of oneself and others\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 4",
+   "idea": "Mithen để ý hai điều người khác hay bỏ qua: âm nhạc đi cùng cử động và là việc làm chung.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "YES",
+     "quote": "account for important aspects that are usually excluded in the majority of discussions of music: he appreciates that it typically includes bodily movement",
+     "how": "\"Most discussions\" ↔ \"the majority of discussions\"; \"ignore\" ↔ \"usually excluded\"; \"physical movement\" ↔ \"bodily movement\"."
+    },
+    {
+     "q": 37,
+     "ans": "YES",
+     "quote": "such small-scale societies well illustrate the ubiquity (and complexity) of communal singing during most daily activity",
+     "how": "\"small communities\" ↔ \"small-scale societies\"; \"a shared activity\" ↔ \"communal singing\"; \"remote locations\" ứng với Central Africa và vùng núi Papua New Guinea."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 5",
+   "idea": "Âm nhạc truyền cảm xúc thật hơn lời nói, nhờ đó giúp người ta gắn bó và hợp tác.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "NOT GIVEN",
+     "quote": "the emotional content of musical vocalizations would have been more ‘honest’ than words",
+     "how": "Đoạn này nói về giọng và cảm xúc nhưng không nhắc cách người lớn nói với trẻ nhỏ. Cả bài cũng không có."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 6",
+   "idea": "Âm nhạc có thể giúp chọn bạn đời; Mithen phản đối Pinker, cho rằng âm nhạc có lịch sử lâu dài.",
+   "answers": [
+    {
+     "q": 30,
+     "ans": "A",
+     "quote": "singing and dancing may have provided both indicator and esthetic traits for females when choosing mates",
+     "how": "\"selecting a partner\" ↔ \"choosing mates\"; \"an ancestor common to both\" ↔ \"a common ancestor of both Neanderthals and homo sapiens\"."
+    },
+    {
+     "q": 39,
+     "ans": "NO",
+     "quote": "he disagrees completely with the now notorious pronouncement by Steven Pinker",
+     "how": "\"supports\" trái với \"disagrees completely\"."
+    },
+    {
+     "q": 34,
+     "ans": "E",
+     "quote": "the emotional power of music indicates a long evolutionary history",
+     "how": "\"strong emotional impact\" ↔ \"emotional power\"; \"is evidence that\" ↔ \"indicates\"; \"existed for a long time\" ↔ \"a long evolutionary history\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn 7",
+   "idea": "Người viết phê bình: không phải ngôn ngữ làm giảm khả năng âm nhạc, mà do cách tổ chức của xã hội hiện đại.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "B",
+     "quote": "the evolution of language has inhibited the musical abilities that modern humans have inherited",
+     "how": "\"limited\" ↔ \"inhibited\"; \"the development of speech\" ↔ \"the evolution of language\". Người viết phản đối ngay sau đó: \"some of Mithen’s claims are questionable\" và \"It is not the ability, but the factors in modernized societies\"."
+    },
+    {
+     "q": 40,
+     "ans": "NOT GIVEN",
+     "quote": "the factors in modernized societies that have made music a specialty",
+     "how": "Bài nói xã hội hiện đại biến âm nhạc thành nghề chuyên môn. Nhạc điện tử không được nhắc."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q28: Mithen được nhắc cùng ý này nên dễ chọn C. Ý thứ nhất là của Brown, chỉ ý thứ hai mới là \"completely original\" của Mithen.",
+  "Q27: phương án D ghép \"speech\" và \"take turns\", hai chữ đều có ở đoạn 1. Bài không nói lời nói cần luân phiên như âm nhạc.",
+  "Q35: đề hỏi điều Mithen tin mà người viết không đồng ý. Phương án đúng là ý của Mithen, không phải ý của người viết."
+ ]
+}

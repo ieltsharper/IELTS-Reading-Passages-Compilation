@@ -1,0 +1,163 @@
+{
+ "step1": "Tiêu đề: sa mạc hình thành thế nào. Đoán được bài nêu định nghĩa, nguyên nhân đất hóa sa mạc và cách xử lý.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "14–20",
+   "Matching Information (tìm đoạn A–I)",
+   "Không, đọc hết từng đoạn mới chốt",
+   "particles; 20th century; types; tackling; migration; lack of agreement; fatal effects"
+  ],
+  [
+   "21–26",
+   "TRUE / FALSE / NOT GIVEN",
+   "Được, theo thứ tự bài",
+   "borders; livestock; lack of rainfall; West Africa; publicity; technology"
+  ]
+ ],
+ "typesNote": "Chín đoạn đều ngắn, mỗi đoạn một ý. Ghi một từ khóa bên lề mỗi đoạn trước khi nối Q14–20.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Định nghĩa và cách phân loại sa mạc; có nơi không xác định được ranh giới.",
+   "answers": [
+    {
+     "q": 16,
+     "ans": "A",
+     "quote": "Deserts have been defined and classified in a number of ways",
+     "how": "\"types\" ↔ \"classified in a number of ways\"."
+    },
+    {
+     "q": 21,
+     "ans": "TRUE",
+     "quote": "in other areas, the borders of deserts cannot be determined",
+     "how": "\"where the deserts begin\" ↔ \"the borders of deserts\"; \"difficult to ascertain\" ↔ \"cannot be determined\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Nuôi quá nhiều gia súc làm mất lớp cỏ, đất khô và xói mòn.",
+   "answers": [
+    {
+     "q": 22,
+     "ans": "TRUE",
+     "quote": "This is usually followed by the drying of the soil and accelerated erosion",
+     "how": "\"Farming animals\" ↔ \"The raising of livestock\"; \"increase\" ↔ \"accelerated\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Bão cát: hạt bụi bị gió nâng lên, va vào nhau và bay theo ba cách.",
+   "answers": [
+    {
+     "q": 14,
+     "ans": "C",
+     "quote": "these particles move in one of three possible ways, depending on their size, shape and density",
+     "how": "\"movement of particles\" ↔ \"these particles move\"; \"irregular\" ứng với việc hạt rung, bị hất lên, mỗi hạt đi một kiểu."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Trồng trọt lan tới vùng khô; mất mùa để lại đất trống dễ xói mòn.",
+   "answers": [],
+   "note": "Không chốt câu nào. Đoạn này cũng nói hậu quả của trồng trọt, nên dễ nhầm với Q20."
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Ở một bang của Mỹ thế kỷ 20, nhiều đất nông nghiệp thành sa mạc.",
+   "answers": [
+    {
+     "q": 15,
+     "ans": "E",
+     "quote": "a large area of farmland had become desert",
+     "how": "\"productive land\" ↔ \"farmland\"; \"turning into a desert\" ↔ \"had become desert\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Dân du mục đưa gia súc đi khắp nơi và góp phần làm đất hóa sa mạc.",
+   "answers": [
+    {
+     "q": 18,
+     "ans": "F",
+     "quote": "Some nomads take the desert wherever they go",
+     "how": "\"migration\" ứng với \"Nomads have moved their flocks and herds\"; \"effect\" nằm ở câu cuối này."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Thiếu mưa không phải nguyên nhân chính; con người mới là. Ví dụ Tây Phi.",
+   "answers": [
+    {
+     "q": 23,
+     "ans": "FALSE",
+     "quote": "It is a misconception that the lack of rainfall causes the desertification",
+     "how": "\"The most common cause\" trái với \"a misconception\"; bài nói tiếp \"More desertification is caused by human activities\"."
+    },
+    {
+     "q": 20,
+     "ans": "G",
+     "quote": "In West Africa, a serious desertification causes a large number of people to lose their lives",
+     "how": "\"fatal\" ↔ \"lose their lives\"; \"farming practice\" thuộc nhóm \"human activities\" nêu ngay câu trước."
+    },
+    {
+     "q": 24,
+     "ans": "NOT GIVEN",
+     "quote": "a serious desertification causes a large number of people to lose their lives",
+     "how": "Bài kể hậu quả ở Tây Phi, không nói vấn đề đã được giải quyết hay chưa."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Dư luận nói nhiều, nhưng nhà nghiên cứu chưa thống nhất.",
+   "answers": [
+    {
+     "q": 19,
+     "ans": "H",
+     "quote": "the researchers have never reached a consensus on the reasons and process of desertification",
+     "how": "\"lack of agreement\" ↔ \"never reached a consensus\"; \"causes\" ↔ \"reasons\"."
+    },
+    {
+     "q": 25,
+     "ans": "FALSE",
+     "quote": "there is tremendous publicity on the severity of desertification",
+     "how": "\"uninterested\" trái với \"tremendous publicity\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn I",
+   "idea": "Công nghệ mới, như vệ tinh, đang giúp giải quyết vấn đề.",
+   "answers": [
+    {
+     "q": 17,
+     "ans": "I",
+     "quote": "new technologies are being applied to help solve desertification problems",
+     "how": "\"tackling\" ↔ \"help solve\"; \"method\" ↔ \"technologies\"."
+    },
+    {
+     "q": 26,
+     "ans": "FALSE",
+     "quote": "Satellites have been put into use to study the impact of people and livestock on earth",
+     "how": "\"yet to be invented\" trái với \"have been put into use\"."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q17: đoạn E có nhắc \"measures have been taken\" nhưng không nói đó là cách gì. Đoạn I mới nêu cách làm cụ thể.",
+  "Q20: đoạn D nói mất mùa và đất trống, không nhắc người chết. Chữ \"fatal\" dẫn tới đoạn G.",
+  "Q26: câu cuối bài nói vẫn cần thêm công nghệ khác. Công nghệ nghiên cứu tác động của người và gia súc thì đã có."
+ ]
+}

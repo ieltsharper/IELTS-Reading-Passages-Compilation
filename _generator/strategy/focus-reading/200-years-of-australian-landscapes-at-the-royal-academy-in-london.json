@@ -1,0 +1,176 @@
+{
+ "step1": "Tiêu đề và dòng giới thiệu cho biết: triển lãm tranh phong cảnh Úc tại London, và không phải ai cũng đồng ý với cách chọn tranh. Khi đọc, tách ba tiếng nói: tác giả bài báo, nhà phê bình Mendelssohn và giám tuyển Soriano.",
+ "types": [
+  [
+   "Câu",
+   "Dạng",
+   "Locate trước được?",
+   "Từ khóa"
+  ],
+  [
+   "27–31",
+   "YES / NO / NOT GIVEN",
+   "Được, dò theo cụm riêng",
+   "narrow interpretation; Australian suggestions; colonial relationship; Contemporary Australian artists"
+  ],
+  [
+   "32–36",
+   "Multiple Choice",
+   "Được, theo tên riêng và số đoạn",
+   "second paragraph; Joanna Mendelssohn; Shaun Gladwell; Soriano, Aboriginal art; China"
+  ],
+  [
+   "37–40",
+   "Matching Sentence Endings",
+   "Được, theo nửa câu đầu",
+   "conservatism; early to mid-1800s; Gladwell; Aboriginal art"
+  ]
+ ],
+ "typesNote": "Gladwell và Aboriginal art mỗi thứ có hai câu hỏi (Q34 và Q39, Q35 và Q40). Đọc đến đoạn F và H thì làm luôn cả cặp.",
+ "walk": [
+  {
+   "para": "Đoạn A",
+   "idea": "Triển lãm Australia gồm nhiều họa sĩ, nhiều phong cách, nên khái niệm phong cảnh rất rộng.",
+   "answers": [
+    {
+     "q": 27,
+     "ans": "NO",
+     "quote": "this results in a flexible, wide-ranging notion of landscape",
+     "how": "\"a narrow interpretation\" trái với \"a flexible, wide-ranging notion\"; \"As expected\" ↔ \"It is hardly surprising\". Phần đầu khớp, phần sau ngược."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn B",
+   "idea": "Chủ đề phong cảnh gây tranh cãi vì có vẻ nước Anh đang lấy giá trị của mình để chọn tranh Úc.",
+   "answers": [
+    {
+     "q": 32,
+     "ans": "C",
+     "quote": "British artistic values have directed this exhibition, rather than allowing Australia the freedom to demonstrate its maturity",
+     "how": "\"imposing its principles\" ↔ \"British artistic values have directed this exhibition\"; \"still\" ↔ \"rather than allowing Australia the freedom\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn C",
+   "idea": "Mendelssohn ngạc nhiên vì tiêu chí chọn tranh quá bảo thủ.",
+   "answers": [
+    {
+     "q": 33,
+     "ans": "B",
+     "quote": "What Mendelssohn found surprising about the exhibition was the underlying rules for the selection of works seemed to have been so conservative",
+     "how": "\"The guidelines for the choice of work\" ↔ \"the underlying rules for the selection of works\"; \"very traditional\" ↔ \"so conservative\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn D",
+   "idea": "Thời đầu, tranh Úc theo tranh phong cảnh Anh; triển lãm tuy chọn theo lối cũ nhưng vẫn đón nhận nét riêng của Úc.",
+   "answers": [
+    {
+     "q": 29,
+     "ans": "YES",
+     "quote": "it was inevitable during Australian art’s formative years that it would reflect Britain’s devotion to the beloved landscape",
+     "how": "\"The colonial relationship meant\" ↔ \"Because of colonial ties\"; \"early\" ↔ \"formative years\"; \"followed the traditions\" ↔ \"reflect Britain’s devotion to the beloved landscape\"."
+    },
+    {
+     "q": 37,
+     "ans": "F",
+     "quote": "the Academy is nevertheless embracing the peculiarities of Australian art from the mid-19th century onward",
+     "how": "\"In spite of its conservatism\" ↔ \"nevertheless\"; \"an acceptance\" ↔ \"embracing\"; \"the unique qualities\" ↔ \"the peculiarities\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn E",
+   "idea": "Soriano: giai đoạn đầu rõ ảnh hưởng châu Âu, sau đó tranh Úc có nét riêng.",
+   "answers": [
+    {
+     "q": 38,
+     "ans": "E",
+     "quote": "the influence of English, French or German art is much more evident in the early periods, in the early 1800s to mid-1800s",
+     "how": "\"a strong European flavour\" ↔ \"the influence of English, French or German art\"; mốc \"early 1800s to mid-1800s\" lặp lại gần nguyên."
+    },
+    {
+     "q": 30,
+     "ans": "YES",
+     "quote": "how Australian art develops a real distinctiveness, associated with the landscape and the light",
+     "how": "\"developed its own particular qualities\" ↔ \"develops a real distinctiveness\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn F",
+   "idea": "Gladwell quay video trượt ván trước cơn bão ở Bondi: dựa vào truyền thống phong cảnh nhưng đưa cái riêng vào.",
+   "answers": [
+    {
+     "q": 34,
+     "ans": "A",
+     "quote": "I was thinking about this tradition of Romantic landscape, but I wanted to make it personal",
+     "how": "\"a subjective approach\" ↔ \"I wanted to make it personal\", cùng ý với \"coloured by Gladwell’s own individualism\"."
+    },
+    {
+     "q": 39,
+     "ans": "A",
+     "quote": "I was interested in Turner and the idea of atmosphere affecting vision",
+     "how": "\"the mood created by the natural environment\" ↔ \"atmosphere affecting vision\"; cảnh thiên nhiên trong tác phẩm là \"one of Sydney’s signature brutal storms\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn G",
+   "idea": "Tác giả: tranh phong cảnh Anh vẫn có ý nghĩa với nghệ sĩ Úc hiện nay.",
+   "answers": [
+    {
+     "q": 31,
+     "ans": "NO",
+     "quote": "British landscape painting is still relevant to a current generation of Australian practitioners",
+     "how": "\"generally rejected\" trái với \"still relevant\"; \"Contemporary Australian artists\" ↔ \"a current generation of Australian practitioners\"."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn H",
+   "idea": "Tranh thổ dân được đặt đầu tiên và được xem là một phần của lịch sử nghệ thuật Úc.",
+   "answers": [
+    {
+     "q": 35,
+     "ans": "C",
+     "quote": "I felt it was most accurate to be seen as part of Australian art history, rather than a separate exhibition of its own",
+     "how": "\"part of the Australian art tradition\" ↔ \"part of Australian art history\"; \"not independent of it\" ↔ \"rather than a separate exhibition of its own\"."
+    },
+    {
+     "q": 40,
+     "ans": "C",
+     "quote": "One of the reasons landscape was seen as being the right theme was because Australian art started in and on the landscape",
+     "how": "\"the historical importance of the land\" ↔ \"Australian art started in and on the landscape\". Nghệ thuật bản địa có trước và gắn với đất, nên việc đưa vào cho thấy vai trò lịch sử của đất."
+    }
+   ]
+  },
+  {
+   "para": "Đoạn I",
+   "idea": "Mendelssohn: London không còn là đích đến số một của nghệ sĩ trẻ.",
+   "answers": [
+    {
+     "q": 36,
+     "ans": "A",
+     "quote": "London is increasingly less important to today’s generation of artists, and this somewhat weakens the ceremony surrounding the exhibition in London",
+     "how": "\"not as important as it used to be\" ↔ \"increasingly less important\". Trung Quốc và Thượng Hải là ví dụ cho ý này."
+    },
+    {
+     "q": 28,
+     "ans": "NOT GIVEN",
+     "quote": "the underlying rules for the selection of works seemed to have been so conservative",
+     "how": "Bài có người chê cách chọn chủ đề, nhưng không có chi tiết nào nói phía Úc từng đề xuất chủ đề khác và bị Học viện từ chối. Đọc hết bài vẫn không thấy nên chốt ở đây."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Q36: \"If you’ve made it in Shanghai, you’ve made it\" dễ kéo em sang phương án C. Bài so Thượng Hải với London, không so với nghệ thuật Úc.",
+  "Q36: New York là đích đến của thế hệ trước (\"when I was at university\"), nên phương án D sai thời gian.",
+  "Q32: phương án A đúng với đoạn D chứ không phải ý chính của đoạn B. Đề hỏi đoạn nào thì chỉ lấy ý trong đoạn đó.",
+  "Q28: có sự bất đồng giữa hai bên không có nghĩa là có đề xuất bị từ chối."
+ ]
+}
