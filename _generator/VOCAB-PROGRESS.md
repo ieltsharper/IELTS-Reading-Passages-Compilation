@@ -13,7 +13,7 @@ Nguồn: `_generator/vocab/<topic>/<slug>.json`, `study.mjs` đưa vào trang kh
 | food-health-p3 | 6/6 | xong |
 | history-p1 | 9/9 | xong |
 | languages | 5/5 | xong |
-| psychology-p3 | 8/19 | unit-09-when-people-are-deaf-to-music, unit-10-mapping-the-mind, unit-11-looking-for-inspiration, unit-12-understanding-symbols, unit-13-jean-piaget, unit-14-what-makes-a-musical-expert, unit-15-the-benefits-of-learning-an-instrument, unit-16-the-psychology-of-new-product-adoption, unit-17-the-science-of-shopping, unit-18-the-power-of-persuasion, unit-19-marketing-and-mind-control |
+| psychology-p3 | 18/19 | unit-19-marketing-and-mind-control |
 | psychology | 0/9 | unit-01-optimism-and-health, unit-02-how-to-be-happy, unit-03-how-the-mind-ages, unit-04-developmental-tasks-of-normal-adolescence, unit-05-multiple-intelligences, unit-06-mental-gymnastics, unit-07-becoming-an-expert, unit-08-sorry-who-are-you, unit-09-advertising-needs-attention |
 | recent-actual-test-7 | 0/18 | passage-01-the-study-of-laughter, passage-02-shoemaker-levy-9-collision-with-jupiter, passage-03-dealing-with-different-sleep-patterns, passage-04-from-novices-to-experts, passage-05-the-myth-of-the-five-senses, passage-06-tv-addiction, passage-07-antarctica-and-global-warming, passage-08-magnetic-therapy, passage-09-insects-and-inspired-artificial-robots, passage-10-extinction-of-aussie-animals, passage-11-a-brief-history-of-rubber, passage-12-desertification, passage-13-the-legend-of-tea, passage-14-a-second-look-at-twin-studies, passage-15-torch-relay, passage-16-hurricane, passage-17-save-the-turtles, passage-18-fears |
 | socio-cultural | 15/15 | xong |
