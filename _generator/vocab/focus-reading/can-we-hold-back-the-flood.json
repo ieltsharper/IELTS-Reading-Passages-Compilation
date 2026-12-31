@@ -1,0 +1,24 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approach"], "sublist": 1, "vi": "cách tiếp cận", "context": "…say, hydrologists, you need a new **approach** to engineering, not just […] Agency…"},
+  {"word": "authority", "forms": ["authorities"], "sublist": 1, "vi": "chính quyền, nhà chức trách", "context": "The **authorities** this year launched a $100 million scheme to road-test the porous…"},
+  {"word": "create", "forms": ["creating"], "sublist": 1, "vi": "tạo ra", "context": "…London it has spent £100 million **creating** new wetlands and a relief channel…"},
+  {"word": "environment", "forms": ["environmentalist"], "sublist": 1, "vi": "nhà hoạt động môi trường", "context": "…water,” says Andy Lipkis, an LA **environmentalist** who kick-started the idea of the…"},
+  {"word": "percent", "forms": ["per cent"], "sublist": 1, "vi": "phần trăm", "context": "Today, the river has lost 7 **per cent** of its original length and runs…"},
+  {"word": "community", "forms": ["community"], "sublist": 2, "vi": "cộng đồng", "context": "…scheme to road-test the porous city in one flood-hit **community** in Sun Valley."},
+  {"word": "focus", "forms": ["focus"], "sublist": 2, "vi": "trọng tâm, sự chú trọng", "context": "…£1 billion—puts it like this: “The **focus** is now on working with the…"},
+  {"word": "traditional", "forms": ["traditionally"], "sublist": 2, "vi": "theo truyền thống", "context": "**Traditionally**, river engineers have gone for Plan A: get rid of the water…"},
+  {"word": "link", "forms": ["link"], "sublist": 3, "vi": "mắt xích", "context": "…only as good as their weakest **link**—and the water will unerringly find it."},
+  {"word": "scheme", "forms": ["scheme"], "sublist": 3, "vi": "kế hoạch, chương trình", "context": "…this year launched a $100 million **scheme** to road-test the porous city in…"},
+  {"word": "volume", "forms": ["volume"], "sublist": 3, "vi": "khối lượng, thể tích", "context": "…the sea, floodwaters lost impetus and **volume** while meandering across flood plains and…"},
+  {"word": "marginal", "forms": ["margins"], "sublist": 5, "vi": "lề, rìa", "context": "…drain cities and protect our watery **margins**—and how bad we are at it."},
+  {"word": "accurate", "forms": ["accurately"], "sublist": 6, "vi": "một cách chính xác", "context": "…to improve rain forecasts and more **accurately** model how intense rains swell rivers."},
+  {"word": "channel", "forms": ["channel", "channeling"], "sublist": 7, "vi": "kênh dẫn nước; dẫn, hướng vào", "context": "…spent £100 million creating new wetlands and a relief **channel** across 16 kilometres."},
+  {"word": "survive", "forms": ["survival"], "sublist": 7, "vi": "sự sống còn", "context": "…Dutch, for whom preventing floods is a matter of **survival**, have gone furthest."},
+  {"word": "abandon", "forms": ["abandoned"], "sublist": 8, "vi": "từ bỏ, bỏ hoang", "context": "…bed and channeling it back into **abandoned** meanders, oxbow lakes and backwaters overhung…"},
+  {"word": "intensity", "forms": ["intense"], "sublist": 8, "vi": "mãnh liệt, dữ dội", "context": "…to improve rain forecasts and more accurately model how **intense** rains swell rivers."},
+  {"word": "restore", "forms": ["restorations", "restored"], "sublist": 8, "vi": "sự phục chế, khôi phục; khôi phục, phục hồi", "context": "…grander scale in Austria, in one of Europe's largest river **restorations** to date."},
+  {"word": "coincide", "forms": ["coincide"], "sublist": 9, "vi": "trùng với, xảy ra cùng lúc", "context": "…the peak flows from several tributaries **coincide** in the main river, where once…"}
+ ],
+ "collocations": []
+}

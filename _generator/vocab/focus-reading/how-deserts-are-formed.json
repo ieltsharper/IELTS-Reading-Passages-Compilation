@@ -1,0 +1,35 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area", "areas"], "sublist": 1, "vi": "khu vực", "context": "A desert is a barren **area** of landscape where little precipitation occurs and…"},
+  {"word": "available", "forms": ["available"], "sublist": 1, "vi": "sẵn có", "context": "…and herds to wherever grazing is **available** and oases have provided opportunities for…"},
+  {"word": "concept", "forms": ["misconception"], "sublist": 1, "vi": "quan niệm sai lầm", "context": "It is a **misconception** that the lack of rainfall causes the desertification."},
+  {"word": "definition", "forms": ["defined"], "sublist": 1, "vi": "định nghĩa, xác định", "context": "Deserts have been **defined** and classified in a number of ways, generally combining…"},
+  {"word": "economic", "forms": ["economic"], "sublist": 1, "vi": "thuộc kinh tế", "context": "The raising of livestock is a major **economic** activity in semiarid lands, where grasses…"},
+  {"word": "factors", "forms": ["factors"], "sublist": 1, "vi": "yếu tố", "context": "…of days on which this falls, temperature, and humidity, and sometimes additional **factors**."},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "The raising of livestock is a **major** economic activity in semiarid lands, where…"},
+  {"word": "occur", "forms": ["occurs", "occur", "reoccurring"], "sublist": 1, "vi": "xảy ra; tái diễn", "context": "…area of landscape where little precipitation **occurs** and consequently living conditions are hostile…"},
+  {"word": "period", "forms": ["periods"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "These regions are especially likely to have **periods** of severe dryness, so that crop…"},
+  {"word": "process", "forms": ["process"], "sublist": 1, "vi": "quá trình", "context": "…researchers have never reached a consensus on the reasons and **process** of desertification."},
+  {"word": "research", "forms": ["researchers"], "sublist": 1, "vi": "nhà nghiên cứu", "context": "…on the severity of desertification, the **researchers** have never reached a consensus on…"},
+  {"word": "consequences", "forms": ["consequently", "consequences"], "sublist": 2, "vi": "do đó, vì vậy; hậu quả, hệ quả", "context": "…landscape where little precipitation occurs and **consequently** living conditions are hostile for plant…"},
+  {"word": "impact", "forms": ["impact"], "sublist": 2, "vi": "tác động", "context": "…put into use to study the **impact** of people and livestock on earth."},
+  {"word": "region", "forms": ["regions"], "sublist": 2, "vi": "vùng, khu vực", "context": "…natural events that occur in arid **regions** where the land is not protected…"},
+  {"word": "dominant", "forms": ["dominant"], "sublist": 3, "vi": "nổi trội, thống trị", "context": "…in semiarid lands, where grasses are generally the **dominant** type of natural vegetation."},
+  {"word": "reaction", "forms": ["reaction"], "sublist": 3, "vi": "phản ứng", "context": "…may be jerked into the air in their turn, starting a chain **reaction**."},
+  {"word": "removed", "forms": ["removal"], "sublist": 3, "vi": "sự loại bỏ", "context": "…of most crops necessitates the prior **removal** of the natural vegetation, crop failures…"},
+  {"word": "technology", "forms": ["technologies", "technology"], "sublist": 3, "vi": "công nghệ", "context": "Nowadays, new **technologies** are being applied to help solve desertification problems."},
+  {"word": "prior", "forms": ["prior"], "sublist": 4, "vi": "trước đó", "context": "…raising of most crops necessitates the **prior** removal of the natural vegetation, crop…"},
+  {"word": "expansion", "forms": ["expanded"], "sublist": 5, "vi": "mở rộng", "context": "The cultivation of crops has **expanded** into progressively drier regions as population densities…"},
+  {"word": "exposure", "forms": ["exposed"], "sublist": 5, "vi": "lộ ra, phơi ra", "context": "…begins to blow, fine particles lying on the **exposed** ground begin to vibrate."},
+  {"word": "marginal", "forms": ["margins"], "sublist": 5, "vi": "lề, rìa", "context": "Dust storms usually start in desert **margins** rather than the deserts themselves where…"},
+  {"word": "recovery", "forms": ["recover"], "sublist": 6, "vi": "phục hồi, lấy lại", "context": "Even in some arid areas, the land will **recover** as soon as rain comes."},
+  {"word": "erosion", "forms": ["erosion"], "sublist": 9, "vi": "sự xói mòn", "context": "This is usually followed by the drying of the soil and accelerated **erosion**."}
+ ],
+ "collocations": [
+  {"collocation": "economic activity", "forms": ["economic activity"], "vi": "hoạt động kinh tế"},
+  {"collocation": "human activity", "forms": ["human activities"], "vi": "hoạt động của con người"},
+  {"collocation": "living conditions", "forms": ["living conditions"], "vi": "điều kiện sống"},
+  {"collocation": "provide (an) opportunity", "forms": ["provided opportunities"], "vi": "tạo cơ hội"},
+  {"collocation": "reach (a) consensus", "forms": ["reached a consensus"], "vi": "đạt được đồng thuận"}
+ ]
+}
