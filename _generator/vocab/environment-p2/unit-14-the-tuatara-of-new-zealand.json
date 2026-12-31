@@ -1,0 +1,41 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approaching"], "sublist": 1, "vi": "tiếp cận, đến gần", "context": "The male tuatara courts the female by **approaching** her with a proud walk."},
+  {"word": "create", "forms": ["created"], "sublist": 1, "vi": "tạo ra", "context": "…the Brothers Island tuatara have been **created** on Titi Island in the Marlborough…"},
+  {"word": "definition", "forms": ["defining"], "sublist": 1, "vi": "mang tính quyết định", "context": "…- for example, they have a **defining** pattern of openings in the skull…"},
+  {"word": "environment", "forms": ["environmental"], "sublist": 1, "vi": "thuộc môi trường", "context": "…the gender of tuatara hatchlings is determined by both genetic and **environmental** factors."},
+  {"word": "established", "forms": ["established"], "sublist": 1, "vi": "thành lập, thiết lập", "context": "…has reversed the decline, and new populations have become **established** on predator-free islands."},
+  {"word": "estimate", "forms": ["estimated"], "sublist": 1, "vi": "ước tính", "context": "…on Stephens Island, where there are **estimated** to be as many as 2,500…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "**Evidence** indicates the gender of tuatara hatchlings is determined by both genetic and…"},
+  {"word": "factors", "forms": ["factors"], "sublist": 1, "vi": "yếu tố", "context": "…the gender of tuatara hatchlings is determined by both genetic and environmental **factors**."},
+  {"word": "indicate", "forms": ["indicates"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "Evidence **indicates** the gender of tuatara hatchlings is determined by both genetic and…"},
+  {"word": "legal", "forms": ["legal"], "sublist": 1, "vi": "thuộc pháp luật, hợp pháp", "context": "**Legal** protection was granted to tuatara and the islands they occupied in 1895,…"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "Although the tuatara species appear **similar**, they have genetic differences."},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "Many anatomical **features** distinguish tuatara from other living reptiles - for example, they…"},
+  {"word": "injury", "forms": ["injury"], "sublist": 2, "vi": "chấn thương", "context": "Teeth are their main weapons, and a bite can cause serious **injury**."},
+  {"word": "restricted", "forms": ["restricted"], "sublist": 2, "vi": "bị hạn chế", "context": "Gradually tuatara became **restricted** to 32 nearshore islands."},
+  {"word": "maximum", "forms": ["maximum"], "sublist": 3, "vi": "tối đa", "context": "Their **maximum** lifespan is not known for certain, but many tuatara have reached…"},
+  {"word": "sex", "forms": ["sexes"], "sublist": 3, "vi": "giới tính", "context": "Both **sexes** are territorial, and males aggressively defend their territory by posing and…"},
+  {"word": "emerged", "forms": ["emerge"], "sublist": 4, "vi": "chui ra, đi ra", "context": "…for about a year, so hatchlings **emerge** about the time that eggs are…"},
+  {"word": "granted", "forms": ["granted"], "sublist": 4, "vi": "ban cho, cấp cho", "context": "Legal protection was **granted** to tuatara and the islands they occupied in 1895,…"},
+  {"word": "occupational", "forms": ["occupied"], "sublist": 4, "vi": "chiếm, sinh sống ở", "context": "…to tuatara and the islands they **occupied** in 1895, but the reptiles continued…"},
+  {"word": "decline", "forms": ["decline"], "sublist": 5, "vi": "sự suy giảm", "context": "…and the islands they occupied in 1895, but the reptiles continued to **decline**."},
+  {"word": "external", "forms": ["external"], "sublist": 5, "vi": "bên ngoài", "context": "…type of haemoglobin in the blood, and males have no **external** reproductive organ."},
+  {"word": "gender", "forms": ["gender"], "sublist": 6, "vi": "giới tính", "context": "Evidence indicates the **gender** of tuatara hatchlings is determined by both genetic and…"},
+  {"word": "adults", "forms": ["adults"], "sublist": 7, "vi": "con trưởng thành", "context": "**Adults** are between 30 and 75 centimetres long, and weigh between 250 and…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…reaching reproductive maturity at about 15 years, and may breed for many **decades**."},
+  {"word": "reverse", "forms": ["reversed"], "sublist": 7, "vi": "đảo ngược", "context": "Since then, active conservation management has **reversed** the decline, and new populations have…"},
+  {"word": "successive", "forms": ["successor"], "sublist": 7, "vi": "bên kế tục, thứ thay thế", "context": "…New Zealand Wildlife Service and its **successor**, the Department of Conservation, developed ways…"},
+  {"word": "survive", "forms": ["survive", "survived", "survives"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "Now just two species of tuatara **survive**, and only in New Zealand."},
+  {"word": "unique", "forms": ["unique"], "sublist": 7, "vi": "độc nhất, riêng có", "context": "…openings in the skull and a **unique** type of haemoglobin in the blood,…"},
+  {"word": "widespread", "forms": ["widespread"], "sublist": 8, "vi": "phổ biến rộng rãi", "context": "Tuatara were once **widespread** and abundant on the New Zealand mainland, but when…"},
+  {"word": "mature", "forms": ["maturity"], "sublist": 9, "vi": "sự trưởng thành", "context": "…a relatively long time, reaching reproductive **maturity** at about 15 years, and may…"},
+  {"word": "temporary", "forms": ["temporary"], "sublist": 9, "vi": "tạm thời", "context": "Some islands provided **temporary** havens, but soon these too began to be invaded…"},
+  {"word": "posed", "forms": ["posing"], "sublist": 10, "vi": "phô dáng đe dọa", "context": "…territorial, and males aggressively defend their territory by **posing** and fighting if necessary."}
+ ],
+ "collocations": [
+  {"collocation": "become established", "forms": ["become established"], "vi": "định cư và phát triển ổn định"},
+  {"collocation": "environmental factors", "forms": ["environmental factors"], "vi": "yếu tố môi trường"},
+  {"collocation": "legal protection", "forms": ["legal protection"], "vi": "sự bảo vệ của pháp luật"}
+ ]
+}

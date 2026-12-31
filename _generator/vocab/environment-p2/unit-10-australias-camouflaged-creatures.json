@@ -1,0 +1,38 @@
+{
+ "awl": [
+  {"word": "assume", "forms": ["assume"], "sublist": 1, "vi": "cho rằng, giả định", "context": "…that are edible, it will just **assume** none of the animals with those…"},
+  {"word": "benefit", "forms": ["benefit", "beneficial"], "sublist": 1, "vi": "được hưởng lợi; có lợi", "context": "…fish, allowing it to travel with them and **benefit** from safety in numbers."},
+  {"word": "economic", "forms": ["economically"], "sublist": 1, "vi": "về mặt kinh tế", "context": "…of camouflage is to make it **economically** unviable for a predator to pursue…"},
+  {"word": "environment", "forms": ["environment"], "sublist": 1, "vi": "môi trường", "context": "…only good against a relatively unchanging **environment**, so some animals, such as the…"},
+  {"word": "individual", "forms": ["individual"], "sublist": 1, "vi": "cá nhân, từng cá thể", "context": "…because it doesn't see the camouflaged **individual** or it just finds something more…"},
+  {"word": "principle", "forms": ["principle"], "sublist": 1, "vi": "nguyên tắc, nguyên lý", "context": "‘The **principle** of camouflage is to make it economically unviable for a predator…"},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "…natural selection, animals can develop astonishingly **complex** camouflage techniques, manipulating shape, colour and movement."},
+  {"word": "consequences", "forms": ["consequence"], "sublist": 2, "vi": "hậu quả, hệ quả", "context": "…the search time and, as a **consequence**, the predator will simply target another…"},
+  {"word": "potential", "forms": ["potential"], "sublist": 2, "vi": "tiềm năng, tiềm tàng", "context": "…more dangerous creature needn't be exact, just enough to make **potential** predators hesitate."},
+  {"word": "select", "forms": ["selection"], "sublist": 2, "vi": "sự lựa chọn, chọn lọc", "context": "After generations of natural **selection**, animals can develop astonishingly complex camouflage techniques, manipulating…"},
+  {"word": "ensure", "forms": ["ensuring"], "sublist": 3, "vi": "đảm bảo", "context": "…bandings as the highly toxic, yellow-lipped sea krait, **ensuring** no predator will attack."},
+  {"word": "illustrated", "forms": ["illustrates", "illustrate"], "sublist": 3, "vi": "minh họa", "context": "…sitting motionless on a stump also **illustrates** the importance of pairing a persuasive…"},
+  {"word": "location", "forms": ["location"], "sublist": 3, "vi": "vị trí, địa điểm", "context": "…their parents try to signal to them to move to a safe **location**."},
+  {"word": "outcomes", "forms": ["outcome"], "sublist": 3, "vi": "kết quả", "context": "…simply startled is unclear, but the **outcome** is that the caterpillar lives to…"},
+  {"word": "techniques", "forms": ["techniques", "technique"], "sublist": 3, "vi": "kỹ thuật", "context": "…selection, animals can develop astonishingly complex camouflage **techniques**, manipulating shape, colour and movement."},
+  {"word": "obvious", "forms": ["obvious"], "sublist": 4, "vi": "rõ ràng", "context": "…see the camouflaged individual or it just finds something more **obvious** to do.'"},
+  {"word": "alter", "forms": ["alters"], "sublist": 5, "vi": "thay đổi, biến đổi", "context": "…of Queensland, says the bluestriped fangblenny **alters** its colouration to mimic other species…"},
+  {"word": "evolution", "forms": ["evolved"], "sublist": 5, "vi": "tiến hóa, phát triển dần", "context": "…end, stick and leaf insects have **evolved** complex camouflage to hide themselves from predators."},
+  {"word": "generation", "forms": ["generations"], "sublist": 5, "vi": "thế hệ", "context": "If they are convincing, they survive to pass their genes on to future **generations**."},
+  {"word": "precise", "forms": ["precise"], "sublist": 5, "vi": "chính xác", "context": "Such **precise** disguise and elaborate trickery illustrate the limitless possibilities of nature."},
+  {"word": "pursue", "forms": ["pursue"], "sublist": 5, "vi": "đuổi bắt", "context": "…economically unviable for a predator to **pursue** a particular species of prey,’ explains…"},
+  {"word": "ratio", "forms": ["ratio"], "sublist": 5, "vi": "tỷ lệ, tỷ số", "context": "However, the success of Batesian mimicry depends on the **ratio** of mimics to originals."},
+  {"word": "target", "forms": ["target"], "sublist": 5, "vi": "mục tiêu, đối tượng", "context": "…a consequence, the predator will simply **target** another species, either because it doesn't…"},
+  {"word": "adaptation", "forms": ["adapt", "adaptable"], "sublist": 7, "vi": "thích nghi, điều chỉnh; có khả năng thích nghi", "context": "…habitat so the creatures have had a long time to **adapt**,' Zborowski explains."},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "Entomologist Paul Zborowski, who has spent **decades** photographing inconspicuous creatures, rates the desert…"},
+  {"word": "survive", "forms": ["survive"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "If they are convincing, they **survive** to pass their genes on to future generations."},
+  {"word": "visible", "forms": ["invisible"], "sublist": 7, "vi": "vô hình", "context": "…for an animal to disguise itself is to be **invisible** in its surroundings."},
+  {"word": "manipulation", "forms": ["manipulating"], "sublist": 8, "vi": "biến đổi", "context": "…selection, animals can develop astonishingly complex camouflage techniques, **manipulating** shape, colour and movement."},
+  {"word": "convinced", "forms": ["convincing", "convincingly"], "sublist": 10, "vi": "có sức thuyết phục; một cách thuyết phục", "context": "If they are **convincing**, they survive to pass their genes on to future generations."},
+  {"word": "encountered", "forms": ["encounters"], "sublist": 10, "vi": "gặp phải", "context": "If a predator **encounters** too many that are edible, it will just assume…"},
+  {"word": "posed", "forms": ["pose"], "sublist": 10, "vi": "tư thế", "context": "While adopting a **pose** may be a reflex of the bird, and can…"}
+ ],
+ "collocations": [
+  {"collocation": "develop (a) technique", "forms": ["develop astonishingly complex camouflage techniques"], "vi": "phát triển kỹ thuật"}
+ ]
+}
